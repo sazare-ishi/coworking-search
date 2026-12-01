@@ -8,6 +8,8 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<script src="vendor/leaflet/leaflet.js"></script>
 <meta name="apple-mobile-web-app-title" content="どこでもワーク&amp;…">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#ffffff">
@@ -69,6 +71,18 @@ dt{color:var(--sub)} dd{margin:0}
 .credit a{color:var(--sub)}
 .more{font-size:12px;background:none;border:none;color:#3b5b9a;cursor:pointer;padding:6px 0}
 .hint{font-size:11px;color:var(--sub);margin:6px 0 0}
+ .mapbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 8px;flex-wrap:wrap}
+.switch{display:inline-flex;align-items:center;gap:8px;font-size:14px;cursor:pointer;user-select:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 6px;background:#fff}
+.switch input{position:absolute;opacity:0;pointer-events:none}
+.switch .knob{width:36px;height:20px;border-radius:999px;background:#e5e7eb;position:relative;transition:.15s}
+.switch .knob::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:.15s}
+.switch input:checked+.knob{background:#8fcfa8}
+.switch input:checked+.knob::after{left:18px}
+#map{height:46vh;min-height:280px;max-height:520px;border:1px solid var(--line);border-radius:10px;z-index:0}
+.leaflet-container{font-family:inherit}
+.maphint{font-size:11px;color:var(--sub);margin:4px 0 0}
+.card.flash{box-shadow:0 0 0 3px #d6e0f5}
+.pin-note{font-size:11px;color:var(--sub);margin:-4px 0 8px}
 footer{max-width:880px;margin:0 auto;padding:16px;border-top:1px solid var(--line);font-size:12px;color:var(--sub)}
 footer p{margin:6px 0}
 </style>
@@ -79,13 +93,12 @@ footer p{margin:6px 0}
   <p class="lead"><strong>公的施設でひと仕事。そのあとは、その土地を楽しもう!</strong><br>岐阜・愛知・東京・神奈川・静岡・長野の公的なコワーキングスペースと、その土地のお昼ごはんの探し方。</p>
 </header>
 <main>
-  <div class="filters">
-    <div class="chips" id="prefs"></div>
-    <div class="row">
-      <input type="search" id="q" placeholder="施設名・市区町村で絞り込み">
-      <label class="free"><input type="checkbox" id="freeOnly">無料のみ</label>
-    </div>
+  <div class="mapbar">
+    <label class="switch"><input type="checkbox" id="freeOnly"><span class="knob"></span>無料の施設だけ</label>
   </div>
+  <div class="chips" id="prefs"></div>
+  <div id="map" role="region" aria-label="施設の地図"></div>
+  <p class="maphint">地図を動かすと、表示されている範囲の施設が下に並びます。ピンを押すとその施設のカードに移ります。</p>
   <div class="count" id="count"></div>
   <div id="list"></div>
 </main>
@@ -93,6 +106,7 @@ footer p{margin:6px 0}
   <p>施設の情報は、自治体や運営団体の公式ページなどをもとにまとめています(各施設の「確認日」時点)。料金や開館時間は変わることがあるので、出かける前に公式ページで確かめてください。「要確認」の施設は「Googleで確認」から最新の情報を探せます。</p>
   <p>郷土料理・伝統食の説明は、農林水産省ウェブサイト「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/">うちの郷土料理</a>」「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/">にっぽん伝統食図鑑</a>」の内容を元に要約・加工して作成しています(公共データ利用規約 第1.0版)。</p>
   <p>ご当地の定番グルメは、自治体や観光協会などの公式ページで紹介されている料理名だけを載せています。漁港名は水産庁の漁港一覧によります。お店の情報はこのサイトでは持たず、Googleの検索結果で探します。</p>
+  <p>地図は国土地理院の地理院タイル(淡色地図)を使っています。ピンの位置は Geolonia 住所データ(CC BY 4.0、国土交通省の位置参照情報が元)の町丁目の代表点で、建物の正確な位置ではありません。</p>
   <p id="updated"></p>
 </footer>
 <script>
@@ -125,19 +139,31 @@ footer p{margin:6px 0}
   };
   const isFree=f=>f.fee.includes('無料');
   const needsCheck=f=>f.status==='要確認'||!/^2026-/.test(f.checked);
-  const state={pref:'',q:'',free:false};
+  const state={free:false};
 
   document.getElementById('updated').textContent='データ更新日: '+data.updated;
+  const PREF_COLOR={'東京都':'#7f9bd6','神奈川県':'#6fbfb2','愛知県':'#eba071','岐阜県':'#8cc06c','静岡県':'#e6bd4f','長野県':'#ab8ad6'};
+  const map=L.map('map',{zoomControl:true,attributionControl:true});
+  L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>'}).addTo(map);
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+  const markers={};
+  data.facilities.forEach(f=>{
+    if(f.lat==null) return;
+    const m=L.circleMarker([f.lat,f.lng],{radius:9,color:'#ffffff',weight:2,fillColor:PREF_COLOR[f.pref]||'#999',fillOpacity:.95});
+    m.bindTooltip(f.name,{direction:'top',offset:[0,-6]});
+    m.on('click',()=>{const el=document.querySelector(`.card[data-id="${f.id}"]`); if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);}});
+    markers[f.id]=m;
+  });
+  const visibleFacilities=()=>data.facilities.filter(f=>!state.free||isFree(f));
+  function fitTo(fs){const pts=fs.filter(f=>f.lat!=null).map(f=>[f.lat,f.lng]); if(pts.length===1) map.setView(pts[0],14); else if(pts.length) map.fitBounds(pts,{padding:[24,24]});}
+  function syncMarkers(){data.facilities.forEach(f=>{const m=markers[f.id]; if(!m) return; const show=!state.free||isFree(f); if(show&&!map.hasLayer(m)) m.addTo(map); if(!show&&map.hasLayer(m)) map.removeLayer(m);});}
   const prefBox=document.getElementById('prefs');
   ['',...PREFS].forEach(p=>{
-    const b=document.createElement('button');b.className='chip';b.textContent=p||'すべて';
-    b.setAttribute('aria-pressed',p===''?'true':'false');
-    b.onclick=()=>{state.pref=p;[...prefBox.children].forEach(c=>c.setAttribute('aria-pressed',c===b?'true':'false'));render();};
+    const b=document.createElement('button');b.className='chip';b.textContent=p||'全体';
+    b.onclick=()=>{const fs=visibleFacilities().filter(f=>!p||f.pref===p); fitTo(fs.length?fs:data.facilities.filter(f=>!p||f.pref===p));};
     prefBox.appendChild(b);
   });
-  document.getElementById('q').oninput=e=>{state.q=e.target.value.trim();render();};
-  document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;render();};
-
+  document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
       <p>${esc(d.summary)}</p>
@@ -174,6 +200,7 @@ footer p{margin:6px 0}
     return `<article class="card" data-pref="${esc(f.pref)}" data-id="${f.id}">
       <h2>${esc(f.name)}</h2>
       <div class="place">${esc(f.pref)} ${esc(f.city)}</div>
+      ${f.approxPin?'<p class="pin-note">地図のピンはおおよその位置です</p>':''}
       <div class="badges"><span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">確認日 ${esc(f.checked)}</span></div>
       <dl>${[['作業場所',f.space],['料金',f.price],['利用条件',f.conditions],['開館',f.hours],['休館',f.closed],['住所',f.address],['併設',f.extras],['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
       <div class="links">
@@ -206,14 +233,21 @@ footer p{margin:6px 0}
     b.setAttribute('aria-expanded','true');
     panel.className='panel '+b.dataset.kind; panel.innerHTML=panelHtml(b.dataset.kind,f); panel.hidden=false;
   });
-  function render(){
-    const q=state.q;
-    const fs=data.facilities.filter(f=>(!state.pref||f.pref===state.pref)&&(!state.free||isFree(f))&&(!q||(f.name+f.city+f.pref+f.address).includes(q)))
-      .sort((a,b)=>PREFS.indexOf(a.pref)-PREFS.indexOf(b.pref));
-    document.getElementById('count').textContent=fs.length+'件';
-    list.innerHTML=fs.map(card).join('');
+  let lastKey='';
+  function render(force){
+    const b=map.getBounds();
+    const fs=visibleFacilities().filter(f=>f.lat!=null&&b.contains([f.lat,f.lng]))
+      .sort((a,c)=>PREFS.indexOf(a.pref)-PREFS.indexOf(c.pref));
+    const key=fs.map(f=>f.id).join(',');
+    document.getElementById('count').textContent='地図に表示中の施設 '+fs.length+'件'+(state.free?'(無料のみ)':'');
+    if(key===lastKey&&!force) return;
+    lastKey=key;
+    list.innerHTML=fs.length?fs.map(card).join(''):`<p class="hint">この範囲に${state.free?'無料の':''}施設はありません。地図を広げるか、上のボタンで地域を選んでください。</p>`;
   }
-  render();
+  map.on('moveend',()=>render());
+  syncMarkers();
+  fitTo(data.facilities);
+  render(true);
 })();
 </script>
 </body>

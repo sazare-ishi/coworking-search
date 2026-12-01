@@ -20,7 +20,10 @@
    "price": "無料",
    "extras": "要確認",
    "id": "f1",
-   "muni": "千代田区"
+   "muni": "千代田区",
+   "lat": 35.680022,
+   "lng": 139.763447,
+   "approxPin": false
   },
   {
    "name": "Startup Hub Tokyo TAMA",
@@ -41,7 +44,10 @@
    "price": "無料",
    "extras": "要確認",
    "id": "f2",
-   "muni": "立川市"
+   "muni": "立川市",
+   "lat": 35.707447,
+   "lng": 139.40441,
+   "approxPin": false
   },
   {
    "name": "赤羽イノベーションサイト",
@@ -62,7 +68,10 @@
    "price": "無料",
    "extras": "要確認",
    "id": "f3",
-   "muni": "北区"
+   "muni": "北区",
+   "lat": 35.780738,
+   "lng": 139.720619,
+   "approxPin": false
   },
   {
    "name": "PlanT(日野市多摩平の森産業連携センター)",
@@ -83,7 +92,10 @@
    "price": "要確認",
    "extras": "プロジェクトルーム・イベントスペース・チャレンジショップ",
    "id": "f4",
-   "muni": "日野市"
+   "muni": "日野市",
+   "lat": 35.66357,
+   "lng": 139.381696,
+   "approxPin": false
   },
   {
    "name": "K-NIC(Kawasaki-NEDO Innovation Center)",
@@ -104,7 +116,10 @@
    "price": "無料",
    "extras": "要確認",
    "id": "f5",
-   "muni": "川崎市"
+   "muni": "川崎市",
+   "lat": 35.529545,
+   "lng": 139.693133,
+   "approxPin": false
   },
   {
    "name": "SHINみなとみらい",
@@ -126,7 +141,10 @@
    "extras": "要確認",
    "id": "f6",
    "muni": "横浜市",
-   "lunchArea": "神奈川県横浜市 みなとみらい"
+   "lunchArea": "神奈川県横浜市 みなとみらい",
+   "lat": 35.457124,
+   "lng": 139.630645,
+   "approxPin": false
   },
   {
    "name": "Work Place Market ARUYO ODAWARA",
@@ -147,7 +165,10 @@
    "price": "1,500円/日(キャッシュレスのみ・要予約)",
    "extras": "要確認",
    "id": "f7",
-   "muni": "小田原市"
+   "muni": "小田原市",
+   "lat": 35.256048,
+   "lng": 139.159057,
+   "approxPin": false
   },
   {
    "name": "AGORA Hon-atsugi",
@@ -168,7 +189,10 @@
    "price": "フリースペース月14,000円(デイタイム8,900円)",
    "extras": "個室・固定ブース",
    "id": "f8",
-   "muni": "厚木市"
+   "muni": "厚木市",
+   "lat": 35.439924,
+   "lng": 139.366469,
+   "approxPin": false
   },
   {
    "name": "創業プラザあいち",
@@ -189,7 +213,10 @@
    "price": "無料",
    "extras": "要確認",
    "id": "f9",
-   "muni": "名古屋市"
+   "muni": "名古屋市",
+   "lat": 35.17007,
+   "lng": 136.887272,
+   "approxPin": false
   },
   {
    "name": "NAGOYA INNOVATOR'S GARAGE",
@@ -210,7 +237,10 @@
    "price": "要確認",
    "extras": "交流スペース(Annex)",
    "id": "f10",
-   "muni": "名古屋市"
+   "muni": "名古屋市",
+   "lat": 35.165759,
+   "lng": 136.905971,
+   "approxPin": false
   },
   {
    "name": "なごのキャンパス",
@@ -231,7 +261,10 @@
    "price": "要確認",
    "extras": "個室(プライベートオフィス)・シェアオフィス",
    "id": "f11",
-   "muni": "名古屋市"
+   "muni": "名古屋市",
+   "lat": 35.176178,
+   "lng": 136.888086,
+   "approxPin": false
   },
   {
    "name": "STATION Ai",
@@ -252,7 +285,10 @@
    "price": "要確認",
    "extras": "要確認",
    "id": "f12",
-   "muni": "名古屋市"
+   "muni": "名古屋市",
+   "lat": 35.154938,
+   "lng": 136.920089,
+   "approxPin": false
   },
   {
    "name": "Neo work-Gifu(岐阜市リモートオフィス)",
@@ -273,7 +309,10 @@
    "price": "ビジター550円/3時間・1,100円/日、月額3,300円〜",
    "extras": "個室10室・固定席",
    "id": "f13",
-   "muni": "岐阜市"
+   "muni": "岐阜市",
+   "lat": 35.410015,
+   "lng": 136.759536,
+   "approxPin": false
   },
   {
    "name": "YOROffice(養老町テレワーク施設)",
@@ -294,7 +333,10 @@
    "price": "ドロップイン4時間2,000円(町民600円)、個人会員月12,000円〜",
    "extras": "個室3室・会議室",
    "id": "f14",
-   "muni": "養老町"
+   "muni": "養老町",
+   "lat": 35.26707,
+   "lng": 136.552017,
+   "approxPin": false
   },
   {
    "name": "コネクトベース垂井",
@@ -315,7 +357,10 @@
    "price": "コワーキング月6,600円",
    "extras": "個室4室・クラフトスペース・会議室",
    "id": "f15",
-   "muni": "垂井町"
+   "muni": "垂井町",
+   "lat": 35.370021,
+   "lng": 136.524196,
+   "approxPin": false
   },
   {
    "name": "むすぶテラス",
@@ -336,7 +381,10 @@
    "price": "コワーキング月5,500円",
    "extras": "個室(サテライトオフィス)3室",
    "id": "f16",
-   "muni": "安八町"
+   "muni": "安八町",
+   "lat": 35.360834,
+   "lng": 136.668692,
+   "approxPin": false
   },
   {
    "name": "天竜トライアルオフィス",
@@ -357,7 +405,10 @@
    "price": "無料",
    "extras": "なし(ミーティングテーブルのみ)",
    "id": "f17",
-   "muni": "浜松市"
+   "muni": "浜松市",
+   "lat": 34.86453,
+   "lng": 137.815796,
+   "approxPin": false
   },
   {
    "name": "Startup Cross Hamamatsu",
@@ -379,7 +430,10 @@
    "extras": "要確認",
    "id": "f18",
    "muni": "浜松市",
-   "lunchArea": "静岡県浜松市中央区 ザザシティ浜松"
+   "lunchArea": "静岡県浜松市中央区 ザザシティ浜松",
+   "lat": 34.704249,
+   "lng": 137.731901,
+   "approxPin": true
   },
   {
    "name": "WORX新富士",
@@ -400,7 +454,10 @@
    "price": "550円/3時間〜(市ページ)",
    "extras": "会議室(二次情報)",
    "id": "f19",
-   "muni": "富士市"
+   "muni": "富士市",
+   "lat": 35.136468,
+   "lng": 138.667007,
+   "approxPin": false
   },
   {
    "name": "菊川市産業支援センターEnGAWA",
@@ -421,7 +478,10 @@
    "price": "ドロップイン550円/2時間〜(2024年市広報)",
    "extras": "相談室・会議室(会員のみ)・カフェ",
    "id": "f20",
-   "muni": "菊川市"
+   "muni": "菊川市",
+   "lat": 34.766023,
+   "lng": 138.08378,
+   "approxPin": false
   },
   {
    "name": "シビック・イノベーション拠点スナバ",
@@ -442,7 +502,10 @@
    "price": "月8,250円(二次情報)/エントランス500円・4時間まで(二次情報)",
    "extras": "2・3階貸しオフィス・イベントスペース",
    "id": "f21",
-   "muni": "塩尻市"
+   "muni": "塩尻市",
+   "lat": 36.113404,
+   "lng": 137.949913,
+   "approxPin": false
   },
   {
    "name": "ワークテラス佐久",
@@ -463,7 +526,10 @@
    "price": "500円/3時間、1,000円/日",
    "extras": "シェアオフィス5室・会議室",
    "id": "f22",
-   "muni": "佐久市"
+   "muni": "佐久市",
+   "lat": 36.242432,
+   "lng": 138.466709,
+   "approxPin": false
   },
   {
    "name": "いいづなコネクトWEST",
@@ -484,7 +550,10 @@
    "price": "要確認",
    "extras": "食堂・ジム・シャワー(報道)",
    "id": "f23",
-   "muni": "飯綱町"
+   "muni": "飯綱町",
+   "lat": 36.744333,
+   "lng": 138.238702,
+   "approxPin": true
   },
   {
    "name": "いいづなコネクトEAST",
@@ -505,7 +574,10 @@
    "price": "要確認",
    "extras": "宿泊室・企業入居(報道)",
    "id": "f24",
-   "muni": "飯綱町"
+   "muni": "飯綱町",
+   "lat": 36.762996,
+   "lng": 138.287712,
+   "approxPin": true
   },
   {
    "name": "富士見 森のオフィス",
@@ -526,7 +598,10 @@
    "price": "要確認",
    "extras": "個室8室・会議室3室・食堂(報道)",
    "id": "f25",
-   "muni": "富士見町"
+   "muni": "富士見町",
+   "lat": 35.861942,
+   "lng": 138.205369,
+   "approxPin": true
   }
  ],
  "municipalities": [
