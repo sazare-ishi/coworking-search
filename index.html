@@ -292,7 +292,7 @@ footer p{margin:6px 0}
       <h2>${esc(f.name)}</h2>
       <div class="place">${esc(f.pref)} ${esc(f.city)}</div>
       ${f.approxPin?'<p class="pin-note">地図のピンはおおよその位置です</p>':''}
-      <div class="badges"><span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">確認日 ${esc(f.checked)}</span></div>
+      <div class="badges"><span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">${/^\d{4}-\d{2}-\d{2}$/.test(f.checked)?"確認日":"情報の時点"} ${esc(f.checked)}</span></div>
       <dl>${[['作業場所',f.space],['料金',f.price],['利用条件',f.conditions],['開館',f.hours],['休館',f.closed],['住所',f.address],['併設',f.extras],['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
       <div class="links">
         ${f.officialUrl?`<a href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイト</a>`:''}
