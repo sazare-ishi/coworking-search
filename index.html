@@ -111,6 +111,8 @@ footer p{margin:6px 0}
     a=a.split(/[\s0-9０-９]/)[0];
     return a.length>f.pref.length?a:f.pref+f.city;
   };
+  // お店さがしの検索語: 料理名(かっこ書きは外す)+「ランチ」+町名。「ランチ」がないと観光地が出る
+  const lunchQuery=(dish,f)=>dish.replace(/[((][^))]*[))]/g,'').trim()+' ランチ '+lunchArea(f);
   // 施設そのものの地図: 住所(番地つき)+施設名
   const placeQuery=f=>{
     const a=f.address.replace(/[((][^))]*[))]/g,'').trim();
@@ -135,14 +137,14 @@ footer p{margin:6px 0}
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
       <p>${esc(d.summary)}</p>
       <div class="credit"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.credit)}</a>(${esc(d.processed)})</div>
-      <div class="links" style="margin:6px 0 0"><a href="${gmaps(d.name+' '+lunchArea(f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`;
+      <div class="links" style="margin:6px 0 0"><a href="${gmaps(lunchQuery(d.name,f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`;
   }
   function panelHtml(kind,f){
     const m=muniOf(f);
     if(kind==='teiban'){
       return `<h3>${esc(m.name)}の定番グルメ</h3>`+m.teiban.map(t=>`<div class="item"><div class="nm">${esc(t.name)}</div>
         <div class="credit">出典:<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source)}</a></div>
-        <div class="links" style="margin:6px 0 0"><a href="${gmaps(t.name+' '+lunchArea(f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`).join('');
+        <div class="links" style="margin:6px 0 0"><a href="${gmaps(lunchQuery(t.name,f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`).join('');
     }
     if(kind==='gyoko'){
       return `<h3>${esc(m.name)}の漁港</h3>`+m.ports.map(p=>`<div class="item"><div class="nm">${esc(p)}漁港</div>
