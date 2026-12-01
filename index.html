@@ -98,7 +98,7 @@ footer p{margin:6px 0}
 <script>
 (async function(){
   const PREFS=['岐阜県','愛知県','東京都','神奈川県','静岡県','長野県'];
-  const data=await (await fetch('data.json')).json();
+  const data=await (await fetch('data.json',{cache:'no-cache'})).json();
   const dishById=Object.fromEntries(data.dishes.map(d=>[d.id,d]));
   const muniOf=f=>data.municipalities.find(m=>m.pref===f.pref&&m.name===f.muni);
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
