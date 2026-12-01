@@ -1,8 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <rect width="512" height="512" fill="#ffffff"/>
-  <path d="M256 76 A180 180 0 0 0 256 436 Z" fill="#e3ebf8"/>
-  <path d="M256 76 A180 180 0 0 1 256 436 Z" fill="#fdeadb"/>
-  <circle cx="256" cy="256" r="180" fill="none" stroke="#9aa9c6" stroke-width="6"/>
-  <line x1="256" y1="76" x2="256" y2="436 stroke="#9aa9c6" stroke-width="4"/>
-  <text x="256" y="308" text-anchor="middle" font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif" font-weight="700" font-size="150" fill="#2b2f36">半</text>
+  <rect width="512" height="512" fill="#eaf1fb"/>
+  <circle cx="376" cy="128" r="48" fill="#f6c99a"/>
+  <path d="M-20 360 L150 168 L248 270 L330 196 L540 360 Z" fill="#cfe2f0"/>
+  <path d="M150 168 L184 206 L166 200 L148 212 L130 198 Z" fill="#ffffff"/>
+  <path d="M330 196 L362 222 L344 218 L328 228 L312 216 Z" fill="#ffffff"/>
+  <path d="M0 330 Q140 300 256 318 T512 316 V512 H0 Z" fill="#d7ebcd"/>
+  <!-- ノートPC -->
+  <rect x="166" y="262" width="180" height="120" rx="10" fill="#ffffff" stroke="#5d6f8f" stroke-width="10"/>
+  <rect x="184" y="280" width="144" height="84" rx="4" fill="#e6eefa"/>
+  <path d="M136 396 H376 L364 418 Q360 424 352 424 H160 Q152 424 148 418 Z" fill="#ffffff" stroke="#5d6f8f" stroke-width="10" stroke-linejoin="round"/>
 </svg>
