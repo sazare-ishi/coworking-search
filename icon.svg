@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <path d="M256 76 A180 180 0 0 0 256 436 Z" fill="#e3ebf8"/>
+  <path d="M256 76 A180 180 0 0 1 256 436 Z" fill="#fdeadb"/>
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#9aa9c6" stroke-width="6"/>
+  <line x1="256" y1="76" x2="256" y2="436 stroke="#9aa9c6" stroke-width="4"/>
+  <text x="256" y="308" text-anchor="middle" font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif" font-weight="700" font-size="150" fill="#2b2f36">半</text>
+</svg>
