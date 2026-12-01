@@ -129,7 +129,7 @@ footer p{margin:6px 0}
     <div class="sugg" id="sugg" hidden></div>
   </div>
   <div class="chips" id="prefs"></div>
-  <details class="prefpick" id="prefpick"><summary>都道府県から選ぶ(47都道府県)</summary><div id="regions"></div></details>
+  <details class="prefpick" id="prefpick"><summary>すべての都道府県から選ぶ(47都道府県)</summary><div id="regions"></div></details>
   <div id="map" role="region" aria-label="施設の地図"></div>
   <p class="msg" id="msg" aria-live="polite"></p>
   <p class="maphint">地図を動かすと、表示されている範囲の施設が下に並びます。ピンを押すとその施設のカードに移ります。</p>
@@ -215,7 +215,8 @@ footer p{margin:6px 0}
   map.on('dragstart',()=>msg(''));
   const countIn=p=>data.facilities.filter(f=>f.pref===p).length;
   const prefBox=document.getElementById('prefs');
-  const quick=[['全国',''],...PREFS.filter(countIn).map(p=>[p,p])];
+  const MAJOR=['北海道','東京都','神奈川県','静岡県','愛知県','岐阜県','長野県','京都府','大阪府','兵庫県','福岡県'];
+  const quick=[['全国',''],...MAJOR.filter(p=>PREFS.includes(p)).map(p=>[p,p])];
   quick.forEach(([label,p])=>{const b=document.createElement('button');b.className='chip';b.textContent=label;b.onclick=()=>goPref(p);prefBox.appendChild(b);});
   const REGIONS=[['北海道・東北',0,7],['関東',7,14],['中部',14,23],['近畿',23,30],['中国',30,35],['四国',35,39],['九州・沖縄',39,47]];
   document.getElementById('regions').innerHTML=REGIONS.map(([nm,a,b])=>`<div class="region"><div class="region-name">${nm}</div><div class="chips">`+
