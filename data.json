@@ -125,7 +125,8 @@
    "price": "無料(採択者)",
    "extras": "要確認",
    "id": "f6",
-   "muni": "横浜市"
+   "muni": "横浜市",
+   "lunchArea": "神奈川県横浜市 みなとみらい"
   },
   {
    "name": "Work Place Market ARUYO ODAWARA",
@@ -377,7 +378,8 @@
    "price": "要確認",
    "extras": "要確認",
    "id": "f18",
-   "muni": "浜松市"
+   "muni": "浜松市",
+   "lunchArea": "静岡県浜松市中央区 ザザシティ浜松"
   },
   {
    "name": "WORX新富士",

@@ -106,6 +106,7 @@ footer p{margin:6px 0}
   const gsearch=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
   // お店さがし用: 番地・ビル名を外して「都県+市区町村+町名」まで(番地まで入れるとビル1件に飛ぶため)
   const lunchArea=f=>{
+    if(f.lunchArea) return f.lunchArea;
     let a=f.address.replace(/[((][^))]*[))]/g,'').trim();
     if(!a.startsWith(f.pref)) return f.pref+f.city;
     a=a.split(/[\s0-9０-９]/)[0];
@@ -137,7 +138,9 @@ footer p{margin:6px 0}
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
       <p>${esc(d.summary)}</p>
       <div class="credit"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.credit)}</a>(${esc(d.processed)})</div>
-      <div class="links" style="margin:6px 0 0"><a href="${gmaps(lunchQuery(d.name,f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`;
+      <div class="links" style="margin:6px 0 0">${d.kind==='伝統食'
+        ?`<a href="${gmaps(d.name.replace(/[((][^))]*[))]/g,'')+' 販売 '+lunchArea(f))}" target="_blank" rel="noopener">買える店を探す(Googleマップ)</a>`
+        :`<a href="${gmaps(lunchQuery(d.name,f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a>`}</div></div>`;
   }
   function panelHtml(kind,f){
     const m=muniOf(f);
@@ -154,7 +157,7 @@ footer p{margin:6px 0}
     const local=m.localDishes.map(id=>dishById[id]);
     const localIds=new Set(m.localDishes);
     const seen=new Set(local.map(d=>d.name));
-    const pref=data.dishes.filter(d=>d.pref===f.pref&&!localIds.has(d.id)&&!seen.has(d.name)&&(seen.add(d.name),true));
+    const pref=data.dishes.filter(d=>d.pref===f.pref&&!localIds.has(d.id)&&!seen.has(d.name)&&(seen.add(d.name),true)).sort((a,b)=>(a.kind==='伝統食')-(b.kind==='伝統食'));
     let h='';
     if(local.length) h+=`<h3>${esc(m.name)}ゆかりの郷土料理・伝統食</h3>`+local.map(d=>dishItem(d,f)).join('');
     h+=`<h3>${esc(f.pref)}の郷土料理・伝統食</h3><div class="pref-list">`+pref.slice(0,5).map(d=>dishItem(d,f)).join('')+`</div>`;
