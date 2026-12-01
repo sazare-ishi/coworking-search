@@ -1826,6 +1826,30 @@
    "approxPin": true,
    "extras": "要確認",
    "id": "f76"
+  },
+  {
+   "name": "港区立産業振興センター コワーキングスペース/ビジネスサポートファクトリー",
+   "pref": "東京都",
+   "city": "港区",
+   "muni": "港区",
+   "fee": "有料",
+   "space": "コワーキングスペース・ビジネスサポートファクトリー(機器あり)・ワークルーム・会議室",
+   "conditions": "会員制(法人・個人。区内外の料金差なし)。12歳以上、中学生は保護者同伴",
+   "hours": "月〜土 9:00〜21:30、日 9:00〜17:00",
+   "closed": "年末年始(12/31・1/1)・臨時休館日",
+   "address": "東京都港区芝5-36-4 札の辻スクエア9階",
+   "operator": "港区(港区立産業振興センター。指定管理者が運営。構成団体に株式会社キャンパスクリエイト)",
+   "status": "公式で確認",
+   "note": "JR田町駅から徒歩4分。2022年4月開設。ロッカー・印刷機・機器の利用は別料金",
+   "officialUrl": "https://minato-sansin.com/coworking/",
+   "sourceUrl": "https://minato-sansin.com/wp-content/uploads/2026/03/9F_CWBSF_kiyaku20260401.pdf",
+   "checked": "2026-12-02",
+   "price": "個人 1日1,800円・1時間450円/月18,000円/法人 月18,000円〜23,400円",
+   "extras": "ワークルーム・会議室・ホール(10・11階)",
+   "lat": 35.647133,
+   "lng": 139.746672,
+   "approxPin": true,
+   "id": "f77"
   }
  ],
  "municipalities": [
@@ -2753,6 +2777,14 @@
   {
    "pref": "福島県",
    "name": "楢葉町",
+   "ports": [],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "localDishes": [],
+   "teiban": []
+  },
+  {
+   "pref": "東京都",
+   "name": "港区",
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
