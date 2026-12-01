@@ -746,6 +746,30 @@
    "extras": "要確認",
    "approxPin": false,
    "id": "f31"
+  },
+  {
+   "name": "京都リサーチパーク GOCONC-biz(パーソナルブース・ミーティングルーム)",
+   "pref": "京都府",
+   "city": "京都市下京区",
+   "fee": "有料",
+   "space": "個室ブース6室(モニター・Wi-Fi)と少人数ミーティングルーム",
+   "conditions": "ネット予約(1時間単位)",
+   "hours": "8:00〜21:00",
+   "closed": "要確認",
+   "address": "京都府京都市下京区中堂寺粟田町91 京都リサーチパーク10号館",
+   "operator": "京都リサーチパーク株式会社(民間・大阪ガス都市開発の100%子会社)",
+   "status": "一部二次情報",
+   "note": "民間運営。京都府・京都市の支援機関が入居する研究団地で、KRP社は京都市の創業支援計画の支援事業者でもある。料金・時間は会議室仲介サイトの掲載情報",
+   "officialUrl": "https://www.krp.co.jp/kaigi/",
+   "sourceUrl": "https://www.kaigishitu.com/detail/39838/",
+   "checked": "2026-12-01",
+   "price": "個室ブース1時間600円ほど",
+   "muni": "京都市下京区",
+   "lat": 34.995056,
+   "lng": 135.737601,
+   "extras": "カフェ(GOCONC)併設",
+   "approxPin": false,
+   "id": "f32"
   }
  ],
  "municipalities": [
@@ -1353,6 +1377,14 @@
   {
    "pref": "兵庫県",
    "name": "芦屋市",
+   "ports": [],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "localDishes": [],
+   "teiban": []
+  },
+  {
+   "pref": "京都府",
+   "name": "京都市下京区",
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
