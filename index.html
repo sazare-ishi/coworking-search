@@ -269,7 +269,7 @@ footer p{margin:6px 0}
       msg(n?'':'現在地の近くには、まだ登録した施設がありません。地図を広げてみてください。');
     },err=>{locBtn.disabled=false;msg(err.code===1?'位置情報の利用が許可されていません。ブラウザの設定で許可すると使えます。':'現在地を取得できませんでした。');},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
   };
-  document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));buildRegions();syncMarkers();map.setView([37.5,137.5],5);msg(state.cat==='library'&&!data.facilities.some(inCat)?'PC可能図書館は順次追加します。':'');render(true);});
+  document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));buildRegions();syncMarkers();map.setView([37.5,137.5],5);msg(state.cat==='library'?'持ち込みPCが使えると公式資料で確認できた図書館だけを載せています。載っていない図書館は「使えない」ではなく「未確認」です。':'');render(true);});
   document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
