@@ -620,7 +620,17 @@
      "url": "https://visit-chiyoda.tokyo/app/spot/detail/500",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "1947年に麹町区と神田区が一つになって生まれた区。皇居を中心に江戸のころから東京の中心地として発展し、いまも国の政治・経済の機関が集まっています。",
+    "sources": [
+     {
+      "name": "国土交通省「まちの概要 千代田区」",
+      "url": "https://www.mlit.go.jp/road/road/bicycle/introduce/pdf/07_machi_chiyoda.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "東京都",
@@ -630,7 +640,17 @@
    "localDishes": [
     "d1"
    ],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1922年に立川飛行場ができ、飛行場とともに大きくなった町。戦後は米軍基地の町となり、1963年に砂川町と合併。1977年に基地が全面返還され、その跡地で新しいまちづくりが進みました。",
+    "sources": [
+     {
+      "name": "立川市図書館「立川の地名の由来について調べよう」",
+      "url": "https://www.library.tachikawa.tokyo.jp/images/upload/19_tachikawachimei.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "東京都",
@@ -640,7 +660,17 @@
    "localDishes": [
     "d1"
    ],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "武蔵野台地の崖線が区を南北に走り、湧き水や緑の多い地形です。その景色から、王子は江戸時代を代表する行楽地でした。いまは23区でいちばんJRの駅が多い区(11駅)です。",
+    "sources": [
+     {
+      "name": "北区「北区の産業2023」",
+      "url": "https://www.city.kita.tokyo.jp/sangyoshinko/sangyo/chiiki/documents/kitakunosangyo2023.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "東京都",
@@ -650,7 +680,21 @@
    "localDishes": [
     "d1"
    ],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "甲州道中の宿場・日野宿があった町。名主の佐藤彦五郎が開いた天然理心流の道場で近藤勇や土方歳三らが稽古し、のちの新選組につながりました。彦五郎の屋敷「日野宿本陣」(1864年完成)は都内で唯一残る本陣建築です。",
+    "sources": [
+     {
+      "name": "日野市 広報(2017年12月)",
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/006/683/171201_02-03.pdf"
+     },
+     {
+      "name": "日野市 広報(2021年9月)",
+      "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/018/040/0901/210901_02-03.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "神奈川県",
@@ -667,7 +711,17 @@
      "url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000179/179981/actions/c-724820241226/",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は東海道の宿場町として栄え、川崎大師や六郷の渡し跡にその名残があります。第一次世界大戦のころから、多摩川の水と大都市の隣という立地を生かして工場が集まり、1924年に市になりました。",
+    "sources": [
+     {
+      "name": "川崎市「川崎市の都市計画」第1章",
+      "url": "https://www.city.kawasaki.jp/500/cmsfiles/contents/0000185/185908/01kawasakitosikeikaku.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "神奈川県",
@@ -694,7 +748,21 @@
      "url": "https://www.welcome.city.yokohama.jp/gourmet/original.php",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "1859年の開港で外国との貿易の窓口となり、生糸や茶が主な輸出品でした。1889年に市になり、明治以降は日本を代表する国際貿易港として発展しました。",
+    "sources": [
+     {
+      "name": "横浜市「横浜市のあゆみ」",
+      "url": "https://www.city.yokohama.lg.jp/faq/kukyoku/zaisei/zaisei-gyosei/20211015162218837.html"
+     },
+     {
+      "name": "横浜市港湾局「横浜港の歴史」",
+      "url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/manabu/rekishi/history1.html"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "神奈川県",
@@ -724,7 +792,21 @@
      "url": "https://www.pref.kanagawa.jp/docs/m2g/cnt/f533448/p1203021.html",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "戦国時代、北条氏が5代約100年にわたって小田原城を拠点に関東へ勢力を広げました。1590年の豊臣秀吉の小田原攻めで北条氏は滅び、江戸時代は箱根越えを控えた東海道の城下町・宿場町として賑わいました。",
+    "sources": [
+     {
+      "name": "小田原市「小田原の歴史年表」",
+      "url": "https://www.city.odawara.kanagawa.jp/global-image/units/86191/1-20120314164249.pdf"
+     },
+     {
+      "name": "小田原市 資料(宿場町の歴史)",
+      "url": "https://www.city.odawara.kanagawa.jp/global-image/units/710486/1-20251217101754_b694204c285233.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "神奈川県",
@@ -741,7 +823,21 @@
      "url": "https://kanagawa-kankou.or.jp/features/326",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代の厚木村は、相模川の舟運の中継地で、大山へ向かう街道の宿場町・商人町として栄えました。1831年に訪れた渡辺崋山がその賑わいを都にたとえたと伝わります。1955年に1町4村が合併して厚木市になりました。",
+    "sources": [
+     {
+      "name": "厚木市 統計書「市域の変遷」",
+      "url": "https://www.city.atsugi.kanagawa.jp/material/files/group/9/tokeisyo1p.pdf"
+     },
+     {
+      "name": "厚木市「厚木市の主な出来事」",
+      "url": "https://www.city.atsugi.kanagawa.jp/material/files/group/6/R1--dkg-p.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "愛知県",
@@ -782,7 +878,21 @@
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/013/748/r6kankokenteip16-21_.pdf",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "1610年に徳川家康が名古屋城の築城を始め、清洲の人々が町ごと移り住む「清洲越し」で城下町ができました。尾張徳川家の城下町として江戸・大坂・京に次ぐ都市に育ち、1889年に市になりました。",
+    "sources": [
+     {
+      "name": "名古屋市「名古屋のあゆみ」",
+      "url": "https://www.city.nagoya.jp/shisei/gaiyou/1013729/1013736.html"
+     },
+     {
+      "name": "名古屋市「名古屋の歴史(統計年鑑)」",
+      "url": "https://www.city.nagoya.jp/shisei/toukei/1003703/1004106/1004128.html"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "岐阜県",
@@ -799,7 +909,17 @@
      "url": "https://www.kankou-gifu.jp/gourmet/detail_6332.html",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "斎藤道三や織田信長が拠点にした岐阜城のふもとの町で、戦国時代に天下の要所として名が広まりました。江戸時代は尾張藩領の商工の町として、加納は中山道の宿場町として発展。1300年以上続く長良川の鵜飼も受け継がれています。",
+    "sources": [
+     {
+      "name": "岐阜市「まちなか博士」資料編(沿革)",
+      "url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/005/148/r6shiryouhenn.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "岐阜県",
@@ -814,7 +934,17 @@
      "url": "https://www.kankou-gifu.jp/blog/detail_341.html",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "滝の水が酒に変わったという親孝行の伝説が残る「養老の滝」がある町。養老神社の菊水泉は、717年に元正天皇が訪れて浴びたと伝わる泉で、名水百選にも選ばれています。",
+    "sources": [
+     {
+      "name": "岐阜県「養老町の水の自慢」",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/114038.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "岐阜県",
@@ -822,7 +952,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/sub81.html",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "奈良時代、美濃国の役所「美濃国府」が今の府中地区に置かれていたことが発掘でわかっています(国史跡)。江戸時代の垂井宿は中山道の宿場で、名古屋方面へ向かう美濃路の起点でもある交通の要所でした。",
+    "sources": [
+     {
+      "name": "岐阜県観光連盟「美濃国府跡」",
+      "url": "https://www.kankou-gifu.jp/spot/detail_7048.html"
+     },
+     {
+      "name": "岐阜県観光連盟「中山道 垂井宿」",
+      "url": "https://www.kankou-gifu.jp/spot/detail_7082.html"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "岐阜県",
@@ -830,7 +974,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/sub81.html",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "長良川と揖斐川にはさまれた南北に細長い町で、標高は4〜7mほど。洪水から集落を守るため堤防で囲んだ「輪中」がいくつも作られてきました。1976年には長良川の堤防が切れる大水害も経験しています。",
+    "sources": [
+     {
+      "name": "国土交通省 木曽川下流河川事務所『KISSO』Vol.14",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/KISSO/pdf/kisso-VOL14.pdf"
+     },
+     {
+      "name": "同 『KISSO』Vol.118",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/KISSO/pdf/kisso_VOL118_210331.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "静岡県",
@@ -857,7 +1015,17 @@
      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/80596/29food.pdf",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "1570年、徳川家康が引間城を広げて浜松城と改め、29歳から17年間をここで過ごしました。のちの城主の多くが幕府の要職に就いたことから「出世城」と呼ばれます。近代にはスズキやヤマハなどの企業がこの地から生まれました。",
+    "sources": [
+     {
+      "name": "浜松市「出世の街 浜松」",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/ieyasu/promotion/index.html"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "静岡県",
@@ -867,7 +1035,21 @@
    "localDishes": [
     "d143"
    ],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "富士山のふもとで約3万年前から人が暮らしてきた土地。明治時代に入山瀬で洋紙づくりが始まり、やがて製紙工場が立ち並ぶ紙のまちになりました。1966年に吉原市・富士市・鷹岡町が合併して今の富士市が誕生しました。",
+    "sources": [
+     {
+      "name": "富士市「富士市3万年の歴史をたどる」",
+      "url": "https://www.city.fuji.shizuoka.jp/img14/ff07.pdf"
+     },
+     {
+      "name": "富士市「富士市の工業」(製紙の歴史)",
+      "url": "https://www.city.fuji.shizuoka.jp/documents/4429/rn2ola00000237i0.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "静岡県",
@@ -875,7 +1057,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-273.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2005年に菊川町と小笠町が合併してできた市。市の名前になった菊川は水量の少ない川で、昔はため池をたくさん作って日照りに備えました。のちに大井川から水を引く大井川用水が作られています。",
+    "sources": [
+     {
+      "name": "総務省統計局 e-Stat「廃置分合等情報」",
+      "url": "https://www.e-stat.go.jp/municipalities/cities/absorption-separation-of-municipalities?page=85"
+     },
+     {
+      "name": "国土交通省「菊川の歴史」",
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0504_kikukawa/0504_kikukawa_01.html"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "長野県",
@@ -890,7 +1086,17 @@
      "url": "https://www.city.toyonaka.osaka.jp/machi/kukou/link/kuukoushukou.files/shiojirishi.pdf",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "中山道の塩尻宿や奈良井宿などが置かれた街道の町。鳥居峠のふもとの奈良井宿は1978年に国の重要伝統的建造物群保存地区に選ばれ、木曾平沢は江戸時代から続く漆器の町です。",
+    "sources": [
+     {
+      "name": "文化庁「塩尻市奈良井・木曾平沢」(塩尻市作成)",
+      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/pdf/94428201_39.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "長野県",
@@ -908,7 +1114,21 @@
      "url": "https://www.pref.nagano.lg.jp/enchiku/documents/oisiiosakanajiten-5.pdf",
      "checked": "2026-12-01"
     }
-   ]
+   ],
+   "history": {
+    "text": "2005年に佐久市・臼田町・浅科村・望月町が合併して誕生。市内には幕末に築かれた星形の城「龍岡城五稜郭」(国史跡)があり、2025年には香坂山遺跡も国史跡に指定されました。",
+    "sources": [
+     {
+      "name": "佐久市 統計書「佐久市の主なできごと」",
+      "url": "https://www.city.saku.nagano.jp/shisei/profile/tokei/tokeisho/h22.files/file1348.pdf"
+     },
+     {
+      "name": "長野県 プレスリリース(2025年6月20日)",
+      "url": "https://www.pref.nagano.lg.jp/bunkashinko/happyou/documents/0620press.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "長野県",
@@ -916,7 +1136,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/sub81.html",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2005年に牟礼村と三水村が合併してできた町。旧牟礼村には北国街道の牟礼宿があり、加賀の前田家が参勤交代の途中に泊まりました。",
+    "sources": [
+     {
+      "name": "総務省統計局 e-Stat「廃置分合等情報」",
+      "url": "https://www.e-stat.go.jp/municipalities/cities/absorption-separation-of-municipalities/20590"
+     },
+     {
+      "name": "信州地域史料アーカイブ「上水内郡飯綱町の歴史」",
+      "url": "https://adeac.jp/viewitem/shinshu-chiiki/viewer/viewer/pf10-14/data/pf10-14.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   },
   {
    "pref": "長野県",
@@ -924,7 +1158,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/sub81.html",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "八ヶ岳の南麓、標高約880mに縄文時代中期の大きな集落跡「井戸尻遺跡」があります。1966年に国史跡となり、2025年には近くの曽利遺跡も加わって「井戸尻遺跡群」になりました。",
+    "sources": [
+     {
+      "name": "長野県 プレスリリース(2025年6月20日)",
+      "url": "https://www.pref.nagano.lg.jp/bunkashinko/happyou/documents/0620press.pdf"
+     }
+    ],
+    "checked": "2026-12-01"
+   }
   }
  ],
  "dishes": [
