@@ -6506,7 +6506,9 @@
    "id": "f271",
    "lat": 34.6628,
    "lng": 133.9402,
-   "approxPin": true
+   "approxPin": true,
+   "power": "あり(席は限られる)",
+   "wifi": "要確認"
   },
   {
    "name": "岡山市立幸町図書館",
@@ -6531,7 +6533,9 @@
    "id": "f272",
    "lat": 34.6628,
    "lng": 133.9402,
-   "approxPin": true
+   "approxPin": true,
+   "power": "あり(席は限られる)",
+   "wifi": "要確認"
   },
   {
    "name": "岡山市立浦安総合公園図書館",
@@ -6556,7 +6560,9 @@
    "id": "f273",
    "lat": 34.6628,
    "lng": 133.9402,
-   "approxPin": true
+   "approxPin": true,
+   "power": "あり(席は限られる)",
+   "wifi": "要確認"
   },
   {
    "name": "岡山市立灘崎図書館",
@@ -6581,7 +6587,9 @@
    "id": "f274",
    "lat": 34.6628,
    "lng": 133.9402,
-   "approxPin": true
+   "approxPin": true,
+   "power": "あり(席は限られる)",
+   "wifi": "要確認"
   },
   {
    "name": "岡山市立西大寺緑花公園緑の図書室",
@@ -6606,7 +6614,9 @@
    "id": "f275",
    "lat": 34.6628,
    "lng": 133.9402,
-   "approxPin": true
+   "approxPin": true,
+   "power": "あり(席は限られる)",
+   "wifi": "要確認"
   },
   {
    "name": "品川区立品川図書館",
@@ -6631,7 +6641,9 @@
    "id": "f276",
    "lat": 35.6119,
    "lng": 139.7231,
-   "approxPin": true
+   "approxPin": true,
+   "power": "要確認",
+   "wifi": "要確認"
   },
   {
    "name": "品川区立二葉図書館",
@@ -6656,7 +6668,9 @@
    "id": "f277",
    "lat": 35.6119,
    "lng": 139.7231,
-   "approxPin": true
+   "approxPin": true,
+   "power": "要確認",
+   "wifi": "要確認"
   },
   {
    "name": "品川区立荏原図書館",
@@ -6681,7 +6695,9 @@
    "id": "f278",
    "lat": 35.6119,
    "lng": 139.7231,
-   "approxPin": true
+   "approxPin": true,
+   "power": "要確認",
+   "wifi": "要確認"
   },
   {
    "name": "品川区立五反田図書館",
@@ -6706,7 +6722,9 @@
    "id": "f279",
    "lat": 35.6119,
    "lng": 139.7231,
-   "approxPin": true
+   "approxPin": true,
+   "power": "要確認",
+   "wifi": "要確認"
   },
   {
    "name": "品川区立大崎図書館",
@@ -6731,7 +6749,9 @@
    "id": "f280",
    "lat": 35.6119,
    "lng": 139.7231,
-   "approxPin": true
+   "approxPin": true,
+   "power": "要確認",
+   "wifi": "要確認"
   },
   {
    "name": "品川区立大崎図書館分館",
@@ -6756,7 +6776,9 @@
    "id": "f281",
    "lat": 35.6119,
    "lng": 139.7231,
-   "approxPin": true
+   "approxPin": true,
+   "power": "要確認",
+   "wifi": "要確認"
   },
   {
    "name": "品川区立八潮図書館",
@@ -6781,7 +6803,9 @@
    "id": "f282",
    "lat": 35.6119,
    "lng": 139.7231,
-   "approxPin": true
+   "approxPin": true,
+   "power": "要確認",
+   "wifi": "要確認"
   },
   {
    "name": "札幌市中央図書館",
@@ -6806,7 +6830,9 @@
    "muni": "札幌市中央区",
    "id": "f283",
    "lat": 43.0554,
-   "lng": 141.3373
+   "lng": 141.3373,
+   "power": "あり",
+   "wifi": "あり"
   },
   {
    "name": "福岡県立図書館",
@@ -6831,7 +6857,9 @@
    "muni": "福岡市東区",
    "id": "f284",
    "lat": 33.6512,
-   "lng": 130.4359
+   "lng": 130.4359,
+   "power": "あり(電源使用可能席)",
+   "wifi": "要確認"
   },
   {
    "name": "川崎市立川崎図書館",
@@ -6856,7 +6884,9 @@
    "muni": "川崎市川崎区",
    "id": "f285",
    "lat": 35.5244,
-   "lng": 139.7164
+   "lng": 139.7164,
+   "power": "あり(許可の範囲で)",
+   "wifi": "要確認"
   },
   {
    "name": "川崎市立中原図書館",
@@ -6881,7 +6911,9 @@
    "muni": "川崎市中原区",
    "id": "f286",
    "lat": 35.5784,
-   "lng": 139.6503
+   "lng": 139.6503,
+   "power": "あり(許可の範囲で)",
+   "wifi": "要確認"
   },
   {
    "name": "川崎市立宮前図書館",
@@ -6906,7 +6938,9 @@
    "muni": "川崎市宮前区",
    "id": "f287",
    "lat": 35.5885,
-   "lng": 139.5778
+   "lng": 139.5778,
+   "power": "あり(許可の範囲で)",
+   "wifi": "要確認"
   },
   {
    "name": "横浜市立保土ケ谷図書館",
@@ -6931,7 +6965,9 @@
    "approxPin": true,
    "id": "f288",
    "lat": 35.4554,
-   "lng": 139.587
+   "lng": 139.587,
+   "power": "あり",
+   "wifi": "あり(メール認証または事前登録が必要)"
   },
   {
    "name": "市川市立中央図書館 ビジネスルーム",
@@ -6956,7 +6992,9 @@
    "lng": 139.9233,
    "officialUrl": "https://www.city.ichikawa.lg.jp/library/",
    "sourceUrl": "https://www.city.ichikawa.lg.jp/common/library/guide/file/0000365943.pdf",
-   "id": "f289"
+   "id": "f289",
+   "power": "あり",
+   "wifi": "あり"
   },
   {
    "name": "市川市立行徳図書館 パソコンルーム",
@@ -6981,7 +7019,9 @@
    "lng": 139.9233,
    "officialUrl": "https://www.city.ichikawa.lg.jp/library/",
    "sourceUrl": "https://www.city.ichikawa.lg.jp/common/library/guide/file/0000365943.pdf",
-   "id": "f290"
+   "id": "f290",
+   "power": "要確認",
+   "wifi": "あり"
   }
  ],
  "municipalities": [
