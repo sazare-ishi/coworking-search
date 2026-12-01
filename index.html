@@ -103,6 +103,8 @@ footer p{margin:6px 0}
   const muniOf=f=>data.municipalities.find(m=>m.pref===f.pref&&m.name===f.muni);
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const gmaps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+  // 施設から目的地までの経路(Googleマップが今の道路状況で所要時間を出す)
+  const gdir=(from,to,mode)=>'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(from)+'&destination='+encodeURIComponent(to)+'&travelmode='+mode;
   const gsearch=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
   // お店さがし用: 番地・ビル名を外して「都県+市区町村+町名」まで(番地まで入れるとビル1件に飛ぶため)
   const lunchArea=f=>{
@@ -114,6 +116,8 @@ footer p{margin:6px 0}
   };
   // お店さがしの検索語: 料理名(かっこ書きは外す)+「ランチ」+町名。「ランチ」がないと観光地が出る
   const lunchQuery=(dish,f)=>dish.replace(/[((][^))]*[))]/g,'').trim()+' ランチ '+lunchArea(f);
+  // 経路の出発地: 番地まである住所はそのまま、ないものは施設名+市区町村
+  const originQuery=f=>{const a=f.address.replace(/[((][^))]*[))]/g,'').trim();return (a.startsWith(f.pref)&&/\d/.test(a))?a:f.name+' '+f.pref+f.city;};
   // 施設そのものの地図: 住所(番地つき)+施設名
   const placeQuery=f=>{
     const a=f.address.replace(/[((][^))]*[))]/g,'').trim();
@@ -151,7 +155,7 @@ footer p{margin:6px 0}
     }
     if(kind==='gyoko'){
       return `<h3>${esc(m.name)}の漁港</h3>`+m.ports.map(p=>`<div class="item"><div class="nm">${esc(p)}漁港</div>
-        <div class="links" style="margin:6px 0 0"><a href="${gsearch(p+'漁港 グルメ '+f.pref)}" target="_blank" rel="noopener">漁港グルメを検索(Google)</a></div></div>`).join('')
+        <div class="links" style="margin:6px 0 0"><a href="${gsearch(p+'漁港 グルメ '+f.pref)}" target="_blank" rel="noopener">漁港グルメを検索(Google)</a><a href="${gdir(originQuery(f),p+'漁港 '+f.pref,'driving')}" target="_blank" rel="noopener">施設から車で何分?</a><a href="${gdir(originQuery(f),p+'漁港 '+f.pref,'transit')}" target="_blank" rel="noopener">電車・バスで何分?</a></div></div>`).join('')
         +`<p class="credit">漁港名の出典:<a href="${esc(m.portSource)}" target="_blank" rel="noopener">水産庁 漁港一覧</a></p>`;
     }
     const local=m.localDishes.map(id=>dishById[id]);
