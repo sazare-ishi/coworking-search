@@ -27,6 +27,7 @@ h1{font-size:20px;margin:0 0 4px;font-weight:700}
 .lead strong{display:inline-block;color:var(--ink);font-size:15px;margin:2px 0 4px}
 main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 .filters{position:sticky;top:0;background:rgba(255,255,255,.96);padding:10px 0;border-bottom:1px solid var(--line);z-index:5}
+.cattabs{display:flex;gap:6px;margin:0 0 10px}.cattabs button{flex:1;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 10px;font-size:14px;cursor:pointer;color:var(--ink)}.cattabs button[aria-selected="true"]{background:#f1f4fb;border-color:#7b9ad6;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
 .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;color:var(--ink)}
 .chip[aria-pressed="true"]{background:#f1f4fb;border-color:#b9c7e6;font-weight:600}
@@ -120,6 +121,7 @@ footer p{margin:6px 0}
   <p class="lead"><strong>公的施設でひと仕事。そのあとは、その土地を楽しもう!</strong><br>全国の地図から、公的なコワーキングスペースと、その土地のお昼ごはんの探し方を。<br><span class="cover">施設は順次追加中です。</span></p>
 </header>
 <main>
+  <div class="cattabs" id="cattabs" role="tablist"><button type="button" role="tab" data-cat="cowork" aria-selected="true">コワーキングスペース</button><button type="button" role="tab" data-cat="library" aria-selected="false">PC可能図書館</button></div>
   <div class="mapbar">
     <label class="switch"><input type="checkbox" id="freeOnly"><span class="knob"></span>無料の施設だけ</label>
     <button type="button" class="locbtn" id="locate">◎ 現在地</button>
@@ -178,7 +180,9 @@ footer p{margin:6px 0}
   };
   const isFree=f=>f.fee.includes('無料');
   const needsCheck=f=>f.status==='要確認'||!/^2026-/.test(f.checked);
-  const state={free:false};
+  const state={free:false,cat:'cowork'};
+  const catOf=f=>f.cat==='library'?'library':'cowork';
+  const inCat=f=>catOf(f)===state.cat;
 
   document.getElementById('updated').textContent='データ更新日: '+data.updated;
   const PREF_COLOR={'東京都':'#7f9bd6','神奈川県':'#6fbfb2','愛知県':'#eba071','岐阜県':'#8cc06c','静岡県':'#e6bd4f','長野県':'#ab8ad6'};
@@ -193,9 +197,9 @@ footer p{margin:6px 0}
     m.on('click',()=>{const el=document.querySelector(`.card[data-id="${f.id}"]`); if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);}});
     markers[f.id]=m;
   });
-  const visibleFacilities=()=>data.facilities.filter(f=>!state.free||isFree(f));
+  const visibleFacilities=()=>data.facilities.filter(f=>inCat(f)&&(!state.free||isFree(f)));
   function fitTo(fs){const pts=fs.filter(f=>f.lat!=null).map(f=>[f.lat,f.lng]); if(pts.length===1) map.setView(pts[0],14); else if(pts.length) map.fitBounds(pts,{padding:[24,24]});}
-  function syncMarkers(){data.facilities.forEach(f=>{const m=markers[f.id]; if(!m) return; const show=!state.free||isFree(f); if(show&&!map.hasLayer(m)) m.addTo(map); if(!show&&map.hasLayer(m)) map.removeLayer(m);});}
+  function syncMarkers(){data.facilities.forEach(f=>{const m=markers[f.id]; if(!m) return; const show=inCat(f)&&(!state.free||isFree(f)); if(show&&!map.hasLayer(m)) m.addTo(map); if(!show&&map.hasLayer(m)) map.removeLayer(m);});}
   const msg=t=>{document.getElementById('msg').textContent=t||'';};
   // 都道府県の範囲: 施設があればその施設、なければ市区町村の代表点(離島で広がりすぎないよう端を少し落とす)
   function prefBounds(p){
@@ -207,20 +211,21 @@ footer p{margin:6px 0}
   }
   function goPref(p){
     const fs=visibleFacilities().filter(f=>!p||f.pref===p);
-    const all=data.facilities.filter(f=>!p||f.pref===p);
+    const all=data.facilities.filter(f=>inCat(f)&&(!p||f.pref===p));
     if(!p){map.setView([37.5,137.5],5);msg('');return;}
     if(fs.length){fitTo(fs);msg('');}
     else{map.fitBounds(prefBounds(p),{padding:[16,16]});msg(all.length?p+'には無料の施設がありません(切替をオフにすると表示されます)。':p+'の施設はまだ登録していません。順次追加します。');}
   }
   map.on('dragstart',()=>msg(''));
-  const countIn=p=>data.facilities.filter(f=>f.pref===p).length;
+  const countIn=p=>data.facilities.filter(f=>inCat(f)&&f.pref===p).length;
   const prefBox=document.getElementById('prefs');
   const MAJOR=['北海道','東京都','神奈川県','静岡県','愛知県','岐阜県','長野県','京都府','大阪府','兵庫県','福岡県'];
   const quick=[['全国',''],...MAJOR.filter(p=>PREFS.includes(p)).map(p=>[p,p])];
   quick.forEach(([label,p])=>{const b=document.createElement('button');b.className='chip';b.textContent=label;b.onclick=()=>goPref(p);prefBox.appendChild(b);});
   const REGIONS=[['北海道・東北',0,7],['関東',7,14],['中部',14,23],['近畿',23,30],['中国',30,35],['四国',35,39],['九州・沖縄',39,47]];
-  document.getElementById('regions').innerHTML=REGIONS.map(([nm,a,b])=>`<div class="region"><div class="region-name">${nm}</div><div class="chips">`+
-    PREFS.slice(a,b).map(p=>{const n=countIn(p);return `<button class="chip ${n?'has':'none'}" data-pref="${esc(p)}">${esc(p)}${n?`<span class="n">${n}</span>`:''}</button>`;}).join('')+'</div></div>').join('');
+  const buildRegions=()=>{document.getElementById('regions').innerHTML=REGIONS.map(([nm,a,b])=>`<div class="region"><div class="region-name">${nm}</div><div class="chips">`+
+    PREFS.slice(a,b).map(p=>{const n=countIn(p);return `<button class="chip ${n?'has':'none'}" data-pref="${esc(p)}">${esc(p)}${n?`<span class="n">${n}</span>`:''}</button>`;}).join('')+'</div></div>').join('');};
+  buildRegions();
   document.getElementById('regions').addEventListener('click',e=>{const b=e.target.closest('button[data-pref]');if(!b)return;goPref(b.dataset.pref);document.getElementById('prefpick').open=false;document.getElementById('map').scrollIntoView({behavior:'smooth',block:'nearest'});});
 
   // 市区町村名で探す
@@ -264,6 +269,7 @@ footer p{margin:6px 0}
       msg(n?'':'現在地の近くには、まだ登録した施設がありません。地図を広げてみてください。');
     },err=>{locBtn.disabled=false;msg(err.code===1?'位置情報の利用が許可されていません。ブラウザの設定で許可すると使えます。':'現在地を取得できませんでした。');},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
   };
+  document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));buildRegions();syncMarkers();map.setView([37.5,137.5],5);msg(state.cat==='library'&&!data.facilities.some(inCat)?'PC可能図書館は順次追加します。':'');render(true);});
   document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
