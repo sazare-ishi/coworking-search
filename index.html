@@ -104,9 +104,17 @@ footer p{margin:6px 0}
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const gmaps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
   const gsearch=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
-  const searchArea=f=>{
+  // お店さがし用: 番地・ビル名を外して「都県+市区町村+町名」まで(番地まで入れるとビル1件に飛ぶため)
+  const lunchArea=f=>{
+    let a=f.address.replace(/[((][^))]*[))]/g,'').trim();
+    if(!a.startsWith(f.pref)) return f.pref+f.city;
+    a=a.split(/[\s0-9０-９]/)[0];
+    return a.length>f.pref.length?a:f.pref+f.city;
+  };
+  // 施設そのものの地図: 住所(番地つき)+施設名
+  const placeQuery=f=>{
     const a=f.address.replace(/[((][^))]*[))]/g,'').trim();
-    return /\d/.test(a)?a:f.pref+f.city+(a&&!a.startsWith(f.pref)?' '+a:'');
+    return f.name+' '+(/\d/.test(a)?a:f.pref+f.city);
   };
   const isFree=f=>f.fee.includes('無料');
   const needsCheck=f=>f.status==='要確認'||!/^2026-/.test(f.checked);
@@ -127,18 +135,18 @@ footer p{margin:6px 0}
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
       <p>${esc(d.summary)}</p>
       <div class="credit"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.credit)}</a>(${esc(d.processed)})</div>
-      <div class="links" style="margin:6px 0 0"><a href="${gmaps(d.name+' '+searchArea(f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`;
+      <div class="links" style="margin:6px 0 0"><a href="${gmaps(d.name+' '+lunchArea(f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`;
   }
   function panelHtml(kind,f){
     const m=muniOf(f);
     if(kind==='teiban'){
       return `<h3>${esc(m.name)}の定番グルメ</h3>`+m.teiban.map(t=>`<div class="item"><div class="nm">${esc(t.name)}</div>
         <div class="credit">出典:<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source)}</a></div>
-        <div class="links" style="margin:6px 0 0"><a href="${gmaps(t.name+' '+searchArea(f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`).join('');
+        <div class="links" style="margin:6px 0 0"><a href="${gmaps(t.name+' '+lunchArea(f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`).join('');
     }
     if(kind==='gyoko'){
       return `<h3>${esc(m.name)}の漁港</h3>`+m.ports.map(p=>`<div class="item"><div class="nm">${esc(p)}漁港</div>
-        <div class="links" style="margin:6px 0 0"><a href="${gsearch(p+'漁港 グルメ')}" target="_blank" rel="noopener">漁港グルメを検索(Google)</a><a href="${gmaps(p+'漁港 食堂')}" target="_blank" rel="noopener">地図で探す</a></div></div>`).join('')
+        <div class="links" style="margin:6px 0 0"><a href="${gsearch(p+'漁港 グルメ')}" target="_blank" rel="noopener">漁港グルメを検索(Google)</a><a href="${gmaps(p+'漁港 食堂 '+f.pref)}" target="_blank" rel="noopener">地図で探す</a></div></div>`).join('')
         +`<p class="credit">漁港名の出典:<a href="${esc(m.portSource)}" target="_blank" rel="noopener">水産庁 漁港一覧</a></p>`;
     }
     const local=m.localDishes.map(id=>dishById[id]);
@@ -163,7 +171,7 @@ footer p{margin:6px 0}
         ${f.officialUrl?`<a href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイト</a>`:''}
         ${f.sourceUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">情報の出典</a>`:''}
         <a class="${needsCheck(f)?'check':''}" href="${gsearch(f.name+' '+f.city)}" target="_blank" rel="noopener">Googleで確認</a>
-        <a href="${gmaps(f.name+' '+searchArea(f))}" target="_blank" rel="noopener">地図</a>
+        <a href="${gmaps(placeQuery(f))}" target="_blank" rel="noopener">地図</a>
       </div>
       <div class="lunch">
         <div class="lunch-title">お昼はどうする?</div>
