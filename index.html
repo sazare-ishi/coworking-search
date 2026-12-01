@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>どこでもワーク&amp;… — 公的コワーキング検索</title>
-<meta name="description" content="岐阜・愛知・東京・神奈川・静岡・長野の公的なコワーキングスペースと、その土地のお昼ごはんの探し方。">
+<meta name="description" content="全国の地図から公的なコワーキングスペースを探せます。その土地のお昼ごはんの探し方も。">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -85,6 +85,24 @@ dt{color:var(--sub)} dd{margin:0}
 .switch input:checked+.knob::after{left:18px}
 #map{height:46vh;min-height:280px;max-height:520px;border:1px solid var(--line);border-radius:10px;z-index:0}
 .leaflet-container{font-family:inherit}
+.cover{font-size:12px;color:var(--sub)}
+.locbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;color:var(--ink);font-family:inherit}
+.locbtn:disabled{color:#b0b5bd}
+.searchbox{position:relative;margin:0 0 8px}
+.searchbox input{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:16px;font-family:inherit}
+.sugg{position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid var(--line);border-radius:8px;margin-top:2px;z-index:20;max-height:50vh;overflow:auto;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.sugg button{display:block;width:100%;text-align:left;border:none;border-bottom:1px solid var(--line);background:#fff;padding:8px 10px;font-size:14px;cursor:pointer;font-family:inherit;color:var(--ink)}
+.sugg button:last-child{border-bottom:none}
+.sugg button small{color:var(--sub);margin-left:6px}
+.sugg button:hover,.sugg button:focus{background:#f6f8fc}
+details.prefpick{margin:0 0 8px;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+details.prefpick summary{cursor:pointer;font-size:13px;color:var(--sub)}
+.region{margin:8px 0 0}
+.region-name{font-size:11px;color:var(--sub);margin:0 0 4px;padding-left:6px;border-left:2px solid #b9c7e6}
+.chip.has{border-color:#b9c7e6}
+.chip .n{font-size:11px;color:#3b5b9a;margin-left:3px}
+.chip.none{color:#8b919a}
+.msg{font-size:12px;color:var(--sub);margin:4px 0 0;min-height:1em}
 .maphint{font-size:11px;color:var(--sub);margin:4px 0 0}
 .card.flash{box-shadow:0 0 0 3px #d6e0f5}
 .pin-note{font-size:11px;color:var(--sub);margin:-4px 0 8px}
@@ -95,14 +113,21 @@ footer p{margin:6px 0}
 <body>
 <header>
   <h1>どこでもワーク&amp;…</h1>
-  <p class="lead"><strong>公的施設でひと仕事。そのあとは、その土地を楽しもう!</strong><br>岐阜・愛知・東京・神奈川・静岡・長野の公的なコワーキングスペースと、その土地のお昼ごはんの探し方。</p>
+  <p class="lead"><strong>公的施設でひと仕事。そのあとは、その土地を楽しもう!</strong><br>全国の地図から、公的なコワーキングスペースと、その土地のお昼ごはんの探し方を。<br><span class="cover">施設は順次追加中です(いま載っているのは 岐阜・愛知・東京・神奈川・静岡・長野)。</span></p>
 </header>
 <main>
   <div class="mapbar">
     <label class="switch"><input type="checkbox" id="freeOnly"><span class="knob"></span>無料の施設だけ</label>
+    <button type="button" class="locbtn" id="locate">◎ 現在地</button>
+  </div>
+  <div class="searchbox">
+    <input type="search" id="muniq" placeholder="市区町村名で探す(例: 垂井町、札幌市)" autocomplete="off" aria-label="市区町村名で探す" aria-controls="sugg">
+    <div class="sugg" id="sugg" hidden></div>
   </div>
   <div class="chips" id="prefs"></div>
+  <details class="prefpick" id="prefpick"><summary>都道府県から選ぶ(47都道府県)</summary><div id="regions"></div></details>
   <div id="map" role="region" aria-label="施設の地図"></div>
+  <p class="msg" id="msg" aria-live="polite"></p>
   <p class="maphint">地図を動かすと、表示されている範囲の施設が下に並びます。ピンを押すとその施設のカードに移ります。</p>
   <div class="count" id="count"></div>
   <div id="list"></div>
@@ -111,13 +136,13 @@ footer p{margin:6px 0}
   <p>施設の情報は、自治体や運営団体の公式ページなどをもとにまとめています(各施設の「確認日」時点)。料金や開館時間は変わることがあるので、出かける前に公式ページで確かめてください。「要確認」の施設は「Googleで確認」から最新の情報を探せます。</p>
   <p>郷土料理・伝統食の説明は、農林水産省ウェブサイト「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/">うちの郷土料理</a>」「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/">にっぽん伝統食図鑑</a>」の内容を元に要約・加工して作成しています(公共データ利用規約 第1.0版)。</p>
   <p>ご当地の定番グルメは、自治体や観光協会などの公式ページで紹介されている料理名だけを載せています。漁港名は水産庁の漁港一覧によります。お店の情報はこのサイトでは持たず、Googleの検索結果で探します。</p>
-  <p>地図は国土地理院の地理院タイル(淡色地図)を使っています。ピンの位置は Geolonia 住所データ(CC BY 4.0、国土交通省の位置参照情報が元)の町丁目の代表点で、建物の正確な位置ではありません。</p>
+  <p>地図は国土地理院の地理院タイル(淡色地図)を使っています。ピンの位置は Geolonia 住所データ(CC BY 4.0、国土交通省の位置参照情報が元)の町丁目の代表点で、建物の正確な位置ではありません。市区町村名で探したときの移動先も、同じデータの町丁目代表点から計算した目安の位置です。現在地はブラウザの位置情報を使い、端末の外には送りません。</p>
   <p id="updated"></p>
 </footer>
 <script>
 (async function(){
-  const PREFS=['岐阜県','愛知県','東京都','神奈川県','静岡県','長野県'];
-  const data=await (await fetch('data.json',{cache:'no-cache'})).json();
+  const [data,geo]=await Promise.all([fetch('data.json',{cache:'no-cache'}).then(r=>r.json()),fetch('munis.json').then(r=>r.json())]);
+  const PREFS=geo.prefs; // 全国47都道府県(JISコード順)
   const dishById=Object.fromEntries(data.dishes.map(d=>[d.id,d]));
   const muniOf=f=>data.municipalities.find(m=>m.pref===f.pref&&m.name===f.muni);
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -162,12 +187,73 @@ footer p{margin:6px 0}
   const visibleFacilities=()=>data.facilities.filter(f=>!state.free||isFree(f));
   function fitTo(fs){const pts=fs.filter(f=>f.lat!=null).map(f=>[f.lat,f.lng]); if(pts.length===1) map.setView(pts[0],14); else if(pts.length) map.fitBounds(pts,{padding:[24,24]});}
   function syncMarkers(){data.facilities.forEach(f=>{const m=markers[f.id]; if(!m) return; const show=!state.free||isFree(f); if(show&&!map.hasLayer(m)) m.addTo(map); if(!show&&map.hasLayer(m)) map.removeLayer(m);});}
+  const msg=t=>{document.getElementById('msg').textContent=t||'';};
+  // 都道府県の範囲: 施設があればその施設、なければ市区町村の代表点(離島で広がりすぎないよう端を少し落とす)
+  function prefBounds(p){
+    const pts=geo.munis.filter(m=>m[0]===p).map(m=>[m[3],m[4]]);
+    if(pts.length<6) return pts;
+    const q=(a,r)=>{const s=[...a].sort((x,y)=>x-y);return s[Math.floor(r*(s.length-1))];};
+    const la=pts.map(x=>x[0]),ln=pts.map(x=>x[1]);
+    return [[q(la,.05),q(ln,.05)],[q(la,.95),q(ln,.95)]];
+  }
+  function goPref(p){
+    const fs=visibleFacilities().filter(f=>!p||f.pref===p);
+    const all=data.facilities.filter(f=>!p||f.pref===p);
+    if(!p){map.setView([37.5,137.5],5);msg('');return;}
+    if(fs.length){fitTo(fs);msg('');}
+    else{map.fitBounds(prefBounds(p),{padding:[16,16]});msg(all.length?p+'には無料の施設がありません(切替をオフにすると表示されます)。':p+'の施設はまだ登録していません。順次追加します。');}
+  }
+  map.on('dragstart',()=>msg(''));
+  const countIn=p=>data.facilities.filter(f=>f.pref===p).length;
   const prefBox=document.getElementById('prefs');
-  ['',...PREFS].forEach(p=>{
-    const b=document.createElement('button');b.className='chip';b.textContent=p||'全体';
-    b.onclick=()=>{const fs=visibleFacilities().filter(f=>!p||f.pref===p); fitTo(fs.length?fs:data.facilities.filter(f=>!p||f.pref===p));};
-    prefBox.appendChild(b);
-  });
+  const quick=[['全国',''],...PREFS.filter(countIn).map(p=>[p,p])];
+  quick.forEach(([label,p])=>{const b=document.createElement('button');b.className='chip';b.textContent=label;b.onclick=()=>goPref(p);prefBox.appendChild(b);});
+  const REGIONS=[['北海道・東北',0,7],['関東',7,14],['中部',14,23],['近畿',23,30],['中国',30,35],['四国',35,39],['九州・沖縄',39,47]];
+  document.getElementById('regions').innerHTML=REGIONS.map(([nm,a,b])=>`<div class="region"><div class="region-name">${nm}</div><div class="chips">`+
+    PREFS.slice(a,b).map(p=>{const n=countIn(p);return `<button class="chip ${n?'has':'none'}" data-pref="${esc(p)}">${esc(p)}${n?`<span class="n">${n}</span>`:''}</button>`;}).join('')+'</div></div>').join('');
+  document.getElementById('regions').addEventListener('click',e=>{const b=e.target.closest('button[data-pref]');if(!b)return;goPref(b.dataset.pref);document.getElementById('prefpick').open=false;document.getElementById('map').scrollIntoView({behavior:'smooth',block:'nearest'});});
+
+  // 市区町村名で探す
+  const norm=s=>s.normalize('NFKC').replace(/ケ/g,'ヶ').replace(/\s/g,'');
+  const idx=geo.munis.map(m=>({m,key:norm(m[0]+m[1]+(m[2]||'')),short:norm(m[1])}));
+  const qEl=document.getElementById('muniq'),sg=document.getElementById('sugg');
+  let mark=null;
+  function goMuni(m){
+    sg.hidden=true;qEl.value=m[1];
+    map.setView([m[3],m[4]],m[1].endsWith('区')||m[1].endsWith('町')||m[1].endsWith('村')?13:12);
+    if(mark) map.removeLayer(mark);
+    mark=L.marker([m[3],m[4]],{opacity:.85}).addTo(map).bindTooltip(m[0]+' '+m[1],{permanent:true,direction:'top',offset:[-15,-12]});
+    const n=visibleFacilities().filter(f=>f.lat!=null&&map.getBounds().contains([f.lat,f.lng])).length;
+    msg(n?'':m[0]+' '+m[1]+' の近くには、まだ登録した施設がありません。地図を広げると近くの施設が見つかるかもしれません。');
+  }
+  function suggest(){
+    const q=norm(qEl.value);
+    if(!q){sg.hidden=true;return;}
+    const hits=idx.filter(x=>x.key.includes(q)).sort((a,b)=>(b.short.startsWith(q)-a.short.startsWith(q))||(a.short.length-b.short.length)).slice(0,10);
+    sg.innerHTML=hits.length?hits.map((x,i)=>`<button type="button" data-i="${idx.indexOf(x)}">${esc(x.m[1])}<small>${esc(x.m[0])}${x.m[2]&&x.m[2]!==x.m[1]?' '+esc(x.m[2]):''}</small></button>`).join(''):'<button type="button" disabled>見つかりません</button>';
+    sg.hidden=false;
+  }
+  qEl.addEventListener('input',suggest);
+  qEl.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const b=sg.querySelector('button[data-i]');if(b) goMuni(idx[+b.dataset.i].m);} if(e.key==='Escape') sg.hidden=true;});
+  sg.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(b){goMuni(idx[+b.dataset.i].m);qEl.blur();}});
+  document.addEventListener('click',e=>{if(!e.target.closest('.searchbox')) sg.hidden=true;});
+
+  // 現在地
+  let me=null;
+  const locBtn=document.getElementById('locate');
+  locBtn.onclick=()=>{
+    if(!navigator.geolocation){msg('この端末では現在地を使えません。');return;}
+    locBtn.disabled=true;msg('現在地を確認しています…');
+    navigator.geolocation.getCurrentPosition(pos=>{
+      locBtn.disabled=false;
+      const ll=[pos.coords.latitude,pos.coords.longitude];
+      if(me) map.removeLayer(me);
+      me=L.circleMarker(ll,{radius:7,color:'#fff',weight:3,fillColor:'#3b82f6',fillOpacity:1}).addTo(map).bindTooltip('現在地',{direction:'top',offset:[0,-6]});
+      map.setView(ll,12);
+      const n=visibleFacilities().filter(f=>f.lat!=null&&map.getBounds().contains([f.lat,f.lng])).length;
+      msg(n?'':'現在地の近くには、まだ登録した施設がありません。地図を広げてみてください。');
+    },err=>{locBtn.disabled=false;msg(err.code===1?'位置情報の利用が許可されていません。ブラウザの設定で許可すると使えます。':'現在地を取得できませんでした。');},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
+  };
   document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
