@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>半日仕事・半日観光 — 公的コワーキング検索</title>
+<meta name="description" content="岐阜・愛知・東京・神奈川・静岡・長野の公的なコワーキングスペースと、その土地のお昼ごはんの探し方。">
+<style>
+:root{
+  --ink:#2b2f36; --sub:#6b7280; --line:#e5e7eb; --bg:#ffffff; --soft:#fafafa;
+  --tokyo:#9db4e0; --kanagawa:#8fcfc4; --aichi:#f2b38a; --gifu:#a8d08d; --shizuoka:#f3d27a; --nagano:#c3a6e0;
+  --teiban:#fdf1e7; --kyodo:#eef6ea; --gyoko:#e9f2fb; --warn:#fff6e0; --ok:#edf7f1;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:15px}
+header{border-top:3px solid #b9c7e6;padding:20px 16px 8px;max-width:880px;margin:0 auto}
+h1{font-size:20px;margin:0 0 4px;font-weight:700}
+.lead{color:var(--sub);font-size:13px;margin:0}
+main{max-width:880px;margin:0 auto;padding:0 16px 40px}
+.filters{position:sticky;top:0;background:rgba(255,255,255,.96);padding:10px 0;border-bottom:1px solid var(--line);z-index:5}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed="true"]{background:#f1f4fb;border-color:#b9c7e6;font-weight:600}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+input[type=search]{flex:1;min-width:180px;border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:14px}
+label.free{font-size:13px;color:var(--sub);display:flex;gap:4px;align-items:center}
+.count{font-size:12px;color:var(--sub);margin:10px 0 4px}
+.card{border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:14px 14px 12px;margin:12px 0;background:#fff}
+.card[data-pref="東京都"]{border-left-color:var(--tokyo)}
+.card[data-pref="神奈川県"]{border-left-color:var(--kanagawa)}
+.card[data-pref="愛知県"]{border-left-color:var(--aichi)}
+.card[data-pref="岐阜県"]{border-left-color:var(--gifu)}
+.card[data-pref="静岡県"]{border-left-color:var(--shizuoka)}
+.card[data-pref="長野県"]{border-left-color:var(--nagano)}
+.card h2{font-size:16px;margin:0 0 2px}
+.place{font-size:12px;color:var(--sub);margin-bottom:8px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.badge{font-size:11px;border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--sub);background:var(--soft)}
+.badge.free{background:var(--ok);border-color:#cfe8d9;color:#2f6b47}
+.badge.warn{background:var(--warn);border-color:#f0dfb0;color:#8a6510}
+dl{display:grid;grid-template-columns:5.5em 1fr;gap:2px 10px;margin:0 0 10px;font-size:13px}
+dt{color:var(--sub)} dd{margin:0}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.links a,.btn-link{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:3px 9px;color:#3b5b9a;text-decoration:none;background:#fff}
+.links a.check{background:var(--warn);border-color:#f0dfb0;color:#8a6510}
+.lunch{border-top:1px solid var(--line);padding-top:10px}
+.lunch-title{font-size:12px;color:var(--sub);margin-bottom:6px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.tri button{border:1px solid var(--line);border-radius:8px;padding:8px 4px;font-size:13px;cursor:pointer;color:var(--ink);background:#fff;font-family:inherit}
+.tri button.teiban{background:var(--teiban)} .tri button.kyodo{background:var(--kyodo)} .tri button.gyoko{background:var(--gyoko)}
+.tri button[aria-expanded="true"]{border-color:#9aa4b2;font-weight:600}
+.tri button:disabled{background:#f3f4f6;color:#b0b5bd;cursor:not-allowed}
+.panel{margin-top:8px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px}
+.panel.teiban{background:#fffaf5} .panel.kyodo{background:#f8fcf6} .panel.gyoko{background:#f6faff}
+.panel h3{font-size:12px;color:var(--sub);margin:4px 0 6px;font-weight:600}
+.item{padding:8px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.item .nm{font-weight:600}
+.item .meta{font-size:11px;color:var(--sub)}
+.item p{margin:4px 0}
+.credit{font-size:11px;color:var(--sub)}
+.credit a{color:var(--sub)}
+.more{font-size:12px;background:none;border:none;color:#3b5b9a;cursor:pointer;padding:6px 0}
+.hint{font-size:11px;color:var(--sub);margin:6px 0 0}
+footer{max-width:880px;margin:0 auto;padding:16px;border-top:1px solid var(--line);font-size:12px;color:var(--sub)}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>半日仕事・半日観光</h1>
+  <p class="lead">岐阜・愛知・東京・神奈川・静岡・長野の公的なコワーキングスペースと、その土地のお昼ごはんの探し方。</p>
+</header>
+<main>
+  <div class="filters">
+    <div class="chips" id="prefs"></div>
+    <div class="row">
+      <input type="search" id="q" placeholder="施設名・市区町村で絞り込み">
+      <label class="free"><input type="checkbox" id="freeOnly">無料のみ</label>
+    </div>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+</main>
+<footer>
+  <p>施設の情報は、自治体や運営団体の公式ページなどをもとにまとめています(各施設の「確認日」時点)。料金や開館時間は変わることがあるので、出かける前に公式ページで確かめてください。「要確認」の施設は「Googleで確認」から最新の情報を探せます。</p>
+  <p>郷土料理・伝統食の説明は、農林水産省ウェブサイト「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/">うちの郷土料理</a>」「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/">にっぽん伝統食図鑑</a>」の内容を元に要約・加工して作成しています(公共データ利用規約 第1.0版)。</p>
+  <p>ご当地の定番グルメは、自治体や観光協会などの公式ページで紹介されている料理名だけを載せています。漁港名は水産庁の漁港一覧によります。お店の情報はこのサイトでは持たず、Googleの検索結果を表示します。</p>
+  <p id="updated"></p>
+</footer>
+<script>
+(async function(){
+  const PREFS=['岐阜県','愛知県','東京都','神奈川県','静岡県','長野県'];
+  const data=await (await fetch('data.json')).json();
+  const dishById=Object.fromEntries(data.dishes.map(d=>[d.id,d]));
+  const muniOf=f=>data.municipalities.find(m=>m.pref===f.pref&&m.name===f.muni);
+  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const gmaps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+  const gsearch=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
+  const searchArea=f=>{
+    const a=f.address.replace(/[((][^))]*[))]/g,'').trim();
+    return /\d/.test(a)?a:f.pref+f.city+(a&&!a.startsWith(f.pref)?' '+a:'');
+  };
+  const isFree=f=>f.fee.includes('無料');
+  const needsCheck=f=>f.status==='要確認'||!/^2026-/.test(f.checked);
+  const state={pref:'',q:'',free:false};
+
+  document.getElementById('updated').textContent='データ更新日: '+data.updated;
+  const prefBox=document.getElementById('prefs');
+  ['',...PREFS].forEach(p=>{
+    const b=document.createElement('button');b.className='chip';b.textContent=p||'すべて';
+    b.setAttribute('aria-pressed',p===''?'true':'false');
+    b.onclick=()=>{state.pref=p;[...prefBox.children].forEach(c=>c.setAttribute('aria-pressed',c===b?'true':'false'));render();};
+    prefBox.appendChild(b);
+  });
+  document.getElementById('q').oninput=e=>{state.q=e.target.value.trim();render();};
+  document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;render();};
+
+  function dishItem(d,f){
+    return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
+      <p>${esc(d.summary)}</p>
+      <div class="credit"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.credit)}</a>(${esc(d.processed)})</div>
+      <div class="links" style="margin:6px 0 0"><a href="${gmaps(d.name+' '+searchArea(f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`;
+  }
+  function panelHtml(kind,f){
+    const m=muniOf(f);
+    if(kind==='teiban'){
+      return `<h3>${esc(m.name)}の定番グルメ</h3>`+m.teiban.map(t=>`<div class="item"><div class="nm">${esc(t.name)}</div>
+        <div class="credit">出典:<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source)}</a></div>
+        <div class="links" style="margin:6px 0 0"><a href="${gmaps(t.name+' '+searchArea(f))}" target="_blank" rel="noopener">近くで探す(Googleマップ)</a></div></div>`).join('');
+    }
+    if(kind==='gyoko'){
+      return `<h3>${esc(m.name)}の漁港</h3>`+m.ports.map(p=>`<div class="item"><div class="nm">${esc(p)}漁港</div>
+        <div class="links" style="margin:6px 0 0"><a href="${gsearch(p+'漁港 グルメ')}" target="_blank" rel="noopener">漁港グルメを検索(Google)</a><a href="${gmaps(p+'漁港 食堂')}" target="_blank" rel="noopener">地図で探す</a></div></div>`).join('')
+        +`<p class="credit">漁港名の出典:<a href="${esc(m.portSource)}" target="_blank" rel="noopener">水産庁 漁港一覧</a></p>`;
+    }
+    const local=m.localDishes.map(id=>dishById[id]);
+    const localIds=new Set(m.localDishes);
+    const seen=new Set(local.map(d=>d.name));
+    const pref=data.dishes.filter(d=>d.pref===f.pref&&!localIds.has(d.id)&&!seen.has(d.name)&&(seen.add(d.name),true));
+    let h='';
+    if(local.length) h+=`<h3>${esc(m.name)}ゆかりの郷土料理・伝統食</h3>`+local.map(d=>dishItem(d,f)).join('');
+    h+=`<h3>${esc(f.pref)}の郷土料理・伝統食</h3><div class="pref-list">`+pref.slice(0,5).map(d=>dishItem(d,f)).join('')+`</div>`;
+    if(pref.length>5) h+=`<button class="more" data-more="${pref.length-5}">ほかに${pref.length-5}件を見る</button><div class="pref-rest" hidden>`+pref.slice(5).map(d=>dishItem(d,f)).join('')+`</div>`;
+    return h;
+  }
+  function card(f){
+    const m=muniOf(f);
+    const has={teiban:m.teiban.length>0,kyodo:true,gyoko:m.ports.length>0};
+    return `<article class="card" data-pref="${esc(f.pref)}" data-id="${f.id}">
+      <h2>${esc(f.name)}</h2>
+      <div class="place">${esc(f.pref)} ${esc(f.city)}</div>
+      <div class="badges"><span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">確認日 ${esc(f.checked)}</span></div>
+      <dl>${[['作業場所',f.space],['料金',f.price],['利用条件',f.conditions],['開館',f.hours],['休館',f.closed],['住所',f.address],['併設',f.extras],['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
+      <div class="links">
+        ${f.officialUrl?`<a href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイト</a>`:''}
+        ${f.sourceUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">情報の出典</a>`:''}
+        <a class="${needsCheck(f)?'check':''}" href="${gsearch(f.name+' '+f.city)}" target="_blank" rel="noopener">Googleで確認</a>
+        <a href="${gmaps(f.name+' '+searchArea(f))}" target="_blank" rel="noopener">地図</a>
+      </div>
+      <div class="lunch">
+        <div class="lunch-title">お昼はどうする?</div>
+        <div class="tri">
+          <button class="teiban" data-kind="teiban" aria-expanded="false" ${has.teiban?'':'disabled'}>ご当地の定番</button>
+          <button class="kyodo" data-kind="kyodo" aria-expanded="false">郷土料理・伝統食</button>
+          <button class="gyoko" data-kind="gyoko" aria-expanded="false" ${has.gyoko?'':'disabled'}>漁港グルメ</button>
+        </div>
+        <div class="panel" hidden></div>
+        ${!has.teiban&&!has.gyoko?'<p class="hint">この市町は定番グルメ・漁港のデータがありません。郷土料理・伝統食から探せます。</p>':''}
+      </div>
+    </article>`;
+  }
+  const list=document.getElementById('list');
+  list.addEventListener('click',e=>{
+    const more=e.target.closest('.more');
+    if(more){more.nextElementSibling.hidden=false;more.remove();return;}
+    const b=e.target.closest('.tri button'); if(!b||b.disabled) return;
+    const art=b.closest('.card'), f=data.facilities.find(x=>x.id===art.dataset.id), panel=art.querySelector('.panel');
+    const open=b.getAttribute('aria-expanded')==='true';
+    art.querySelectorAll('.tri button').forEach(x=>x.setAttribute('aria-expanded','false'));
+    if(open){panel.hidden=true;return;}
+    b.setAttribute('aria-expanded','true');
+    panel.className='panel '+b.dataset.kind; panel.innerHTML=panelHtml(b.dataset.kind,f); panel.hidden=false;
+  });
+  function render(){
+    const q=state.q;
+    const fs=data.facilities.filter(f=>(!state.pref||f.pref===state.pref)&&(!state.free||isFree(f))&&(!q||(f.name+f.city+f.pref+f.address).includes(q)))
+      .sort((a,b)=>PREFS.indexOf(a.pref)-PREFS.indexOf(b.pref));
+    document.getElementById('count').textContent=fs.length+'件';
+    list.innerHTML=fs.map(card).join('');
+  }
+  render();
+})();
+</script>
+</body>
+</html>
