@@ -50,6 +50,7 @@ label.free{font-size:13px;color:var(--sub);display:flex;gap:4px;align-items:cent
 dl{display:grid;grid-template-columns:5.5em 1fr;gap:2px 10px;margin:0 0 10px;font-size:13px}
 dt{color:var(--sub)} dd{margin:0}
 .links{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.links a.official{background:#e8f0fe;border-color:#7b9ad6;color:#1a3f8f;font-weight:600}
 .links a,.btn-link{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:3px 9px;color:#3b5b9a;text-decoration:none;background:#fff}
 .links a.check{background:var(--warn);border-color:#f0dfb0;color:#8a6510}
 .lunch{border-top:1px solid var(--line);padding-top:10px}
@@ -295,7 +296,7 @@ footer p{margin:6px 0}
       <div class="badges"><span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">${/^\d{4}-\d{2}-\d{2}$/.test(f.checked)?"確認日":"情報の時点"} ${esc(f.checked)}</span></div>
       <dl>${[['作業場所',f.space],['料金',f.price],['利用条件',f.conditions],['開館',f.hours],['休館',f.closed],['住所',f.address],['併設',f.extras],['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
       <div class="links">
-        ${f.officialUrl?`<a href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイト</a>`:''}
+        ${f.officialUrl?`<a class="official" href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイト</a>`:''}
         ${f.sourceUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">情報の出典</a>`:''}
         <a class="${needsCheck(f)?'check':''}" href="${gsearch(f.name+' '+f.city)}" target="_blank" rel="noopener">Googleで確認</a>
         <a href="${gmaps(placeQuery(f))}" target="_blank" rel="noopener">地図</a>
