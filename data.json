@@ -722,6 +722,30 @@
    "extras": "要確認",
    "approxPin": false,
    "id": "f30"
+  },
+  {
+   "name": "芦屋市商工会 コワーキングスペース",
+   "pref": "兵庫県",
+   "city": "芦屋市",
+   "fee": "有料",
+   "space": "コワーキングスペース(芦屋市商工会館1階)",
+   "conditions": "1日利用は窓口で申し込み。月額会員は申込書の提出と審査あり",
+   "hours": "9:00〜17:00",
+   "closed": "土日・祝日・年末年始",
+   "address": "兵庫県芦屋市公光町4-28 芦屋市商工会館1階",
+   "operator": "芦屋市商工会",
+   "status": "公式で確認",
+   "note": "1日500円、月額会員5,000円(入会金なし)。私書箱付きプランもあり",
+   "officialUrl": "https://www.ashiya-net.or.jp/coworkingspace.php",
+   "sourceUrl": "https://www.ashiya-net.or.jp/coworkingspace.php",
+   "checked": "2026-12-01",
+   "price": "1日500円/月額5,000円",
+   "muni": "芦屋市",
+   "lat": 34.729859,
+   "lng": 135.304201,
+   "extras": "要確認",
+   "approxPin": false,
+   "id": "f31"
   }
  ],
  "municipalities": [
@@ -1321,6 +1345,14 @@
   {
    "pref": "兵庫県",
    "name": "神戸市中央区",
+   "ports": [],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "localDishes": [],
+   "teiban": []
+  },
+  {
+   "pref": "兵庫県",
+   "name": "芦屋市",
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
