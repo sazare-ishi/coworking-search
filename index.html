@@ -155,7 +155,7 @@ footer p{margin:6px 0}
   const [data,geo]=await Promise.all([fetch('data.json',{cache:'no-cache'}).then(r=>r.json()),fetch('munis.json').then(r=>r.json())]);
   const PREFS=geo.prefs; // 全国47都道府県(JISコード順)
   const dishById=Object.fromEntries(data.dishes.map(d=>[d.id,d]));
-  const muniOf=f=>data.municipalities.find(m=>m.pref===f.pref&&m.name===f.muni);
+  const muniOf=f=>data.municipalities.find(m=>m.pref===f.pref&&m.name===f.muni)||{pref:f.pref,name:f.muni,ports:[],portSource:'',localDishes:[],teiban:[],history:''};
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const gmaps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
   // 施設から目的地までの経路(Googleマップが今の道路状況で所要時間を出す)
