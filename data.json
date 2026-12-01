@@ -954,15 +954,11 @@
    "localDishes": [],
    "teiban": [],
    "history": {
-    "text": "奈良時代、美濃国の役所「美濃国府」が今の府中地区に置かれていたことが発掘でわかっています(国史跡)。江戸時代の垂井宿は中山道の宿場で、名古屋方面へ向かう美濃路の起点でもある交通の要所でした。",
+    "text": "奈良時代、美濃国の役所「美濃国府」が今の府中地区に置かれていたことが発掘調査でわかっています。江戸時代の垂井宿は中山道の宿場で、東海道の熱田(宮)へ向かう美濃路の起点でもある交通の要所でした。",
     "sources": [
      {
-      "name": "岐阜県観光連盟「美濃国府跡」",
-      "url": "https://www.kankou-gifu.jp/spot/detail_7048.html"
-     },
-     {
-      "name": "岐阜県観光連盟「中山道 垂井宿」",
-      "url": "https://www.kankou-gifu.jp/spot/detail_7082.html"
+      "name": "国土交通省 木曽川下流河川事務所『KISSO』Vol.64",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/KISSO/pdf/kisso-VOL64.pdf"
      }
     ],
     "checked": "2026-12-01"
@@ -1138,15 +1134,15 @@
    "localDishes": [],
    "teiban": [],
    "history": {
-    "text": "2005年に牟礼村と三水村が合併してできた町。旧牟礼村には北国街道の牟礼宿があり、加賀の前田家が参勤交代の途中に泊まりました。",
+    "text": "2005年に牟礼村と三水村が合併してできた町。りんごが町の主要な農産物で、りんごを軸にした地域づくりに取り組んでいます。",
     "sources": [
      {
       "name": "総務省統計局 e-Stat「廃置分合等情報」",
       "url": "https://www.e-stat.go.jp/municipalities/cities/absorption-separation-of-municipalities/20590"
      },
      {
-      "name": "信州地域史料アーカイブ「上水内郡飯綱町の歴史」",
-      "url": "https://adeac.jp/viewitem/shinshu-chiiki/viewer/viewer/pf10-14/data/pf10-14.pdf"
+      "name": "総務省 地域活性化事例(飯綱町)",
+      "url": "https://www.soumu.go.jp/main_content/000039107.pdf"
      }
     ],
     "checked": "2026-12-01"
