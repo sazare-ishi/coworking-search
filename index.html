@@ -192,11 +192,11 @@ footer p{margin:6px 0}
   const map=L.map('map',{zoomControl:true,attributionControl:true});
   L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>'}).addTo(map);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
-  document.getElementById('legend').innerHTML=Object.entries(PREF_COLOR).map(([k,c])=>`<span><i style="background:${c}"></i>${k.replace(/[都県府]$/,'')}</span>`).join('')+'<span><i style="background:#999"></i>その他</span>';
+  document.getElementById('legend').innerHTML='<span><i style="background:#6fae7f"></i>公式で確認済み</span><span><i style="background:#e9a24b"></i>要確認あり</span>';
   const markers={};
   data.facilities.forEach(f=>{
     if(f.lat==null) return;
-    const m=L.circleMarker([f.lat,f.lng],{radius:9,color:'#ffffff',weight:2,fillColor:PREF_COLOR[f.pref]||'#999',fillOpacity:.95});
+    const m=L.circleMarker([f.lat,f.lng],{radius:9,color:'#ffffff',weight:2,fillColor:needsCheck(f)?'#e9a24b':'#6fae7f',fillOpacity:.95});
     m.bindTooltip(f.name,{direction:'top',offset:[0,-6]});
     m.on('click',()=>{const el=document.querySelector(`.card[data-id="${f.id}"]`); if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);}});
     markers[f.id]=m;
