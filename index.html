@@ -287,7 +287,7 @@ footer p{margin:6px 0}
   }
   function card(f){
     const m=muniOf(f);
-    const has={teiban:m.teiban.length>0,kyodo:true,gyoko:m.ports.length>0};
+    const has={teiban:m.teiban.length>0,kyodo:m.localDishes.length>0||data.dishes.some(d=>d.pref===f.pref),gyoko:m.ports.length>0};
     return `<article class="card" data-pref="${esc(f.pref)}" data-id="${f.id}">
       <h2>${esc(f.name)}</h2>
       <div class="place">${esc(f.pref)} ${esc(f.city)}</div>
@@ -305,11 +305,11 @@ footer p{margin:6px 0}
         <div class="lunch-title">お昼はどうする?</div>
         <div class="tri">
           <button class="teiban" data-kind="teiban" aria-expanded="false" ${has.teiban?'':'disabled'}>ご当地の定番</button>
-          <button class="kyodo" data-kind="kyodo" aria-expanded="false">郷土料理・伝統食</button>
+          <button class="kyodo" data-kind="kyodo" aria-expanded="false" ${has.kyodo?"":"disabled"}>郷土料理・伝統食</button>
           <button class="gyoko" data-kind="gyoko" aria-expanded="false" ${has.gyoko?'':'disabled'}>漁港グルメ</button>
         </div>
         <div class="panel" hidden></div>
-        ${!has.teiban&&!has.gyoko?'<p class="hint">この市町は定番グルメ・漁港のデータがありません。郷土料理・伝統食から探せます。</p>':''}
+        ${!has.teiban&&!has.gyoko?(has.kyodo?'<p class="hint">この市町は定番グルメ・漁港のデータがありません。郷土料理・伝統食から探せます。</p>':'<p class="hint">この地域のお昼ごはんのデータは準備中です。</p>'):''}
       </div>
     </article>`;
   }
