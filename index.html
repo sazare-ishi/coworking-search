@@ -198,8 +198,8 @@ footer p{margin:6px 0}
     a=a.split(/[\s0-9０-９]/)[0];
     return a.length>f.pref.length?a:f.pref+f.city;
   };
-  // お店さがしの検索語: 料理名(かっこ書きは外す)+「ランチ」+町名。「ランチ」がないと観光地が出る
-  const lunchQuery=(dish,f)=>dish.replace(/[((][^))]*[))]/g,'').trim()+' ランチ '+lunchArea(f);
+  // お店さがしの検索語: 料理名(かっこ書きは外す)+「食事」+町名。「食事」がないと観光地が出る
+  const lunchQuery=(dish,f)=>dish.replace(/[((][^))]*[))]/g,'').trim()+' 食事 '+lunchArea(f);
   // 経路の出発地: 番地まである住所はそのまま、ないものは施設名+市区町村
   const originQuery=f=>{const a=f.address.replace(/[((][^))]*[))]/g,'').trim();return (a.startsWith(f.pref)&&/\d/.test(a))?a:f.name+' '+f.pref+f.city;};
   // 施設そのものの地図: 住所(番地つき)+施設名
@@ -359,14 +359,14 @@ footer p{margin:6px 0}
       </div>
       ${m.history?`<div class="land"><div class="land-title">この土地のこと(${esc(m.name)})</div><p>${esc(m.history.text)}</p><div class="src">出典: ${m.history.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join('、')}(公的資料をもとに要約・確認日 ${esc(m.history.checked)})</div></div>`:''}
       <div class="lunch">
-        <div class="lunch-title">お昼はどうする?</div>
+        <div class="lunch-title">なに食べる?</div>
         <div class="tri">
           <button class="teiban" data-kind="teiban" aria-expanded="false" ${has.teiban?'':'disabled'}>ご当地の定番</button>
           <button class="kyodo" data-kind="kyodo" aria-expanded="false" ${has.kyodo?"":"disabled"}>郷土料理・伝統食</button>
           <button class="gyoko" data-kind="gyoko" aria-expanded="false" ${has.gyoko?'':'disabled'}>漁港グルメ</button>
         </div>
         <div class="panel" hidden></div>
-        ${!has.teiban&&!has.gyoko?(has.kyodo?'<p class="hint">この市町は定番グルメ・漁港のデータがありません。郷土料理・伝統食から探せます。</p>':'<p class="hint">この地域のお昼ごはんのデータは準備中です。</p>'):''}
+        ${!has.teiban&&!has.gyoko?(has.kyodo?'<p class="hint">この市町は定番グルメ・漁港のデータがありません。郷土料理・伝統食から探せます。</p>':'<p class="hint">この地域の食べ物のデータは準備中です。</p>'):''}
       </div>
     </article>`;
   }
