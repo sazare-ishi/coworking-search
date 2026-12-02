@@ -23,7 +23,8 @@
    "muni": "千代田区",
    "lat": 35.680022,
    "lng": 139.763447,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可:無料のメンバー登録をして利用"
   },
   {
    "name": "Startup Hub Tokyo TAMA",
@@ -47,7 +48,8 @@
    "muni": "立川市",
    "lat": 35.707447,
    "lng": 139.40441,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可:無料のメンバー登録をして利用"
   },
   {
    "name": "赤羽イノベーションサイト",
@@ -71,7 +73,8 @@
    "muni": "北区",
    "lat": 35.780738,
    "lng": 139.720619,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "PlanT(日野市多摩平の森産業連携センター)",
@@ -85,7 +88,7 @@
    "address": "東京都日野市多摩平2-5-1",
    "operator": "日野市",
    "status": "公式で確認",
-   "note": "日野市立の創業支援施設。2025年度に指定管理者を選定。会員にならず1回だけ使う場合の料金は、公式資料で確認できていません",
+   "note": "日野市立の創業支援施設。2025年度に指定管理者を選定",
    "officialUrl": "",
    "sourceUrl": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/024/053/bosuyannnaichale.pdf",
    "checked": "2026-12-01",
@@ -95,7 +98,8 @@
    "muni": "日野市",
    "lat": 35.66357,
    "lng": 139.381696,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認(有無・料金とも公式資料で確認できていません)"
   },
   {
    "name": "K-NIC(Kawasaki-NEDO Innovation Center)",
@@ -119,7 +123,8 @@
    "muni": "川崎市",
    "lat": 35.529545,
    "lng": 139.693133,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可:無料の会員登録をして利用(席の予約は不要)"
   },
   {
    "name": "SHINみなとみらい",
@@ -144,7 +149,8 @@
    "lunchArea": "神奈川県横浜市 みなとみらい",
    "lat": 35.457124,
    "lng": 139.630645,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "Work Place Market ARUYO ODAWARA",
@@ -168,7 +174,8 @@
    "muni": "小田原市",
    "lat": 35.256048,
    "lng": 139.159057,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "AGORA Hon-atsugi",
@@ -192,7 +199,8 @@
    "muni": "厚木市",
    "lat": 35.439924,
    "lng": 139.366469,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "創業プラザあいち",
@@ -216,7 +224,8 @@
    "muni": "名古屋市",
    "lat": 35.17007,
    "lng": 136.887272,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "NAGOYA INNOVATOR'S GARAGE",
@@ -240,7 +249,8 @@
    "muni": "名古屋市",
    "lat": 35.165759,
    "lng": 136.905971,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "なごのキャンパス",
@@ -264,7 +274,8 @@
    "muni": "名古屋市",
    "lat": 35.176178,
    "lng": 136.888086,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "STATION Ai",
@@ -288,7 +299,8 @@
    "muni": "名古屋市",
    "lat": 35.154938,
    "lng": 136.920089,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "Neo work-Gifu(岐阜市リモートオフィス)",
@@ -312,7 +324,8 @@
    "muni": "岐阜市",
    "lat": 35.410015,
    "lng": 136.759536,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可:ビジター利用。550円/3時間・1,100円/日(申込方法は要確認)"
   },
   {
    "name": "YOROffice(養老町テレワーク施設)",
@@ -320,7 +333,7 @@
    "city": "養老町",
    "fee": "有料",
    "space": "コワーキング1室・ソロワーク15席",
-   "conditions": "ドロップイン可",
+   "conditions": "要確認",
    "hours": "要確認",
    "closed": "要確認",
    "address": "岐阜県養老郡養老町若宮353",
@@ -330,13 +343,14 @@
    "officialUrl": "https://yoroffice.jp/",
    "sourceUrl": "https://www.pref.gifu.lg.jp/uploaded/attachment/425666.pdf",
    "checked": "2024-11-01",
-   "price": "ドロップイン4時間2,000円(町民600円)、個人会員月12,000円〜",
+   "price": "1回利用4時間2,000円(町民600円)、個人会員月12,000円〜",
    "extras": "個室3室・会議室",
    "id": "f14",
    "muni": "養老町",
    "lat": 35.26707,
    "lng": 136.552017,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可(申込方法は要確認)"
   },
   {
    "name": "コネクトベース垂井",
@@ -360,7 +374,8 @@
    "muni": "垂井町",
    "lat": 35.370021,
    "lng": 136.524196,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "むすぶテラス",
@@ -384,7 +399,8 @@
    "muni": "安八町",
    "lat": 35.360834,
    "lng": 136.668692,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "要確認"
   },
   {
    "name": "天竜トライアルオフィス",
@@ -408,7 +424,8 @@
    "muni": "浜松市",
    "lat": 34.86453,
    "lng": 137.815796,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可:無料の利用登録をして利用"
   },
   {
    "name": "Startup Cross Hamamatsu",
@@ -433,7 +450,8 @@
    "lunchArea": "静岡県浜松市中央区 ザザシティ浜松",
    "lat": 34.704249,
    "lng": 137.731901,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "name": "WORX新富士",
@@ -441,7 +459,7 @@
    "city": "富士市",
    "fee": "有料",
    "space": "シェアオフィス・コワーキング",
-   "conditions": "ドロップイン可",
+   "conditions": "要確認",
    "hours": "要確認",
    "closed": "要確認",
    "address": "静岡県富士市川成島654-10 アスティ新富士1階",
@@ -457,7 +475,8 @@
    "muni": "富士市",
    "lat": 35.136468,
    "lng": 138.667007,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可(申込方法は要確認)"
   },
   {
    "name": "菊川市産業支援センターEnGAWA",
@@ -465,7 +484,7 @@
    "city": "菊川市",
    "fee": "有料",
    "space": "コワーキング約40席(オープン席・集中ブース)",
-   "conditions": "ドロップイン可・月額会員あり",
+   "conditions": "月額会員あり",
    "hours": "平日9:00-22:00/土日祝9:00-16:00",
    "closed": "年末年始",
    "address": "静岡県菊川市堀之内1446番地1階",
@@ -475,13 +494,14 @@
    "officialUrl": "https://en-gawa.work/",
    "sourceUrl": "https://www.city.kikugawa.shizuoka.jp/sangyou/engawa.html",
    "checked": "2026-12-01",
-   "price": "ドロップイン550円/2時間〜(2024年市広報)",
+   "price": "1回利用550円/2時間〜(2024年市広報)",
    "extras": "相談室・会議室(会員のみ)・カフェ",
    "id": "f20",
    "muni": "菊川市",
    "lat": 34.766023,
    "lng": 138.08378,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可(申込方法は要確認)"
   },
   {
    "name": "シビック・イノベーション拠点スナバ",
@@ -489,7 +509,7 @@
    "city": "塩尻市",
    "fee": "有料",
    "space": "コワーキング(会員制)",
-   "conditions": "月額メンバー制。隣接のスナバエントランスはドロップイン可",
+   "conditions": "月額メンバー制",
    "hours": "平日10:00-19:00",
    "closed": "土日祝",
    "address": "長野県塩尻市大門八番町1-28",
@@ -505,7 +525,8 @@
    "muni": "塩尻市",
    "lat": 36.113404,
    "lng": 137.949913,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "隣接のスナバエントランスで可(申込方法は要確認)"
   },
   {
    "name": "ワークテラス佐久",
@@ -513,7 +534,7 @@
    "city": "佐久市",
    "fee": "有料",
    "space": "オープンラウンジ・集中スペース・子連れワークスペース",
-   "conditions": "ドロップイン可・会員制あり",
+   "conditions": "会員制あり",
    "hours": "平日10:00-18:00/土祝10:00-15:00",
    "closed": "日曜・お盆・正月",
    "address": "長野県佐久市中込2336-1",
@@ -529,7 +550,8 @@
    "muni": "佐久市",
    "lat": 36.242432,
    "lng": 138.466709,
-   "approxPin": false
+   "approxPin": false,
+   "oneTime": "可(申込方法は要確認)"
   },
   {
    "name": "いいづなコネクトWEST",
@@ -553,7 +575,8 @@
    "muni": "飯綱町",
    "lat": 36.744333,
    "lng": 138.238702,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "name": "いいづなコネクトEAST",
@@ -577,7 +600,8 @@
    "muni": "飯綱町",
    "lat": 36.762996,
    "lng": 138.287712,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "name": "富士見 森のオフィス",
@@ -601,7 +625,8 @@
    "muni": "富士見町",
    "lat": 35.861942,
    "lng": 138.205369,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "name": "CoPla南港(コプラなんこう)",
@@ -625,7 +650,8 @@
    "lat": 34.638337,
    "lng": 135.407954,
    "approxPin": true,
-   "id": "f26"
+   "id": "f26",
+   "oneTime": "要確認"
   },
   {
    "name": "阪南サテライトオフィス(サラダステーション)",
@@ -649,7 +675,8 @@
    "lat": 34.369506,
    "lng": 135.249325,
    "approxPin": true,
-   "id": "f27"
+   "id": "f27",
+   "oneTime": "要確認"
   },
   {
    "name": "北部産業創造センター フリースペース「コネクト」",
@@ -673,7 +700,8 @@
    "lng": 135.259105,
    "extras": "要確認",
    "approxPin": false,
-   "id": "f28"
+   "id": "f28",
+   "oneTime": "要確認"
   },
   {
    "name": "Coworkation Village MAIZURU",
@@ -697,7 +725,8 @@
    "lng": 135.381543,
    "extras": "要確認",
    "approxPin": false,
-   "id": "f29"
+   "id": "f29",
+   "oneTime": "要確認(会員登録が必要)"
   },
   {
    "name": "兵庫県中央労働センター コワーキングスペース",
@@ -721,7 +750,8 @@
    "lng": 135.180661,
    "extras": "要確認",
    "approxPin": false,
-   "id": "f30"
+   "id": "f30",
+   "oneTime": "可:当日その場で会員登録(身分証が必要)"
   },
   {
    "name": "芦屋市商工会 コワーキングスペース",
@@ -745,7 +775,8 @@
    "lng": 135.304201,
    "extras": "要確認",
    "approxPin": false,
-   "id": "f31"
+   "id": "f31",
+   "oneTime": "可:1日利用は窓口で申し込み"
   },
   {
    "name": "京都リサーチパーク GOCONC-biz(パーソナルブース・ミーティングルーム)",
@@ -769,7 +800,8 @@
    "lng": 135.737601,
    "extras": "カフェ(GOCONC)併設",
    "approxPin": false,
-   "id": "f32"
+   "id": "f32",
+   "oneTime": "要確認"
   },
   {
    "pref": "福岡県",
@@ -793,7 +825,8 @@
    "price": "無料",
    "lat": 33.590878,
    "lng": 130.401396,
-   "id": "f33"
+   "id": "f33",
+   "oneTime": "要確認"
   },
   {
    "pref": "福岡県",
@@ -817,7 +850,8 @@
    "price": "要確認",
    "lat": 33.589378,
    "lng": 130.393298,
-   "id": "f34"
+   "id": "f34",
+   "oneTime": "要確認"
   },
   {
    "pref": "福岡県",
@@ -841,7 +875,8 @@
    "price": "要確認",
    "lat": 33.890919,
    "lng": 130.885296,
-   "id": "f35"
+   "id": "f35",
+   "oneTime": "要確認(会員登録が必要・規約あり)"
   },
   {
    "pref": "福岡県",
@@ -865,7 +900,8 @@
    "price": "要確認",
    "lat": 33.423417,
    "lng": 130.87836,
-   "id": "f36"
+   "id": "f36",
+   "oneTime": "要確認"
   },
   {
    "pref": "福岡県",
@@ -889,7 +925,8 @@
    "price": "要確認",
    "lat": 33.586402,
    "lng": 130.779824,
-   "id": "f37"
+   "id": "f37",
+   "oneTime": "要確認"
   },
   {
    "name": "Sapporo Business HUB(札幌市産業振興センター)",
@@ -913,7 +950,8 @@
    "lng": 141.386085,
    "extras": "会議室・セミナールーム(有料貸出)",
    "approxPin": false,
-   "id": "f38"
+   "id": "f38",
+   "oneTime": "可:初回に利用登録(ビジネス目的のみ)"
   },
   {
    "name": "大樹町経済センター サテライトオフィス",
@@ -937,7 +975,8 @@
    "lng": 143.272822,
    "extras": "道の駅コスモール大樹が同じ建物",
    "approxPin": false,
-   "id": "f39"
+   "id": "f39",
+   "oneTime": "要確認"
   },
   {
    "name": "YUI NOS(ゆいのす)",
@@ -961,7 +1000,8 @@
    "lng": 140.87901,
    "extras": "カフェ・イベントスペース(1階)",
    "approxPin": false,
-   "id": "f40"
+   "id": "f40",
+   "oneTime": "要確認"
   },
   {
    "name": "女川フューチャーセンター Camass(カマス)",
@@ -985,7 +1025,8 @@
    "lng": 141.439712,
    "approxPin": false,
    "extras": "要確認",
-   "id": "f41"
+   "id": "f41",
+   "oneTime": "要確認"
   },
   {
    "name": "HAKOWORKS",
@@ -1009,7 +1050,8 @@
    "lng": 140.723697,
    "approxPin": false,
    "extras": "要確認",
-   "id": "f42"
+   "id": "f42",
+   "oneTime": "要確認(会員登録が必要)"
   },
   {
    "name": "KITAMI BASE",
@@ -1024,7 +1066,7 @@
    "address": "北海道北見市北2条西2丁目8",
    "operator": "準公的:株式会社アイエンター(民間運営。国の地方創生テレワーク交付金で整備を支援。旧サテライトオフィス北見の場所)",
    "status": "公式で確認",
-   "note": "ドロップイン(予約なし)は不可",
+   "note": "",
    "officialUrl": "https://kitamibase.hatarabu-kitami.com/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-01",
@@ -1033,7 +1075,8 @@
    "lng": 143.893957,
    "approxPin": false,
    "extras": "要確認",
-   "id": "f43"
+   "id": "f43",
+   "oneTime": "予約なしは不可(会員登録と予約が必要)"
   },
   {
    "name": "MOOコワーキングスペース",
@@ -1057,7 +1100,8 @@
    "lng": 144.383256,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f44"
+   "id": "f44",
+   "oneTime": "要確認"
   },
   {
    "name": "日本工学院北海道専門学校 サテライトオフィスen",
@@ -1081,7 +1125,8 @@
    "lng": 141.117954,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f45"
+   "id": "f45",
+   "oneTime": "要確認"
   },
   {
    "name": "利尻町サテライトオフィス",
@@ -1105,7 +1150,8 @@
    "lng": 141.148816,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f46"
+   "id": "f46",
+   "oneTime": "要確認"
   },
   {
    "name": "新町シェアサテライトオフィス",
@@ -1129,7 +1175,8 @@
    "lng": 141.88554,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f47"
+   "id": "f47",
+   "oneTime": "要確認"
   },
   {
    "name": "中富良野町 まちなかオフィス",
@@ -1153,7 +1200,8 @@
    "lng": 142.422514,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f48"
+   "id": "f48",
+   "oneTime": "要確認"
   },
   {
    "name": "ワーケーションオフィスENGARU",
@@ -1177,7 +1225,8 @@
    "lng": 143.329002,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f49"
+   "id": "f49",
+   "oneTime": "要確認"
   },
   {
    "name": "NUPKA ONNAY(ヌプカ オンナイ)",
@@ -1201,7 +1250,8 @@
    "lng": 143.202285,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f50"
+   "id": "f50",
+   "oneTime": "要確認"
   },
   {
    "name": "サテライトオフィス室蘭",
@@ -1225,7 +1275,8 @@
    "lng": 141.02586,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f51"
+   "id": "f51",
+   "oneTime": "要確認"
   },
   {
    "name": "岩見沢市テレワークセンター",
@@ -1249,7 +1300,8 @@
    "lng": 141.836506,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f52"
+   "id": "f52",
+   "oneTime": "要確認"
   },
   {
    "name": "富谷市まちづくり産業交流プラザ TOMI+",
@@ -1273,7 +1325,8 @@
    "lng": 140.889098,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f53"
+   "id": "f53",
+   "oneTime": "要確認"
   },
   {
    "name": "Creative Hub 加美",
@@ -1297,7 +1350,8 @@
    "lng": 140.685069,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f54"
+   "id": "f54",
+   "oneTime": "要確認"
   },
   {
    "name": "小野田サテライトオフィス Mow-Mow",
@@ -1321,7 +1375,8 @@
    "lng": 140.766513,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f55"
+   "id": "f55",
+   "oneTime": "要確認"
   },
   {
    "name": "Share Office「道」",
@@ -1345,7 +1400,8 @@
    "lng": 140.631323,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f56"
+   "id": "f56",
+   "oneTime": "要確認"
   },
   {
    "name": "AOMORI STARTUP CENTER",
@@ -1369,7 +1425,8 @@
    "lng": 140.737099,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f57"
+   "id": "f57",
+   "oneTime": "要確認"
   },
   {
    "name": "ワークスペース SHIFT",
@@ -1393,7 +1450,8 @@
    "lng": 140.472537,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f58"
+   "id": "f58",
+   "oneTime": "要確認"
   },
   {
    "name": "洋野町にぎわい創造交流施設 ヒロノット",
@@ -1417,7 +1475,8 @@
    "lng": 141.679526,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f59"
+   "id": "f59",
+   "oneTime": "要確認"
   },
   {
    "name": "庵日形井(いおりひかたい)",
@@ -1441,7 +1500,8 @@
    "lng": 141.785779,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f60"
+   "id": "f60",
+   "oneTime": "要確認"
   },
   {
    "name": "Bizサポートよこて",
@@ -1465,7 +1525,8 @@
    "lng": 140.561408,
    "approxPin": false,
    "extras": "要確認",
-   "id": "f61"
+   "id": "f61",
+   "oneTime": "可:初回に身分証を持って利用登録"
   },
   {
    "name": "コワーキングスペース かま蔵",
@@ -1489,7 +1550,8 @@
    "lng": 140.566809,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f62"
+   "id": "f62",
+   "oneTime": "要確認"
   },
   {
    "name": "鹿角市まちなかオフィス",
@@ -1513,7 +1575,8 @@
    "lng": 140.791588,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f63"
+   "id": "f63",
+   "oneTime": "要確認"
   },
   {
    "name": "コミュニティスペース GATHER",
@@ -1537,7 +1600,8 @@
    "lng": 140.47133,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f64"
+   "id": "f64",
+   "oneTime": "要確認"
   },
   {
    "name": "由利本荘サテライトオフィス",
@@ -1561,7 +1625,8 @@
    "lng": 140.06257,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f65"
+   "id": "f65",
+   "oneTime": "要確認"
   },
   {
    "name": "Link MURAYAMA",
@@ -1585,7 +1650,8 @@
    "lng": 140.393564,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f66"
+   "id": "f66",
+   "oneTime": "要確認(会員登録と、外部サイトでの予約が必要)"
   },
   {
    "name": "Co-Creating-Lounge & Share House Kiwa",
@@ -1609,7 +1675,8 @@
    "lng": 140.388411,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f67"
+   "id": "f67",
+   "oneTime": "要確認"
   },
   {
    "name": "高畠町コワーキングスペース",
@@ -1633,7 +1700,8 @@
    "lng": 140.148531,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f68"
+   "id": "f68",
+   "oneTime": "要確認"
   },
   {
    "name": "KAMOS\"Q\"(カモスク)",
@@ -1657,7 +1725,8 @@
    "lng": 139.736373,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f69"
+   "id": "f69",
+   "oneTime": "要確認"
   },
   {
    "name": "福島市クリエイティブビジネスサロン",
@@ -1681,7 +1750,8 @@
    "lng": 140.455815,
    "approxPin": false,
    "extras": "要確認",
-   "id": "f70"
+   "id": "f70",
+   "oneTime": "要確認"
   },
   {
    "name": "コワーキングスペースたまかわ(すがまプラザ交流センター)",
@@ -1705,7 +1775,8 @@
    "lng": 140.498964,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f71"
+   "id": "f71",
+   "oneTime": "要確認"
   },
   {
    "name": "磐梯七ツ森センター(LivingAnywhere Commons会津磐梯)",
@@ -1729,7 +1800,8 @@
    "lng": 140.041217,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f72"
+   "id": "f72",
+   "oneTime": "要確認"
   },
   {
    "name": "COCO-LABO SUKAGAWA",
@@ -1753,7 +1825,8 @@
    "lng": 140.375601,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f73"
+   "id": "f73",
+   "oneTime": "要確認"
   },
   {
    "name": "palette(パレット)",
@@ -1777,7 +1850,8 @@
    "lng": 140.375601,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f74"
+   "id": "f74",
+   "oneTime": "要確認"
   },
   {
    "name": "棚倉町テレワークスペース",
@@ -1801,7 +1875,8 @@
    "lng": 140.394012,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f75"
+   "id": "f75",
+   "oneTime": "要確認"
   },
   {
    "name": "みんなの交流館 ならはCANvas",
@@ -1825,7 +1900,8 @@
    "lng": 141.00043,
    "approxPin": true,
    "extras": "要確認",
-   "id": "f76"
+   "id": "f76",
+   "oneTime": "要確認"
   },
   {
    "name": "港区立産業振興センター コワーキングスペース/ビジネスサポートファクトリー",
@@ -1849,7 +1925,8 @@
    "lat": 35.647133,
    "lng": 139.746672,
    "approxPin": true,
-   "id": "f77"
+   "id": "f77",
+   "oneTime": "要確認"
   },
   {
    "muni": "墨田区",
@@ -1873,7 +1950,8 @@
    "sourceUrl": "https://sic-sumida.net/",
    "lat": 35.698602,
    "lng": 139.817174,
-   "id": "f78"
+   "id": "f78",
+   "oneTime": "要確認"
   },
   {
    "muni": "品川区",
@@ -1897,7 +1975,8 @@
    "sourceUrl": "https://info.ship-osaki.jp/",
    "lat": 35.621479,
    "lng": 139.73227,
-   "id": "f79"
+   "id": "f79",
+   "oneTime": "可:会員規約を確認のうえ、当日窓口で新規登録(閉館1時間前まで受付)"
   },
   {
    "muni": "大田区",
@@ -1921,7 +2000,8 @@
    "sourceUrl": "https://www.city.ota.tokyo.jp/sangyo/kogyo/sangyou_sien_shisetsu/rokugobase.html",
    "lat": 35.542185,
    "lng": 139.716026,
-   "id": "f80"
+   "id": "f80",
+   "oneTime": "可(オープンスペース):無料の会員登録が必要。顔写真付き身分証を持参、支払いは現金のみ"
   },
   {
    "muni": "江東区",
@@ -1945,7 +2025,8 @@
    "sourceUrl": "https://koto-dx.jp/",
    "lat": 35.69942,
    "lng": 139.822419,
-   "id": "f81"
+   "id": "f81",
+   "oneTime": "可:事前に無料の会員登録(満18歳以上)"
   },
   {
    "muni": "世田谷区",
@@ -1969,7 +2050,8 @@
    "sourceUrl": "https://www.city.setagaya.lg.jp/03647/25215.html",
    "lat": 35.647786,
    "lng": 139.681649,
-   "id": "f82"
+   "id": "f82",
+   "oneTime": "要確認"
   },
   {
    "muni": "豊島区",
@@ -1993,13 +2075,14 @@
    "sourceUrl": "https://www.city.toshima.lg.jp/documents/47984/boshu_yoko_1.pdf",
    "lat": 35.726322,
    "lng": 139.705822,
-   "id": "f83"
+   "id": "f83",
+   "oneTime": "要確認"
   },
   {
    "muni": "前橋市",
    "fee": "要確認",
    "space": "コワーキングスペース",
-   "conditions": "無料の会員登録が必要(ドロップイン/月額個人/月額法人)",
+   "conditions": "無料の会員登録が必要",
    "hours": "平日10:00〜21:00、土日祝10:00〜18:00",
    "closed": "要確認",
    "note": "料金は公式サイトの料金ページで要確認",
@@ -2017,7 +2100,8 @@
    "sourceUrl": "https://netsugen.jp/",
    "lat": 36.390336,
    "lng": 139.060124,
-   "id": "f84"
+   "id": "f84",
+   "oneTime": "可:無料の会員登録後、1回利用を選ぶ"
   },
   {
    "muni": "小鹿野町",
@@ -2041,13 +2125,14 @@
    "sourceUrl": "https://www.town.ogano.lg.jp/coworking/",
    "lat": 36.034926,
    "lng": 138.966173,
-   "id": "f85"
+   "id": "f85",
+   "oneTime": "可:無料の利用登録をして利用"
   },
   {
    "muni": "矢板市",
    "fee": "有料",
-   "space": "コワーキングスペース(ドロップイン可)",
-   "conditions": "ドロップイン可",
+   "space": "コワーキングスペース",
+   "conditions": "要確認",
    "hours": "9:00〜18:00",
    "closed": "土日祝",
    "note": "",
@@ -2065,7 +2150,8 @@
    "sourceUrl": "https://slowwork.jp/",
    "lat": 36.805781,
    "lng": 139.935766,
-   "id": "f86"
+   "id": "f86",
+   "oneTime": "可(申込方法は要確認)"
   },
   {
    "muni": "東庄町",
@@ -2089,7 +2175,8 @@
    "sourceUrl": "https://toknow.jp/",
    "lat": 35.820465,
    "lng": 140.707452,
-   "id": "f87"
+   "id": "f87",
+   "oneTime": "要確認"
   },
   {
    "muni": "皆野町",
@@ -2113,7 +2200,8 @@
    "sourceUrl": "https://www.eraberushigotoba.com/facilities/minano-labo/",
    "lat": 36.072603,
    "lng": 139.083502,
-   "id": "f88"
+   "id": "f88",
+   "oneTime": "要確認"
   },
   {
    "muni": "結城市",
@@ -2137,7 +2225,8 @@
    "sourceUrl": "http://yuinowa.jp/",
    "lat": 36.299076,
    "lng": 139.887517,
-   "id": "f89"
+   "id": "f89",
+   "oneTime": "要確認"
   },
   {
    "muni": "横瀬町",
@@ -2161,7 +2250,8 @@
    "sourceUrl": "https://livinganywherecommons.com/base/yokoze/",
    "lat": 35.968668,
    "lng": 139.107584,
-   "id": "f90"
+   "id": "f90",
+   "oneTime": "要確認"
   },
   {
    "id": "f91",
@@ -2185,7 +2275,8 @@
    "extras": "要確認",
    "lat": 37.8685,
    "lng": 139.0745,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f92",
@@ -2209,7 +2300,8 @@
    "extras": "要確認",
    "lat": 37.4567,
    "lng": 138.8454,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f93",
@@ -2233,7 +2325,8 @@
    "extras": "要確認",
    "lat": 37.4567,
    "lng": 138.8454,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f94",
@@ -2257,7 +2350,8 @@
    "extras": "要確認",
    "lat": 37.3071,
    "lng": 138.7954,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f95",
@@ -2281,7 +2375,8 @@
    "extras": "要確認",
    "lat": 37.1289,
    "lng": 138.7491,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f96",
@@ -2305,7 +2400,8 @@
    "extras": "要確認",
    "lat": 37.6628,
    "lng": 138.8838,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f97",
@@ -2329,7 +2425,8 @@
    "extras": "要確認",
    "lat": 37.6628,
    "lng": 138.8838,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f98",
@@ -2353,7 +2450,8 @@
    "extras": "要確認",
    "lat": 37.6628,
    "lng": 138.8838,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f99",
@@ -2377,7 +2475,8 @@
    "extras": "要確認",
    "lat": 37.0364,
    "lng": 137.8997,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f100",
@@ -2401,7 +2500,8 @@
    "extras": "要確認",
    "lat": 37.0364,
    "lng": 137.8997,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f101",
@@ -2425,7 +2525,8 @@
    "extras": "要確認",
    "lat": 38.0302,
    "lng": 138.3362,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f102",
@@ -2449,7 +2550,8 @@
    "extras": "要確認",
    "lat": 38.0302,
    "lng": 138.3362,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f103",
@@ -2473,7 +2575,8 @@
    "extras": "要確認",
    "lat": 38.0302,
    "lng": 138.3362,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f104",
@@ -2497,7 +2600,8 @@
    "extras": "要確認",
    "lat": 36.9361,
    "lng": 138.8114,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f105",
@@ -2521,7 +2625,8 @@
    "extras": "要確認",
    "lat": 36.9361,
    "lng": 138.8114,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f106",
@@ -2545,7 +2650,8 @@
    "extras": "要確認",
    "lat": 36.9361,
    "lng": 138.8114,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f107",
@@ -2569,7 +2675,8 @@
    "extras": "要確認",
    "lat": 36.6831,
    "lng": 137.2175,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f108",
@@ -2593,7 +2700,8 @@
    "extras": "要確認",
    "lat": 36.6831,
    "lng": 137.2175,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f109",
@@ -2617,7 +2725,8 @@
    "extras": "要確認",
    "lat": 36.5412,
    "lng": 136.913,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f110",
@@ -2641,7 +2750,8 @@
    "extras": "要確認",
    "lat": 36.7292,
    "lng": 137.0929,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f111",
@@ -2665,7 +2775,8 @@
    "extras": "要確認",
    "lat": 36.7047,
    "lng": 137.3616,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f112",
@@ -2689,7 +2800,8 @@
    "extras": "要確認",
    "lat": 36.6522,
    "lng": 137.3241,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f113",
@@ -2713,7 +2825,8 @@
    "extras": "要確認",
    "lat": 36.3075,
    "lng": 136.3549,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f114",
@@ -2737,7 +2850,8 @@
    "extras": "要確認",
    "lat": 36.8967,
    "lng": 136.7839,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f115",
@@ -2761,7 +2875,8 @@
    "extras": "要確認",
    "lat": 36.578,
    "lng": 136.6645,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f116",
@@ -2785,7 +2900,8 @@
    "extras": "要確認",
    "lat": 37.346,
    "lng": 136.8762,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f117",
@@ -2809,7 +2925,8 @@
    "extras": "要確認",
    "lat": 36.3075,
    "lng": 136.3549,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f118",
@@ -2833,7 +2950,8 @@
    "extras": "要確認",
    "lat": 36.4457,
    "lng": 136.5029,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f119",
@@ -2857,7 +2975,8 @@
    "extras": "要確認",
    "lat": 36.5278,
    "lng": 136.6044,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f120",
@@ -2881,7 +3000,8 @@
    "extras": "要確認",
    "lat": 36.0609,
    "lng": 136.2138,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f121",
@@ -2905,7 +3025,8 @@
    "extras": "要確認",
    "lat": 35.8156,
    "lng": 138.4013,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f122",
@@ -2929,7 +3050,8 @@
    "extras": "要確認",
    "lat": 35.8156,
    "lng": 138.4013,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f123",
@@ -2953,7 +3075,8 @@
    "extras": "要確認",
    "lat": 35.6256,
    "lng": 139.0781,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f124",
@@ -2977,7 +3100,8 @@
    "extras": "要確認",
    "lat": 35.6256,
    "lng": 139.0781,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f125",
@@ -3001,7 +3125,8 @@
    "extras": "要確認",
    "lat": 35.79,
    "lng": 138.9206,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f126",
@@ -3025,7 +3150,8 @@
    "extras": "要確認",
    "lat": 35.6587,
    "lng": 138.5698,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f127",
@@ -3049,7 +3175,8 @@
    "extras": "要確認",
    "lat": 35.6587,
    "lng": 138.5698,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f128",
@@ -3073,7 +3200,8 @@
    "extras": "要確認",
    "lat": 35.6587,
    "lng": 138.5698,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f129",
@@ -3097,7 +3225,8 @@
    "extras": "要確認",
    "lat": 36.6363,
    "lng": 138.1837,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f130",
@@ -3121,7 +3250,8 @@
    "extras": "要確認",
    "lat": 35.5156,
    "lng": 137.8241,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f131",
@@ -3145,7 +3275,8 @@
    "extras": "要確認",
    "lat": 36.3285,
    "lng": 138.4291,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f132",
@@ -3169,7 +3300,8 @@
    "extras": "要確認",
    "lat": 36.3614,
    "lng": 138.3464,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f133",
@@ -3193,7 +3325,8 @@
    "extras": "要確認",
    "lat": 35.9813,
    "lng": 137.9822,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f134",
@@ -3217,7 +3350,8 @@
    "extras": "要確認",
    "lat": 35.907,
    "lng": 138.0099,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f135",
@@ -3241,7 +3375,8 @@
    "extras": "要確認",
    "lat": 35.6797,
    "lng": 137.9346,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f136",
@@ -3265,7 +3400,8 @@
    "extras": "要確認",
    "lat": 35.4454,
    "lng": 137.6938,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f137",
@@ -3289,7 +3425,8 @@
    "extras": "要確認",
    "lat": 35.3886,
    "lng": 137.7728,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f138",
@@ -3313,7 +3450,8 @@
    "extras": "要確認",
    "lat": 35.2716,
    "lng": 137.71,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f139",
@@ -3337,7 +3475,8 @@
    "extras": "要確認",
    "lat": 36.1031,
    "lng": 137.8491,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f140",
@@ -3361,7 +3500,8 @@
    "extras": "要確認",
    "lat": 36.2225,
    "lng": 137.9695,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f141",
@@ -3385,7 +3525,8 @@
    "extras": "要確認",
    "lat": 35.8787,
    "lng": 137.9603,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f142",
@@ -3409,7 +3550,8 @@
    "extras": "要確認",
    "lat": 35.3028,
    "lng": 136.5648,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f143",
@@ -3433,7 +3575,8 @@
    "extras": "要確認",
    "lat": 35.4198,
    "lng": 136.7567,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f144",
@@ -3457,7 +3600,8 @@
    "extras": "要確認",
    "lat": 35.4198,
    "lng": 136.7567,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f145",
@@ -3481,7 +3625,8 @@
    "extras": "要確認",
    "lat": 35.3594,
    "lng": 136.6157,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f146",
@@ -3505,7 +3650,8 @@
    "extras": "要確認",
    "lat": 36.1434,
    "lng": 137.2594,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f147",
@@ -3529,7 +3675,8 @@
    "extras": "要確認",
    "lat": 35.543,
    "lng": 136.9092,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f148",
@@ -3553,7 +3700,8 @@
    "extras": "要確認",
    "lat": 35.3973,
    "lng": 137.398,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f149",
@@ -3577,7 +3725,8 @@
    "extras": "要確認",
    "lat": 35.4516,
    "lng": 137.0196,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f150",
@@ -3601,7 +3750,8 @@
    "extras": "要確認",
    "lat": 35.4048,
    "lng": 136.8635,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f151",
@@ -3625,7 +3775,8 @@
    "extras": "要確認",
    "lat": 35.4048,
    "lng": 136.8635,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f152",
@@ -3649,7 +3800,8 @@
    "extras": "要確認",
    "lat": 35.4048,
    "lng": 136.8635,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f153",
@@ -3673,7 +3825,8 @@
    "extras": "要確認",
    "lat": 36.3073,
    "lng": 137.1918,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f154",
@@ -3697,7 +3850,8 @@
    "extras": "要確認",
    "lat": 35.7597,
    "lng": 136.9552,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f155",
@@ -3721,7 +3875,8 @@
    "extras": "要確認",
    "lat": 34.8337,
    "lng": 138.1645,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f156",
@@ -3745,7 +3900,8 @@
    "extras": "要確認",
    "lat": 34.8607,
    "lng": 138.3129,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f157",
@@ -3769,7 +3925,8 @@
    "extras": "要確認",
    "lat": 34.8665,
    "lng": 138.2538,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f158",
@@ -3793,7 +3950,8 @@
    "extras": "要確認",
    "lat": 35.1222,
    "lng": 138.9217,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f159",
@@ -3817,7 +3975,8 @@
    "extras": "要確認",
    "lat": 35.1222,
    "lng": 138.9217,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f160",
@@ -3841,7 +4000,8 @@
    "extras": "要確認",
    "lat": 34.6237,
    "lng": 136.1072,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f161",
@@ -3865,7 +4025,8 @@
    "extras": "要確認",
    "lat": 34.6237,
    "lng": 136.1072,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f162",
@@ -3889,7 +4050,8 @@
    "extras": "要確認",
    "lat": 34.6237,
    "lng": 136.1072,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f163",
@@ -3913,7 +4075,8 @@
    "extras": "要確認",
    "lat": 34.3302,
    "lng": 136.8207,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f164",
@@ -3937,7 +4100,8 @@
    "extras": "要確認",
    "lat": 34.3302,
    "lng": 136.8207,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f165",
@@ -3961,7 +4125,8 @@
    "extras": "要確認",
    "lat": 35.2569,
    "lng": 136.2459,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f166",
@@ -3985,7 +4150,8 @@
    "extras": "要確認",
    "lat": 35.4372,
    "lng": 136.2596,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f167",
@@ -4009,7 +4175,8 @@
    "extras": "要確認",
    "lat": 35.4372,
    "lng": 136.2596,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f168",
@@ -4033,7 +4200,8 @@
    "extras": "要確認",
    "lat": 35.4372,
    "lng": 136.2596,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f169",
@@ -4057,7 +4225,8 @@
    "extras": "要確認",
    "lat": 34.9443,
    "lng": 136.1736,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f170",
@@ -4081,7 +4250,8 @@
    "extras": "要確認",
    "lat": 34.9443,
    "lng": 136.1736,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f171",
@@ -4105,7 +4275,8 @@
    "extras": "要確認",
    "lat": 34.9443,
    "lng": 136.1736,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f172",
@@ -4129,7 +4300,8 @@
    "extras": "要確認",
    "lat": 35.0734,
    "lng": 136.1183,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f173",
@@ -4153,7 +4325,8 @@
    "extras": "要確認",
    "lat": 34.3959,
    "lng": 135.8913,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f174",
@@ -4177,7 +4350,8 @@
    "extras": "要確認",
    "lat": 34.4052,
    "lng": 136.0101,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f175",
@@ -4201,7 +4375,8 @@
    "extras": "要確認",
    "lat": 34.0219,
    "lng": 135.9439,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f176",
@@ -4225,7 +4400,8 @@
    "extras": "要確認",
    "lat": 34.2302,
    "lng": 135.1753,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f177",
@@ -4249,7 +4425,8 @@
    "extras": "要確認",
    "lat": 34.2302,
    "lng": 135.1753,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f178",
@@ -4273,7 +4450,8 @@
    "extras": "要確認",
    "lat": 34.2302,
    "lng": 135.1753,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f179",
@@ -4297,7 +4475,8 @@
    "extras": "要確認",
    "lat": 34.3266,
    "lng": 135.6107,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f180",
@@ -4321,7 +4500,8 @@
    "extras": "要確認",
    "lat": 34.0794,
    "lng": 135.1477,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f181",
@@ -4345,7 +4525,8 @@
    "extras": "要確認",
    "lat": 34.2292,
    "lng": 135.6217,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f182",
@@ -4369,7 +4550,8 @@
    "extras": "要確認",
    "lat": 34.01,
    "lng": 135.184,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f183",
@@ -4393,7 +4575,8 @@
    "extras": "要確認",
    "lat": 33.5071,
    "lng": 135.7858,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f184",
@@ -4417,7 +4600,8 @@
    "extras": "要確認",
    "lat": 35.4306,
    "lng": 133.8134,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f185",
@@ -4441,7 +4625,8 @@
    "extras": "要確認",
    "lat": 35.4879,
    "lng": 134.2134,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f186",
@@ -4465,7 +4650,8 @@
    "extras": "要確認",
    "lat": 35.5401,
    "lng": 133.2331,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f187",
@@ -4489,7 +4675,8 @@
    "extras": "要確認",
    "lat": 35.3693,
    "lng": 132.757,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f188",
@@ -4513,7 +4700,8 @@
    "extras": "要確認",
    "lat": 34.9822,
    "lng": 132.282,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f189",
@@ -4537,7 +4725,8 @@
    "extras": "要確認",
    "lat": 35.0474,
    "lng": 132.5944,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f190",
@@ -4561,7 +4750,8 @@
    "extras": "要確認",
    "lat": 35.4661,
    "lng": 133.0621,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f191",
@@ -4585,7 +4775,8 @@
    "extras": "要確認",
    "lat": 34.8668,
    "lng": 132.0797,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f192",
@@ -4609,7 +4800,8 @@
    "extras": "要確認",
    "lat": 35.3046,
    "lng": 132.9122,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f193",
@@ -4633,7 +4825,8 @@
    "extras": "要確認",
    "lat": 34.5424,
    "lng": 133.7659,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f194",
@@ -4657,7 +4850,8 @@
    "extras": "要確認",
    "lat": 35.0634,
    "lng": 134.0097,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f195",
@@ -4681,7 +4875,8 @@
    "extras": "要確認",
    "lat": 34.6769,
    "lng": 133.7446,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f196",
@@ -4705,7 +4900,8 @@
    "extras": "要確認",
    "lat": 34.2465,
    "lng": 132.5754,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f197",
@@ -4729,7 +4925,8 @@
    "extras": "要確認",
    "lat": 34.2465,
    "lng": 132.5754,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f198",
@@ -4753,7 +4950,8 @@
    "extras": "要確認",
    "lat": 34.7877,
    "lng": 132.8614,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f199",
@@ -4777,7 +4975,8 @@
    "extras": "要確認",
    "lat": 34.7877,
    "lng": 132.8614,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f200",
@@ -4801,7 +5000,8 @@
    "extras": "要確認",
    "lat": 34.8913,
    "lng": 133.0378,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f201",
@@ -4825,7 +5025,8 @@
    "extras": "要確認",
    "lat": 34.6602,
    "lng": 132.6792,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f202",
@@ -4849,7 +5050,8 @@
    "extras": "要確認",
    "lat": 34.7134,
    "lng": 132.446,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f203",
@@ -4873,7 +5075,8 @@
    "extras": "要確認",
    "lat": 34.3984,
    "lng": 133.0616,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f204",
@@ -4897,7 +5100,8 @@
    "extras": "要確認",
    "lat": 34.2401,
    "lng": 132.4742,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f205",
@@ -4921,7 +5125,8 @@
    "extras": "要確認",
    "lat": 34.2315,
    "lng": 132.8838,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f206",
@@ -4945,7 +5150,8 @@
    "extras": "要確認",
    "lat": 34.7337,
    "lng": 133.2568,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f207",
@@ -4969,7 +5175,8 @@
    "extras": "要確認",
    "lat": 33.9654,
    "lng": 132.1124,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f208",
@@ -4993,7 +5200,8 @@
    "extras": "要確認",
    "lat": 33.9635,
    "lng": 131.2556,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f209",
@@ -5017,7 +5225,8 @@
    "extras": "要確認",
    "lat": 33.9635,
    "lng": 131.2556,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f210",
@@ -5041,7 +5250,8 @@
    "extras": "要確認",
    "lat": 33.9635,
    "lng": 131.2556,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f211",
@@ -5065,7 +5275,8 @@
    "extras": "要確認",
    "lat": 34.4159,
    "lng": 131.4024,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f212",
@@ -5089,7 +5300,8 @@
    "extras": "要確認",
    "lat": 34.1558,
    "lng": 132.1886,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f213",
@@ -5113,7 +5325,8 @@
    "extras": "要確認",
    "lat": 34.1558,
    "lng": 132.1886,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f214",
@@ -5137,7 +5350,8 @@
    "extras": "要確認",
    "lat": 34.0677,
    "lng": 134.1427,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f215",
@@ -5161,7 +5375,8 @@
    "extras": "要確認",
    "lat": 33.967,
    "lng": 134.3571,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f216",
@@ -5185,7 +5400,8 @@
    "extras": "要確認",
    "lat": 34.0261,
    "lng": 133.9173,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f217",
@@ -5209,7 +5425,8 @@
    "extras": "要確認",
    "lat": 34.0545,
    "lng": 134.2384,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f218",
@@ -5233,7 +5450,8 @@
    "extras": "要確認",
    "lat": 34.3336,
    "lng": 134.0493,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f219",
@@ -5257,7 +5475,8 @@
    "extras": "要確認",
    "lat": 34.4803,
    "lng": 134.3015,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f220",
@@ -5281,7 +5500,8 @@
    "extras": "要確認",
    "lat": 34.0594,
    "lng": 132.9999,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f221",
@@ -5305,7 +5525,8 @@
    "extras": "要確認",
    "lat": 33.8444,
    "lng": 132.7691,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f222",
@@ -5329,7 +5550,8 @@
    "extras": "要確認",
    "lat": 33.8444,
    "lng": 132.7691,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f223",
@@ -5353,7 +5575,8 @@
    "extras": "要確認",
    "lat": 33.8444,
    "lng": 132.7691,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f224",
@@ -5377,7 +5600,8 @@
    "extras": "要確認",
    "lat": 33.8444,
    "lng": 132.7691,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f225",
@@ -5401,7 +5625,8 @@
    "extras": "要確認",
    "lat": 33.8444,
    "lng": 132.7691,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f226",
@@ -5425,7 +5650,8 @@
    "extras": "要確認",
    "lat": 33.7914,
    "lng": 132.8809,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f227",
@@ -5449,7 +5675,8 @@
    "extras": "要確認",
    "lat": 33.5672,
    "lng": 132.7091,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f228",
@@ -5473,7 +5700,8 @@
    "extras": "要確認",
    "lat": 33.5248,
    "lng": 132.5524,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f229",
@@ -5497,7 +5725,8 @@
    "extras": "要確認",
    "lat": 33.2193,
    "lng": 132.5602,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f230",
@@ -5521,7 +5750,8 @@
    "extras": "要確認",
    "lat": 33.9571,
    "lng": 133.2999,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f231",
@@ -5545,7 +5775,8 @@
    "extras": "要確認",
    "lat": 33.9571,
    "lng": 133.2999,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f232",
@@ -5569,7 +5800,8 @@
    "extras": "要確認",
    "lat": 33.9571,
    "lng": 133.2999,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f233",
@@ -5593,7 +5825,8 @@
    "extras": "要確認",
    "lat": 33.7297,
    "lng": 133.5162,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f234",
@@ -5617,7 +5850,8 @@
    "extras": "要確認",
    "lat": 33.2224,
    "lng": 133.1152,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f235",
@@ -5641,7 +5875,8 @@
    "extras": "要確認",
    "lat": 33.2604,
    "lng": 130.2911,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f236",
@@ -5665,7 +5900,8 @@
    "extras": "要確認",
    "lat": 32.7866,
    "lng": 130.3625,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f237",
@@ -5689,7 +5925,8 @@
    "extras": "要確認",
    "lat": 33.7812,
    "lng": 129.715,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f238",
@@ -5713,7 +5950,8 @@
    "extras": "要確認",
    "lat": 33.7812,
    "lng": 129.715,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f239",
@@ -5737,7 +5975,8 @@
    "extras": "要確認",
    "lat": 33.7812,
    "lng": 129.715,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f240",
@@ -5761,7 +6000,8 @@
    "extras": "要確認",
    "lat": 32.8211,
    "lng": 129.8792,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f241",
@@ -5785,7 +6025,8 @@
    "extras": "要確認",
    "lat": 32.7967,
    "lng": 130.7113,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f242",
@@ -5809,7 +6050,8 @@
    "extras": "要確認",
    "lat": 32.5066,
    "lng": 130.6084,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f243",
@@ -5833,7 +6075,8 @@
    "extras": "要確認",
    "lat": 32.7942,
    "lng": 130.8241,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f244",
@@ -5857,7 +6100,8 @@
    "extras": "要確認",
    "lat": 32.3029,
    "lng": 130.5281,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f245",
@@ -5881,7 +6125,8 @@
    "extras": "要確認",
    "lat": 32.4504,
    "lng": 130.1845,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f246",
@@ -5905,7 +6150,8 @@
    "extras": "要確認",
    "lat": 32.8283,
    "lng": 131.2184,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f247",
@@ -5929,7 +6175,8 @@
    "extras": "要確認",
    "lat": 33.2309,
    "lng": 131.6307,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f248",
@@ -5953,7 +6200,8 @@
    "extras": "要確認",
    "lat": 33.2309,
    "lng": 131.6307,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f249",
@@ -5977,7 +6225,8 @@
    "extras": "要確認",
    "lat": 33.2309,
    "lng": 131.6307,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f250",
@@ -6001,7 +6250,8 @@
    "extras": "要確認",
    "lat": 33.2933,
    "lng": 131.4919,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f251",
@@ -6025,7 +6275,8 @@
    "extras": "要確認",
    "lat": 32.9584,
    "lng": 131.3297,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f252",
@@ -6049,7 +6300,8 @@
    "extras": "要確認",
    "lat": 32.9584,
    "lng": 131.3297,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f253",
@@ -6073,7 +6325,8 @@
    "extras": "要確認",
    "lat": 32.9584,
    "lng": 131.3297,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f254",
@@ -6097,7 +6350,8 @@
    "extras": "要確認",
    "lat": 33.5587,
    "lng": 131.4935,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f255",
@@ -6121,7 +6375,8 @@
    "extras": "要確認",
    "lat": 31.9135,
    "lng": 131.4201,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f256",
@@ -6145,7 +6400,8 @@
    "extras": "要確認",
    "lat": 32.2566,
    "lng": 131.1623,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f257",
@@ -6169,7 +6425,8 @@
    "extras": "要確認",
    "lat": 32.579,
    "lng": 131.6699,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f258",
@@ -6193,7 +6450,8 @@
    "extras": "要確認",
    "lat": 31.9867,
    "lng": 130.9946,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f259",
@@ -6217,7 +6475,8 @@
    "extras": "要確認",
    "lat": 32.4229,
    "lng": 131.6305,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f260",
@@ -6241,7 +6500,8 @@
    "extras": "要確認",
    "lat": 31.7179,
    "lng": 130.2728,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f261",
@@ -6265,7 +6525,8 @@
    "extras": "要確認",
    "lat": 31.3676,
    "lng": 130.4093,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f262",
@@ -6289,7 +6550,8 @@
    "extras": "要確認",
    "lat": 30.4092,
    "lng": 130.9031,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f263",
@@ -6313,7 +6575,8 @@
    "extras": "要確認",
    "lat": 27.7072,
    "lng": 128.9428,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f264",
@@ -6337,7 +6600,8 @@
    "extras": "要確認",
    "lat": 27.7072,
    "lng": 128.9428,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f265",
@@ -6361,7 +6625,8 @@
    "extras": "要確認",
    "lat": 26.2152,
    "lng": 127.6914,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f266",
@@ -6385,7 +6650,8 @@
    "extras": "要確認",
    "lat": 26.2152,
    "lng": 127.6914,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f267",
@@ -6409,7 +6675,8 @@
    "extras": "要確認",
    "lat": 26.4646,
    "lng": 127.8833,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "id": "f268",
@@ -6433,7 +6700,8 @@
    "extras": "要確認",
    "lat": 24.3825,
    "lng": 124.1726,
-   "approxPin": true
+   "approxPin": true,
+   "oneTime": "要確認"
   },
   {
    "muni": "名古屋市中村区",
@@ -6457,7 +6725,8 @@
    "sourceUrl": "https://www.aichi-telework.pref.aichi.jp/wp/wp-content/themes/aichi-telework/image/modeloffice/R5_aichi_terms_of_service.pdf",
    "lat": 35.1652,
    "lng": 136.8613,
-   "id": "f269"
+   "id": "f269",
+   "oneTime": "要確認(利用者登録と予約が必要)"
   },
   {
    "muni": "相模原市緑区",
@@ -6481,7 +6750,8 @@
    "sourceUrl": "https://www.pref.kanagawa.jp/docs/sr4/prs/r9505109.html",
    "lat": 35.595,
    "lng": 139.3057,
-   "id": "f270"
+   "id": "f270",
+   "oneTime": "要確認"
   },
   {
    "name": "岡山市立中央図書館",
