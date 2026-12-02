@@ -37,6 +37,8 @@ label.free{font-size:13px;color:var(--sub);display:flex;gap:4px;align-items:cent
 .count{font-size:12px;color:var(--sub);margin:0}
 .countrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:10px 0 4px}
 .legend{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:11px;color:var(--sub)}
+.pin-sq{display:block;width:16px;height:16px;border-radius:3px;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.legend i.sq{border-radius:2px}
 .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:3px;vertical-align:-1px;border:1px solid #fff;box-shadow:0 0 0 1px #d8dce3}
 .card{border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:14px 14px 12px;margin:12px 0;background:#fff}
 .card[data-pref="東京都"]{border-left-color:var(--tokyo)}
@@ -192,11 +194,13 @@ footer p{margin:6px 0}
   const map=L.map('map',{zoomControl:true,attributionControl:true});
   L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>'}).addTo(map);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
-  document.getElementById('legend').innerHTML='<span><i style="background:#6fae7f"></i>公式で確認済み</span><span><i style="background:#e9a24b"></i>要確認あり</span>';
+  function legend(){document.getElementById('legend').innerHTML='<span><i style="background:#6fae7f"></i>公式で確認済み</span><span><i style="background:#e9a24b"></i>要確認あり</span><span>●コワーキング ■図書館</span>';}
+  legend();
   const markers={};
   data.facilities.forEach(f=>{
     if(f.lat==null) return;
-    const m=L.circleMarker([f.lat,f.lng],{radius:9,color:'#ffffff',weight:2,fillColor:needsCheck(f)?'#e9a24b':'#6fae7f',fillOpacity:.95});
+    const col=needsCheck(f)?'#e9a24b':'#6fae7f';
+    const m=f.cat==='library'?L.marker([f.lat,f.lng],{icon:L.divIcon({className:'',html:`<span class="pin-sq" style="background:${col}"></span>`,iconSize:[18,18],iconAnchor:[9,9]})}):L.circleMarker([f.lat,f.lng],{radius:9,color:'#ffffff',weight:2,fillColor:col,fillOpacity:.95});
     m.bindTooltip(f.name,{direction:'top',offset:[0,-6]});
     m.on('click',()=>{const el=document.querySelector(`.card[data-id="${f.id}"]`); if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);}});
     markers[f.id]=m;
