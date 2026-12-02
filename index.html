@@ -130,7 +130,7 @@ footer p{margin:6px 0}
 <main>
   <div class="cattabs" id="cattabs" role="tablist"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>両方</button></div>
   <div class="mapbar">
-    <label class="switch"><input type="checkbox" id="freeOnly"><span class="knob"></span><span class="swt">無料の施設だけ<small id="freenote"></small></span></label>
+    <label class="switch"><input type="checkbox" id="freeOnly"><span class="knob"></span>無料の施設だけ表示</label>
     <button type="button" class="locbtn" id="locate">◎ 現在地</button>
   </div>
   <div class="searchbox">
@@ -279,12 +279,7 @@ footer p{margin:6px 0}
       msg(n?'':'現在地の近くには、まだ登録した施設がありません。地図を広げてみてください。');
     },err=>{locBtn.disabled=false;msg(err.code===1?'位置情報の利用が許可されていません。ブラウザの設定で許可すると使えます。':'現在地を取得できませんでした。');},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
   };
-  document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));buildRegions();freeNote();syncMarkers();msg(state.cat==='library'||state.cat==='all'?'図書館は、持ち込みPCが使えると公式資料で確認できたものだけを載せています。':'');render(true);});
-  function freeNote(){const sw=document.querySelector('.switch'),fo=document.getElementById('freeOnly'),n=document.getElementById('freenote');
-    const c=state.cat;n.textContent=c==='library'?'図書館はすべて無料':c==='all'?'コワーキングだけ絞ります':'コワーキングの料金で絞る';
-    fo.disabled=c==='library';sw.classList.toggle('off',c==='library');
-    if(c==='library'&&state.free){state.free=false;fo.checked=false;syncMarkers();}}
-  freeNote();
+  document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));buildRegions();syncMarkers();msg(state.cat==='library'||state.cat==='all'?'図書館は、持ち込みPCが使えると公式資料で確認できたものだけを載せています。':'');render(true);});
   document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
