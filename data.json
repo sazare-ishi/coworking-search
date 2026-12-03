@@ -8844,7 +8844,25 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1918年(大正7年)に市制を施行し、周辺の16町村を編入。2006年に上石津町・墨俣町も加わって今の市域になりました。揖斐川水系の自噴帯にあり、古くから「水都」と呼ばれる町で、大正初期から繊維工業を中心に発展。北西部の赤坂では明治初期に金生山が開発され、石灰・大理石の工業が育ちました。1945年の空襲で市街の大半を焼失しています。",
+    "sources": [
+     {
+      "name": "大垣市「市の概要」",
+      "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000005/5383/R06_01_shinogaiyou.pdf"
+     },
+     {
+      "name": "大垣市立地適正化計画「都市の沿革」",
+      "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000067/67117/01syou02.pdf"
+     },
+     {
+      "name": "大垣市「市の歩み(年表)」",
+      "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000044/44961/p19-38.pdf"
+     }
+    ],
+    "checked": "2026-12-03"
+   }
   },
   {
    "pref": "岐阜県",
@@ -8852,7 +8870,25 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1588年から金森長近が城下町づくりを始めた飛騨の中心地。元禄5年(1692年)に幕府が飛騨を直轄地とし、高山陣屋で代官・郡代が25代177年にわたり治めました。1936年(昭和11年)に高山町と大名田町が合併して市制を施行。2005年に周辺9町村を編入し、面積は2,177.61km²と日本一広く、92%が森林です。",
+    "sources": [
+     {
+      "name": "高山市「高山市の歴史」",
+      "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/001/904/r7_shinorekishi.pdf"
+     },
+     {
+      "name": "高山市「高山市の概要」",
+      "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/007/705/01gaiyou.pdf"
+     },
+     {
+      "name": "高山市「城下町高山」",
+      "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/000/842/000.pdf"
+     }
+    ],
+    "checked": "2026-12-03"
+   }
   },
   {
    "pref": "岐阜県",
@@ -8860,7 +8896,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1600年の関ヶ原の合戦のあと、金森長近が長良川のほとりに小倉山城を築き、1606年ごろに今の町割りができました。長良川に上有知湊を開き、和紙を中心に商業の町として栄えました。1911年に地名を「美濃町」に改め、1954年4月1日に美濃町と6つの村が合併して美濃市が誕生しました。",
+    "sources": [
+     {
+      "name": "美濃市「美濃市について」",
+      "url": "https://www.city.mino.gifu.jp/docs/2199.html"
+     }
+    ],
+    "checked": "2026-12-03"
+   }
   },
   {
    "pref": "岐阜県",
@@ -8868,7 +8914,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1954年に8つの町村が合併して旧恵那市が生まれ、2004年10月25日に旧恵那市と岩村町・山岡町・明智町・串原村・上矢作町が新設合併して今の恵那市になりました。面積は504.24km²で、約78%が山林。江戸時代は岩村三万石の松平氏や旗本の明知遠山氏が治めた地域が大半を占めます。",
+    "sources": [
+     {
+      "name": "恵那市「恵那市の概要・沿革」",
+      "url": "https://www.city.ena.lg.jp/material/files/group/5/ennkaku.pdf"
+     },
+     {
+      "name": "恵那市「第3次環境基本計画(別冊資料)」",
+      "url": "https://www.city.ena.lg.jp/material/files/group/25/02_besatusiryou.pdf"
+     }
+    ],
+    "checked": "2026-12-03"
+   }
   },
   {
    "pref": "岐阜県",
@@ -8884,7 +8944,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1963年(昭和38年)4月1日に那加町・稲羽町・鵜沼町・蘇原町が合併して生まれた、県内13番目の市。市内の各務原飛行場は現存する飛行場として日本最古で、航空機や自動車の産業を中心に発展してきました。1998年には研究開発拠点「テクノプラザ」が整備されています。",
+    "sources": [
+     {
+      "name": "各務原市「市町のプロフィール」",
+      "url": "https://www.city.kakamigahara.lg.jp/shisei/aramashi/gappei/1006030.html"
+     },
+     {
+      "name": "各務原市「沿革」",
+      "url": "https://www.city.kakamigahara.lg.jp/shisei/aramashi/1006015.html"
+     }
+    ],
+    "checked": "2026-12-03"
+   }
   },
   {
    "pref": "岐阜県",
