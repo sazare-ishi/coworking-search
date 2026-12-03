@@ -319,8 +319,9 @@ footer p{margin:6px 0}
         <div class="links" style="margin:6px 0 0"><a href="${gsearch(lunchQuery(t.name,f))}" target="_blank" rel="noopener">近くのお店をGoogleで探す</a></div></div>`).join('');
     }
     if(kind==='gyoko'){
-      return `<h3>${esc(m.name)}の漁港</h3>`+m.ports.map(p=>`<div class="item"><div class="nm">${esc(p)}漁港</div>
-        <div class="links" style="margin:6px 0 0"><a href="${gsearch(p+'漁港 グルメ '+f.pref)}" target="_blank" rel="noopener">漁港グルメを検索(Google)</a><a href="${gdir(originQuery(f),p+'漁港 '+f.pref,'driving')}" target="_blank" rel="noopener">施設から車で何分?</a><a href="${gdir(originQuery(f),p+'漁港 '+f.pref,'transit')}" target="_blank" rel="noopener">電車・バスで何分?</a></div></div>`).join('')
+      const portItem=p=>`<div class="item"><div class="nm">${esc(p)}漁港</div>
+        <div class="links" style="margin:6px 0 0"><a href="${gsearch(p+'漁港 グルメ '+f.pref)}" target="_blank" rel="noopener">漁港グルメを検索(Google)</a><a href="${gdir(originQuery(f),p+'漁港 '+f.pref,'driving')}" target="_blank" rel="noopener">施設から車で何分?</a><a href="${gdir(originQuery(f),p+'漁港 '+f.pref,'transit')}" target="_blank" rel="noopener">電車・バスで何分?</a></div></div>`;
+      return `<h3>${esc(m.name)}の漁港</h3>`+m.ports.slice(0,6).map(portItem).join('')+(m.ports.length>6?`<button class="more">ほかに${m.ports.length-6}件を見る</button><div class="pref-rest" hidden>`+m.ports.slice(6).map(portItem).join('')+`</div>`:'')
         +`<p class="credit">漁港名の出典:<a href="${esc(m.portSource)}" target="_blank" rel="noopener">水産庁 漁港一覧</a></p>`;
     }
     const local=m.localDishes.map(id=>dishById[id]);

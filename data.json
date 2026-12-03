@@ -7921,8 +7921,11 @@
   {
    "pref": "大阪府",
    "name": "阪南市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "西鳥取",
+    "下荘"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-278.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -7937,8 +7940,18 @@
   {
    "pref": "京都府",
    "name": "舞鶴市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "水ヶ浦",
+    "成生",
+    "瀬崎",
+    "西大浦",
+    "神崎",
+    "田井",
+    "野原",
+    "竜宮浜",
+    "舞鶴"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-277.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -7969,16 +7982,35 @@
   {
    "pref": "福岡県",
    "name": "福岡市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "奈多",
+    "弘",
+    "浜崎今津",
+    "志賀島",
+    "唐泊",
+    "西浦",
+    "玄界",
+    "博多",
+    "小呂島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-290.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "福岡県",
    "name": "北九州市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "曾根",
+    "平松",
+    "脇之浦",
+    "脇田",
+    "岩屋",
+    "馬島",
+    "柄杓田",
+    "藍島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-290.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8017,16 +8049,33 @@
   {
    "pref": "宮城県",
    "name": "仙台市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "深沼"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-261.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "宮城県",
    "name": "女川町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "指ヶ浜",
+    "御前",
+    "尾浦",
+    "竹浦",
+    "桐ヶ崎",
+    "野野浜",
+    "飯子浜",
+    "塚浜",
+    "小屋取",
+    "出島",
+    "寺間",
+    "江の島",
+    "万石浦",
+    "女川"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-261.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8145,8 +8194,13 @@
   {
    "pref": "青森県",
    "name": "青森市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "久栗坂",
+    "後潟",
+    "奥内",
+    "青森"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-259.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8161,16 +8215,29 @@
   {
    "pref": "岩手県",
    "name": "洋野町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "川尻",
+    "鹿糠",
+    "戸類家",
+    "宿戸",
+    "小子内",
+    "有家",
+    "高家",
+    "種市"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-260.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "岩手県",
    "name": "野田村",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "玉川",
+    "下安家",
+    "野田"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-260.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8201,8 +8268,13 @@
   {
    "pref": "秋田県",
    "name": "由利本荘市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "道川",
+    "松ヶ崎",
+    "本荘",
+    "西目"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-262.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8393,8 +8465,13 @@
   {
    "pref": "新潟県",
    "name": "新潟市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "松浜",
+    "新川",
+    "巻",
+    "間瀬"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-269.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8433,16 +8510,59 @@
   {
    "pref": "新潟県",
    "name": "糸魚川市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "鬼舞",
+    "大和川",
+    "親不知",
+    "筒石",
+    "浦本",
+    "市振",
+    "能生"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-269.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "新潟県",
    "name": "佐渡市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "関",
+    "片辺",
+    "北狄",
+    "相川",
+    "高瀬",
+    "沢根",
+    "真野",
+    "大立",
+    "西三川",
+    "亀脇",
+    "江積",
+    "内岬",
+    "羽茂",
+    "上浦",
+    "赤泊",
+    "多田",
+    "豊岡",
+    "大川",
+    "入桑",
+    "椎泊",
+    "羽吉",
+    "和木",
+    "浦川",
+    "黒姫",
+    "北小浦",
+    "真更川",
+    "高千",
+    "稲鯨",
+    "小木",
+    "水津",
+    "白瀬",
+    "姫津",
+    "両津",
+    "鷲崎"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-269.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8457,8 +8577,11 @@
   {
    "pref": "富山県",
    "name": "富山市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "四方",
+    "水橋"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-270.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8473,8 +8596,10 @@
   {
    "pref": "富山県",
    "name": "射水市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "新湊"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-270.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8497,16 +8622,21 @@
   {
    "pref": "石川県",
    "name": "加賀市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "橋立"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-271.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "石川県",
    "name": "羽咋市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "柴垣",
+    "羽咋"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-271.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8521,8 +8651,21 @@
   {
    "pref": "石川県",
    "name": "輪島市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "曽々木",
+    "光浦",
+    "鵜入",
+    "大沢",
+    "皆月",
+    "深見",
+    "黒島",
+    "赤神",
+    "剱地",
+    "名舟",
+    "鹿磯",
+    "舳倉島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-271.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8545,8 +8688,17 @@
   {
    "pref": "福井県",
    "name": "福井市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "長橋菅生",
+    "鮎川",
+    "大丹生",
+    "大味",
+    "居倉",
+    "鷹巣",
+    "白浜",
+    "茱崎"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-272.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8761,8 +8913,10 @@
   {
    "pref": "静岡県",
    "name": "焼津市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "焼津"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-273.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8793,8 +8947,21 @@
   {
    "pref": "三重県",
    "name": "志摩市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "国府",
+    "甲賀",
+    "神明",
+    "名田",
+    "片田",
+    "越賀",
+    "深谷",
+    "御座",
+    "安乗",
+    "波切",
+    "和具",
+    "間崎"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-275.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8857,8 +9024,12 @@
   {
    "pref": "和歌山県",
    "name": "和歌山市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "田ノ浦",
+    "雑賀崎",
+    "和歌浦"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-280.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8873,8 +9044,14 @@
   {
    "pref": "和歌山県",
    "name": "有田市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "初島",
+    "矢櫃",
+    "逢井",
+    "千田",
+    "箕島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-280.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8889,16 +9066,44 @@
   {
    "pref": "和歌山県",
    "name": "広川町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "唐尾",
+    "鈴子"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-280.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "和歌山県",
    "name": "串本町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "舟波",
+    "安指",
+    "田子",
+    "江田",
+    "野凪",
+    "田並",
+    "須賀",
+    "菖蒲谷",
+    "黒島",
+    "船瀬",
+    "出雲",
+    "橋杭",
+    "樫野",
+    "阿野木",
+    "須江",
+    "白野",
+    "姫",
+    "伊串",
+    "津荷",
+    "下田原",
+    "大島",
+    "動鳴気",
+    "串本",
+    "有田"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-280.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8913,32 +9118,61 @@
   {
    "pref": "鳥取県",
    "name": "鳥取市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "岩戸",
+    "酒津",
+    "船磯",
+    "夏泊",
+    "青谷",
+    "長和瀬"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-281.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "鳥取県",
    "name": "境港市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "渡",
+    "境"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-281.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "島根県",
    "name": "出雲市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "平田宍道湖",
+    "地合",
+    "唯浦",
+    "塩津",
+    "釜浦",
+    "猪目",
+    "鵜峠",
+    "鷺浦",
+    "湖陵",
+    "小田",
+    "小伊津",
+    "宇龍",
+    "大社",
+    "十六島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-282.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "島根県",
    "name": "江津市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "浅利",
+    "波子",
+    "黒松"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-282.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8953,16 +9187,43 @@
   {
    "pref": "島根県",
    "name": "松江市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "雲津",
+    "片江",
+    "稲積",
+    "野井",
+    "沖泊",
+    "多古",
+    "野波",
+    "大芦",
+    "馬渡",
+    "本庄",
+    "魚瀬",
+    "美保関",
+    "笠浦",
+    "瀬崎",
+    "加賀",
+    "御津",
+    "恵曇"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-282.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "島根県",
    "name": "浜田市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "津摩",
+    "折居",
+    "今浦",
+    "福浦",
+    "古湊",
+    "唐鐘",
+    "須津",
+    "浜田"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-282.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -8977,8 +9238,17 @@
   {
    "pref": "岡山県",
    "name": "倉敷市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "通生",
+    "呼松",
+    "勇崎",
+    "小原",
+    "大畠",
+    "下津井",
+    "沙美",
+    "寄島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-283.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9001,8 +9271,19 @@
   {
    "pref": "広島県",
    "name": "呉市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "大屋",
+    "情島",
+    "田原",
+    "長谷",
+    "大地蔵",
+    "原",
+    "音戸",
+    "倉橋",
+    "安浦",
+    "豊島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-284.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9041,24 +9322,35 @@
   {
    "pref": "広島県",
    "name": "三原市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "能地",
+    "須波"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-284.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "広島県",
    "name": "江田島市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "世上",
+    "美能",
+    "畑",
+    "深江",
+    "柿浦"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-284.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "広島県",
    "name": "大崎上島町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "沖浦"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-284.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9073,32 +9365,58 @@
   {
    "pref": "山口県",
    "name": "柳井市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "神代",
+    "鳴門",
+    "伊保庄",
+    "阿月",
+    "平郡",
+    "柳井"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-285.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "山口県",
    "name": "宇部市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "丸尾",
+    "床波",
+    "宇部岬"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-285.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "山口県",
    "name": "萩市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "大島",
+    "相島",
+    "見島",
+    "三見",
+    "玉江",
+    "大井",
+    "須佐",
+    "萩",
+    "江崎"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-285.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "山口県",
    "name": "岩国市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "通津",
+    "黒島",
+    "端島",
+    "由宇"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-285.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9137,32 +9455,119 @@
   {
    "pref": "香川県",
    "name": "高松市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "房前",
+    "高尻",
+    "篠尾",
+    "鎌野",
+    "竹居",
+    "江の浜",
+    "浦生",
+    "男木",
+    "西浦",
+    "亀水",
+    "庵治",
+    "高松"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-287.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "香川県",
    "name": "小豆島町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "入部",
+    "蒲生",
+    "室生",
+    "二面",
+    "富士",
+    "谷尻",
+    "吉ヶ浦",
+    "蒲野",
+    "長崎",
+    "牛ヶ浦",
+    "竹生",
+    "田浦",
+    "堀越",
+    "瀬の倉",
+    "大泊",
+    "橘",
+    "岩谷",
+    "当浜",
+    "吉田",
+    "福田"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-287.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "愛媛県",
    "name": "今治市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "桜井",
+    "来島",
+    "小島",
+    "馬島",
+    "波方",
+    "亀岡",
+    "田の尻",
+    "北浦",
+    "友浦",
+    "余所国",
+    "泊",
+    "椋名",
+    "下田水",
+    "南浦",
+    "志津見",
+    "津島",
+    "盛",
+    "肥海",
+    "台",
+    "野々江",
+    "口総",
+    "宗方",
+    "城谷",
+    "小大下",
+    "大浜",
+    "小部",
+    "宮窪"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "愛媛県",
    "name": "松山市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "浅海",
+    "大浦",
+    "柳原",
+    "磯河内",
+    "小川",
+    "安居島",
+    "堀江",
+    "高浜",
+    "泊",
+    "御手洗",
+    "鷲ヶ巣",
+    "北浦",
+    "馬磯",
+    "釣島",
+    "長師",
+    "神ノ浦",
+    "睦月",
+    "野忽那",
+    "上怒和",
+    "元怒和",
+    "津和地",
+    "二神",
+    "由利",
+    "饒"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9185,24 +9590,89 @@
   {
    "pref": "愛媛県",
    "name": "大洲市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "喜多",
+    "肱川口",
+    "沖浦",
+    "須沢",
+    "出海",
+    "青島",
+    "櫛生"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "愛媛県",
    "name": "宇和島市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "大良",
+    "奥浦",
+    "南君",
+    "玉津",
+    "立目",
+    "浅川",
+    "赤松",
+    "大小浜",
+    "小池",
+    "蕨",
+    "船隠",
+    "大内",
+    "津の浦",
+    "矢ヶ浜",
+    "大島",
+    "蒋淵",
+    "大池",
+    "神崎",
+    "島津",
+    "狩津",
+    "郡",
+    "明海",
+    "能登",
+    "北福浦",
+    "尻貝",
+    "牛之浦",
+    "木浦松",
+    "国永",
+    "鵜之浜",
+    "大日提",
+    "小日提",
+    "田ノ浜",
+    "田颪",
+    "泥目水",
+    "鼠鳴",
+    "柿の浦",
+    "曲烏",
+    "平井",
+    "漁家",
+    "成",
+    "須下",
+    "後",
+    "鰹網代",
+    "竹ヶ島",
+    "石応",
+    "平浦",
+    "九島",
+    "魚泊",
+    "結出",
+    "嘉島",
+    "喜路",
+    "本浦"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "愛媛県",
    "name": "新居浜市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "沢津",
+    "垣生",
+    "大島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9217,32 +9687,58 @@
   {
    "pref": "高知県",
    "name": "四万十町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "志和",
+    "小室",
+    "浦分"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-289.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "佐賀県",
    "name": "佐賀市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "広江",
+    "佐嘉",
+    "福所江",
+    "戸ヶ里・寺井津"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-291.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "長崎県",
    "name": "島原市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "湯江",
+    "大三東",
+    "松尾",
+    "三会",
+    "猛島",
+    "枯木"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-292.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "長崎県",
    "name": "壱岐市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "湯ノ本",
+    "箱崎前浦",
+    "八幡浦",
+    "石田",
+    "初山",
+    "渡良",
+    "母ヶ浦",
+    "芦辺",
+    "大島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-292.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9257,16 +9753,25 @@
   {
    "pref": "熊本県",
    "name": "熊本市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "四番",
+    "海路口",
+    "天明",
+    "塩屋"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-293.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "熊本県",
    "name": "八代市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "植柳",
+    "二見",
+    "大鞘"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-293.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9281,16 +9786,66 @@
   {
    "pref": "熊本県",
    "name": "芦北町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "井牟田",
+    "杉迫",
+    "田浦",
+    "海浦",
+    "牛ノ水",
+    "大矢"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-293.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "熊本県",
    "name": "天草市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "楠甫",
+    "大浦",
+    "須子",
+    "美ノ越",
+    "島子",
+    "志柿",
+    "御領",
+    "大島",
+    "宮津",
+    "引坂",
+    "小田床",
+    "軍ヶ浦",
+    "魚貫崎",
+    "茂串",
+    "砂月",
+    "山の浦",
+    "浅海",
+    "下平",
+    "女岳",
+    "二本木",
+    "立",
+    "下大多尾",
+    "下浦",
+    "戸の崎",
+    "白戸",
+    "栖本",
+    "猪小田",
+    "横浦",
+    "牧島",
+    "長浦",
+    "大浦元浦",
+    "烏帽子",
+    "佐伊津",
+    "二江",
+    "大江",
+    "大多尾",
+    "宮田",
+    "崎津",
+    "深海",
+    "船津",
+    "御所浦",
+    "牛深"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-293.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9305,16 +9860,32 @@
   {
    "pref": "大分県",
    "name": "大分市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "神崎",
+    "大平",
+    "志生木",
+    "福水",
+    "小黒",
+    "白木",
+    "玉井",
+    "室生",
+    "田ノ浦",
+    "上浦",
+    "下浦",
+    "大分",
+    "佐賀関"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-294.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "大分県",
    "name": "別府市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "亀川"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-294.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9329,16 +9900,27 @@
   {
    "pref": "大分県",
    "name": "豊後高田市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "真玉",
+    "尾鷲",
+    "小林",
+    "三浦",
+    "松津",
+    "香々地"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-294.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "宮崎県",
    "name": "宮崎市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "富田",
+    "野島",
+    "青島"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-295.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9353,8 +9935,13 @@
   {
    "pref": "宮崎県",
    "name": "延岡市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "南浦",
+    "島野浦",
+    "土々呂",
+    "北浦"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-295.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9377,40 +9964,60 @@
   {
    "pref": "鹿児島県",
    "name": "いちき串木野市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "土川",
+    "市来",
+    "羽島",
+    "戸崎",
+    "串木野"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-296.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "鹿児島県",
    "name": "南九州市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "頴娃"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-296.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "鹿児島県",
    "name": "南種子町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "浜田",
+    "竹崎",
+    "下西目",
+    "砂坂",
+    "大川",
+    "州崎"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-296.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "鹿児島県",
    "name": "伊仙町",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "前泊"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-296.pdf",
    "localDishes": [],
    "teiban": []
   },
   {
    "pref": "沖縄県",
    "name": "那覇市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "泊",
+    "壷川"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-297.pdf",
    "localDishes": [],
    "teiban": []
   },
@@ -9425,8 +10032,13 @@
   {
    "pref": "沖縄県",
    "name": "石垣市",
-   "ports": [],
-   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
+   "ports": [
+    "登野城",
+    "船越",
+    "伊野田",
+    "石垣"
+   ],
+   "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-297.pdf",
    "localDishes": [],
    "teiban": []
   }
