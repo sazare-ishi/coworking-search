@@ -129,6 +129,7 @@ footer p{margin:6px 0}
 .must .mb{padding:0 12px 10px;line-height:1.65;color:var(--ink)}
 .must ol{margin:6px 0 8px;padding-left:1.4em}.must li{margin:3px 0}.must li b{font-weight:600}
 .must p{margin:6px 0}.must .sm{font-size:12px;color:var(--sub)}
+.cattabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cwrap{grid-column:1/-1;display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:0 8px 0 0}.cwrap:has(button[aria-selected="true"]){background:#f1f4fb;border-color:#7b9ad6}.cwrap button{flex:1;border:0!important;background:transparent!important;text-align:left;padding:10px 12px!important;font-size:14px!important}.cwrap .switch{padding:3px 10px 3px 4px;font-size:13px}.cwrap .switch.off{opacity:.45;pointer-events:none}.cattabs>button{padding:10px 4px!important}.mapbar{justify-content:flex-end}
 </style>
 </head>
 <body>
@@ -150,9 +151,8 @@ footer p{margin:6px 0}
     <p>カードでは「ドロップイン」「条件タイプ」「利用条件」「料金」の行を見てください(条件タイプは、利用条件が分かっている施設だけに付けています)。<b>「要確認」</b>は、公開資料で確認できていない項目という意味で、使えないということではありません。</p>
     <p class="sm">運営の「公的」は自治体などが運営、「準公的」は自治体が設置して民間が運営(補助を含む)です。図書館は、持ち込みPCが使えると確認できたものだけを載せています。</p>
   </div></details>
-  <div class="cattabs" id="cattabs" role="tablist"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>両方</button></div>
+  <div class="cattabs" id="cattabs" role="tablist"><div class="cwrap"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span>無料のみ</label></div><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>両方</button></div>
   <div class="mapbar">
-    <label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span><span id="freeText">コワーキングは無料だけ表示</span></label>
     <button type="button" class="locbtn" id="locate">◎ 現在地</button>
   </div>
   <div class="searchbox">
@@ -303,7 +303,7 @@ footer p{margin:6px 0}
     },err=>{locBtn.disabled=false;msg(err.code===1?'位置情報の利用が許可されていません。ブラウザの設定で許可すると使えます。':'現在地を取得できませんでした。');},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
   };
   document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));syncFree();buildRegions();syncMarkers();msg(state.cat==='library'||state.cat==='all'?'図書館は、持ち込みPCが使えると公式資料で確認できたものだけを載せています。':'');render(true);});
-  const syncFree=()=>{document.getElementById('freeLabel').style.display=state.cat==='library'?'none':'';document.getElementById('freeText').textContent=state.cat==='all'?'コワーキングは無料だけ表示(図書館はそのまま)':'無料の施設だけ表示';};syncFree();
+  const syncFree=()=>{const l=document.getElementById('freeLabel'),off=state.cat==='library';l.classList.toggle('off',off);document.getElementById('freeOnly').disabled=off;};syncFree();
   document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
