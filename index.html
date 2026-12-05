@@ -131,6 +131,7 @@ footer p{margin:6px 0}
 .must p{margin:6px 0}.must .sm{font-size:12px;color:var(--sub)}
 .cattabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cwrap{grid-column:1/-1;display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:0 8px 0 0}.cwrap:has(button[aria-selected="true"]){background:#f1f4fb;border-color:#7b9ad6}.cwrap button{flex:1;border:0!important;background:transparent!important;text-align:left;padding:10px 12px!important;font-size:14px!important}.cwrap .switch{padding:3px 10px 3px 4px;font-size:13px}.cwrap .switch.off{opacity:.45;pointer-events:none}.cattabs>button{padding:10px 4px!important}.mapbar{justify-content:flex-end}
 .cattabs{grid-template-columns:1fr 1fr 1fr;align-items:stretch}.cwrap{grid-column:auto;flex-direction:column;justify-content:center;gap:2px;padding:6px 2px}.cwrap button{flex:none;width:100%;text-align:center;padding:4px 2px!important}.cwrap .switch{padding:2px 8px 2px 3px;font-size:11px;gap:5px}.cwrap .switch .knob{width:28px;height:16px}.cwrap .switch .knob::after{width:12px;height:12px}.cwrap .switch input:checked+.knob::after{left:14px}.cattabs>button{padding:6px 2px!important;display:flex;align-items:center;justify-content:center}
+.searchrow{display:flex;align-items:flex-start;gap:8px;margin:12px 0 8px}.searchrow .searchbox{flex:1;min-width:0;margin:0}.searchrow .locbtn{white-space:nowrap;padding:8px 12px;flex:none}
 </style>
 </head>
 <body>
@@ -153,12 +154,12 @@ footer p{margin:6px 0}
     <p class="sm">運営の「公的」は自治体などが運営、「準公的」は自治体が設置して民間が運営(補助を含む)です。図書館は、持ち込みPCが使えると確認できたものだけを載せています。</p>
   </div></details>
   <div class="cattabs" id="cattabs" role="tablist"><div class="cwrap"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span>無料のみ</label></div><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>両方</button></div>
-  <div class="mapbar">
+  <div class="searchrow">
+    <div class="searchbox">
+      <input type="search" id="muniq" placeholder="市区町村名で探す(例: 垂井町、札幌市)" autocomplete="off" aria-label="市区町村名で探す" aria-controls="sugg">
+      <div class="sugg" id="sugg" hidden></div>
+    </div>
     <button type="button" class="locbtn" id="locate">◎ 現在地</button>
-  </div>
-  <div class="searchbox">
-    <input type="search" id="muniq" placeholder="市区町村名で探す(例: 垂井町、札幌市)" autocomplete="off" aria-label="市区町村名で探す" aria-controls="sugg">
-    <div class="sugg" id="sugg" hidden></div>
   </div>
   <div class="chips" id="prefs"></div>
   <details class="prefpick" id="prefpick"><summary>すべての都道府県から選ぶ(47都道府県)</summary><div id="regions"></div></details>
