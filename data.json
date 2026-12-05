@@ -8372,7 +8372,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "江戸時代は東海道の最初の宿場として「東海道第一の宿」とにぎわい、明治以降は京浜工業地帯の発祥の地として発展しました。1872年に品川~横浜間で鉄道が開通して品川駅ができ、1947年に旧品川区と荏原区が合併して今の品川区になっています。",
+    "sources": [
+     {
+      "name": "品川区「品川区プロフィール(PRブック)」",
+      "url": "https://www.city.shinagawa.tokyo.jp/contentshozon/pr_book_6-9.pdf"
+     },
+     {
+      "name": "品川区「品川の歴史年表」",
+      "url": "https://www.city.shinagawa.tokyo.jp/ct/pdf/hpg000026056_11.pdf"
+     }
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "pref": "東京都",
@@ -8505,7 +8519,25 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "燕の産業は、江戸時代の初めに農村の副業として始まった和釘づくりの技術が起こりといわれ、今も金属加工の事業者が集まる町です。2006年3月20日に、旧燕市・分水町・吉田町が合併して今の燕市になりました。",
+    "sources": [
+     {
+      "name": "内閣府「燕市の地域経済循環分析」",
+      "url": "https://www.chisou.go.jp/sousei/resas/pdf/tsubameshi.pdf"
+     },
+     {
+      "name": "経済産業省「燕市の基本計画の概要」",
+      "url": "https://www.meti.go.jp/policy/sme_chiiki/miraitoushi/kihonkeikaku/kihonkeikaku-gaiyou/3-9.pdf"
+     },
+     {
+      "name": "e-Stat「燕市の廃置分合等情報」",
+      "url": "https://www.e-stat.go.jp/municipalities/cities/absorption-separation-of-municipalities/15213"
+     }
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "pref": "新潟県",
@@ -8564,7 +8596,17 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-269.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "佐渡島の全域が市域で、2004年(平成16年)に島内の旧10市町村が合併して生まれました。面積は約855km²、海岸線は約280kmあり、日本海側で最大の島です。",
+    "sources": [
+     {
+      "name": "佐渡市「佐渡市の紹介」",
+      "url": "https://www.city.sado.niigata.jp/uploaded/attachment/59069.pdf"
+     }
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "pref": "新潟県",
@@ -8732,7 +8774,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "江戸時代は、将軍綱吉の側近だった柳沢吉保と子の吉里が二代にわたって城下町を整え、その後は幕府の直轄地となって甲府城に勤番支配が置かれました。1889年(明治22年)に市制を施行(全国34番目、関東では横浜・水戸・東京に次ぐ4番目)。1945年7月の甲府空襲では市域の74%が焦土となりました。",
+    "sources": [
+     {
+      "name": "甲府市「第七次総合計画」",
+      "url": "https://www.city.kofu.yamanashi.jp/sogokeikaku/documents/05_the_7th_kofu_city_comprehenshive_plan_figure.pdf"
+     },
+     {
+      "name": "甲府市「第六次総合計画 甲府市の姿」",
+      "url": "https://www.city.kofu.yamanashi.jp/zaise/shise/shisaku/sogo/documents/part8koufusinosugata.pdf"
+     }
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "pref": "長野県",
@@ -9016,7 +9072,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "万葉の時代から東西往来の要所として栄えてきた町です。能楽の始祖・観阿弥が初めて座を興した地とされ、伊賀忍者の修行の地としても知られます。赤目四十八滝や香落渓といった景勝地があり、室生赤目青山国定公園などに指定されています。",
+    "sources": [
+     {
+      "name": "環境省「名張市エコツーリズム推進全体構想の概要」",
+      "url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/nabari/kousou/images/document/gaiyou.pdf"
+     }
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "pref": "三重県",
@@ -9053,7 +9119,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "天正年間に羽柴秀吉が「今浜」を「長浜」に改め、商人を集めて楽市の城下町をつくったのが町の基礎です。1943年に長浜町と6つの村が合併して市制を施行。2006年2月に1市2町、2010年1月に1市6町の合併を経て、今の長浜市になりました。",
+    "sources": [
+     {
+      "name": "長浜市「市の沿革」",
+      "url": "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000013/13322/1sisei.pdf"
+     }
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "pref": "滋賀県",
@@ -9643,7 +9719,17 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "慶長7年(1602年)に加藤嘉明が築城にかかり、翌年に「松山城」と名付けたのが「松山」の名の始まりです。1873年に愛媛県庁が置かれて県都となり、1889年12月15日に市制を施行しました。市の南側には、中央構造線の上に道後温泉が湧いています。",
+    "sources": [
+     {
+      "name": "松山市「松山市の概要等」",
+      "url": "https://www.city.matsuyama.ehime.jp/kurashi/bosai/sbbousai/sbtoukei/R6nenpou.files/2.pdf"
+     }
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "pref": "愛媛県",
@@ -10115,6 +10201,28 @@
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-297.pdf",
    "localDishes": [],
    "teiban": []
+  },
+  {
+   "pref": "岡山県",
+   "name": "岡山市",
+   "ports": [],
+   "portSource": "",
+   "localDishes": [],
+   "teiban": [],
+   "history": {
+    "text": "旧岡山藩の城下町を中心に、1889年6月1日に市制を施行して誕生しました(当時の面積5.77km²、人口47,564人)。1945年6月29日の大空襲で中心部は焦土となりましたが、戦後に復興し、1972年に山陽新幹線が開通。2005年と2007年に周辺の町と合併し、2009年4月に全国18番目の政令指定都市になりました。",
+    "sources": [
+     {
+      "name": "岡山市「岡山市の歴史」",
+      "url": "https://www.city.okayama.jp/shisei/0000020678.html"
+     },
+     {
+      "name": "岡山市「市勢の概要」",
+      "url": "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000051/51224/2023gaiyo.pdf"
+     }
+    ],
+    "checked": "2026-12-05"
+   }
   }
  ],
  "dishes": [
