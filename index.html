@@ -152,7 +152,7 @@ footer p{margin:6px 0}
   </div></details>
   <div class="cattabs" id="cattabs" role="tablist"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>両方</button></div>
   <div class="mapbar">
-    <label class="switch"><input type="checkbox" id="freeOnly"><span class="knob"></span>無料の施設だけ表示</label>
+    <label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span><span id="freeText">コワーキングは無料だけ表示</span></label>
     <button type="button" class="locbtn" id="locate">◎ 現在地</button>
   </div>
   <div class="searchbox">
@@ -208,6 +208,7 @@ footer p{margin:6px 0}
     return f.name+' '+(/\d/.test(a)?a:f.pref+f.city);
   };
   const isFree=f=>f.fee.includes('無料');
+  const passFree=f=>!state.free||catOf(f)==='library'||isFree(f);
   const needsCheck=f=>f.status==='要確認'||!/^2026-/.test(f.checked);
   const state={free:false,cat:'cowork'};
   const catOf=f=>f.cat==='library'?'library':'cowork';
@@ -229,9 +230,9 @@ footer p{margin:6px 0}
     m.on('click',()=>{const el=document.querySelector(`.card[data-id="${f.id}"]`); if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);}});
     markers[f.id]=m;
   });
-  const visibleFacilities=()=>data.facilities.filter(f=>inCat(f)&&(!state.free||isFree(f)));
+  const visibleFacilities=()=>data.facilities.filter(f=>inCat(f)&&passFree(f));
   function fitTo(fs){const pts=fs.filter(f=>f.lat!=null).map(f=>[f.lat,f.lng]); if(pts.length===1) map.setView(pts[0],14); else if(pts.length) map.fitBounds(pts,{padding:[24,24]});}
-  function syncMarkers(){data.facilities.forEach(f=>{const m=markers[f.id]; if(!m) return; const show=inCat(f)&&(!state.free||isFree(f)); if(show&&!map.hasLayer(m)) m.addTo(map); if(!show&&map.hasLayer(m)) map.removeLayer(m);});}
+  function syncMarkers(){data.facilities.forEach(f=>{const m=markers[f.id]; if(!m) return; const show=inCat(f)&&passFree(f); if(show&&!map.hasLayer(m)) m.addTo(map); if(!show&&map.hasLayer(m)) map.removeLayer(m);});}
   const msg=t=>{document.getElementById('msg').textContent=t||'';};
   // 都道府県の範囲: 施設があればその施設、なければ市区町村の代表点(離島で広がりすぎないよう端を少し落とす)
   function prefBounds(p){
@@ -246,7 +247,7 @@ footer p{margin:6px 0}
     const all=data.facilities.filter(f=>inCat(f)&&(!p||f.pref===p));
     if(!p){map.setView([37.5,137.5],5);msg('');return;}
     if(fs.length){fitTo(fs);msg('');}
-    else{map.fitBounds(prefBounds(p),{padding:[16,16]});msg(all.length?p+'には無料の施設がありません(切替をオフにすると表示されます)。':p+'の施設はまだ登録していません。順次追加します。');}
+    else{map.fitBounds(prefBounds(p),{padding:[16,16]});msg(all.length?p+'には表示できる施設がありません(無料の切替をオフにすると表示されます)。':p+'の施設はまだ登録していません。順次追加します。');}
   }
   map.on('dragstart',()=>msg(''));
   const countIn=p=>data.facilities.filter(f=>inCat(f)&&f.pref===p).length;
@@ -301,7 +302,8 @@ footer p{margin:6px 0}
       msg(n?'':'現在地の近くには、まだ登録した施設がありません。地図を広げてみてください。');
     },err=>{locBtn.disabled=false;msg(err.code===1?'位置情報の利用が許可されていません。ブラウザの設定で許可すると使えます。':'現在地を取得できませんでした。');},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
   };
-  document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));buildRegions();syncMarkers();msg(state.cat==='library'||state.cat==='all'?'図書館は、持ち込みPCが使えると公式資料で確認できたものだけを載せています。':'');render(true);});
+  document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));syncFree();buildRegions();syncMarkers();msg(state.cat==='library'||state.cat==='all'?'図書館は、持ち込みPCが使えると公式資料で確認できたものだけを載せています。':'');render(true);});
+  const syncFree=()=>{document.getElementById('freeLabel').style.display=state.cat==='library'?'none':'';document.getElementById('freeText').textContent=state.cat==='all'?'コワーキングは無料だけ表示(図書館はそのまま)':'無料の施設だけ表示';};syncFree();
   document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
@@ -389,10 +391,10 @@ footer p{margin:6px 0}
     const fs=visibleFacilities().filter(f=>f.lat!=null&&b.contains([f.lat,f.lng]))
       .sort((a,c)=>PREFS.indexOf(a.pref)-PREFS.indexOf(c.pref));
     const key=fs.map(f=>f.id).join(',');
-    document.getElementById('count').textContent='地図に表示中の施設 '+fs.length+'件'+(state.free?'(無料のみ)':'');
+    document.getElementById('count').textContent='地図に表示中の施設 '+fs.length+'件'+(state.free&&state.cat!=='library'?'(コワーキングは無料のみ)':'');
     if(key===lastKey&&!force) return;
     lastKey=key;
-    list.innerHTML=fs.length?fs.map(card).join(''):`<p class="hint">この範囲に${state.free?'無料の':''}施設はありません。地図を広げるか、上のボタンで地域を選んでください。</p>`;
+    list.innerHTML=fs.length?fs.map(card).join(''):`<p class="hint">この範囲に${state.free&&state.cat==='cowork'?'無料の':''}施設はありません。地図を広げるか、上のボタンで地域を選んでください。</p>`;
   }
   map.on('moveend',()=>render());
   syncMarkers();
