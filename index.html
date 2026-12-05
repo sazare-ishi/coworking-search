@@ -112,7 +112,7 @@ details.prefpick summary{cursor:pointer;font-size:13px;color:var(--sub)}
 .chip .n{font-size:11px;color:#3b5b9a;margin-left:3px}
 .chip.none{color:#8b919a}
 .msg{font-size:12px;color:var(--sub);margin:4px 0 0;min-height:1em}
-.maphint{font-size:11px;color:var(--sub);margin:4px 0 0}
+.maphint{font-size:11px;color:var(--sub);margin:6px 0 6px}
 .card.flash{box-shadow:0 0 0 3px #d6e0f5}
 .pin-note{font-size:11px;color:var(--sub);margin:-4px 0 8px}
 .op-box{max-width:880px;margin:16px auto 0;padding:12px 16px;background:#eef6ee;border:1px solid #cfe3cf;border-radius:8px;font-size:13px}
@@ -154,6 +154,7 @@ footer p{margin:6px 0}
     <p class="sm">運営の「公的」は自治体などが運営、「準公的」は自治体が設置して民間が運営(補助を含む)です。図書館は、持ち込みPCが使えると確認できたものだけを載せています。</p>
   </div></details>
   <div class="cattabs" id="cattabs" role="tablist"><div class="cwrap"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span>無料のみ</label></div><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>両方</button></div>
+    <div class="legend" id="legend" aria-label="ピンの色" style="margin:0 0 10px"></div>
   <div class="searchrow">
     <div class="searchbox">
       <input type="search" id="muniq" placeholder="市区町村名で探す(例: 垂井町、札幌市)" autocomplete="off" aria-label="市区町村名で探す" aria-controls="sugg">
@@ -163,10 +164,9 @@ footer p{margin:6px 0}
   </div>
   <div class="chips" id="prefs"></div>
   <details class="prefpick" id="prefpick"><summary>すべての都道府県から選ぶ(47都道府県)</summary><div id="regions"></div></details>
-  <div class="legend" id="legend" aria-label="ピンの色" style="margin:0 0 6px"></div>
+  <p class="maphint">地図を動かすと、表示されている範囲の施設が下に並びます。ピンを押すとその施設のカードに移ります。</p>
   <div id="map" role="region" aria-label="施設の地図"></div>
   <p class="msg" id="msg" aria-live="polite"></p>
-  <p class="maphint">地図を動かすと、表示されている範囲の施設が下に並びます。ピンを押すとその施設のカードに移ります。</p>
   <div class="countrow"><div class="count" id="count"></div></div>
   <div id="list"></div>
 </main>
