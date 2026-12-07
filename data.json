@@ -7456,31 +7456,6 @@
    "wifi": "あり(1階閲覧室・無料。メールなどで認証)",
    "officialUrl": "https://www.library.pref.kagawa.lg.jp/",
    "sourceUrl": "https://www.library.pref.kagawa.lg.jp/kagawa_admin/wp-content/uploads/2018/11/dengen_youkou.pdf"
-  },
-  {
-   "name": "港まちベース 946BANYA",
-   "pref": "北海道",
-   "city": "釧路市",
-   "muni": "釧路市",
-   "fee": "要確認",
-   "space": "コワーキング(予約なしのドロップインの作業スペース)",
-   "conditions": "要確認",
-   "hours": "通常10:00〜18:00(メンバーシップ。スタッフ不在の場合あり)。時間外は基本料金に1時間3,000円が加算",
-   "closed": "釧路フィッシャーマンズワーフMOOの定休日に準ずる(イベントにより変更あり)",
-   "address": "北海道釧路市錦町2丁目4 釧路フィッシャーマンズワーフMOO 2階",
-   "operator": "民間(株式会社Hokkaido Design Code)。釧路市の交流拠点として運営",
-   "status": "一部確認",
-   "note": "公式ページで、予約なしのドロップインの作業スペース(Wi-Fi・電源あり)を確認。カフェはメンバー以外も利用可。料金は公式ページでは画像のため金額は読み取れていません。宿泊施設「LIVING」は会員・紹介制。同じ建物5階のコワーキング「サンセットオフィス」は2026年3月末に営業終了",
-   "officialUrl": "https://www.946banya.com/",
-   "sourceUrl": "https://www.946banya.com/",
-   "checked": "2026-12-07",
-   "price": "要確認",
-   "extras": "Wi-Fi・電源あり",
-   "lat": 42.981911,
-   "lng": 144.383256,
-   "approxPin": true,
-   "id": "f293",
-   "oneTime": "ドロップイン可(予約不要)"
   }
  ],
  "municipalities": [
