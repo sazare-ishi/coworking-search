@@ -3175,12 +3175,14 @@
    "officialUrl": "https://www.vill.tabayama.yamanashi.jp/kanko/kouryu.html",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "日帰り個室(11〜14時)会員1,500〜2,000円・会員外3,000〜3,500円。会議室500円。年会費 個人2,000円",
    "extras": "要確認",
    "lat": 35.79,
    "lng": 138.9206,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(日帰り個室利用あり)",
+   "access": "open",
+   "reg": "必要(予約サイトから申込。会員は役場窓口へ問合せ)"
   },
   {
    "id": "f126",
@@ -3200,12 +3202,14 @@
    "officialUrl": "https://crossbe.co.jp/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン1,100円/3時間・1,980円/日。月額ライト3,300円・レギュラー12,100円〜",
    "extras": "要確認",
    "lat": 35.6587,
    "lng": 138.5698,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(ドロップインあり)",
+   "access": "open",
+   "reg": "必要(無料の利用者登録。初回のみ)"
   },
   {
    "id": "f127",
@@ -3230,7 +3234,8 @@
    "lat": 35.6587,
    "lng": 138.5698,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "target": "山梨県内でITまたは製造で起業を考えている人"
   },
   {
    "id": "f128",
@@ -3350,12 +3355,14 @@
    "officialUrl": "https://yunomaru.co.jp/camp/telework/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "市内在住・市内事業所の法人1日500円/それ以外1日1,000円(1人)",
    "extras": "要確認",
    "lat": 36.3614,
    "lng": 138.3464,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1日単位。要予約。テレワーク以外の使用は禁止)",
+   "access": "open",
+   "reg": "必要(完全予約制。湯の丸高原ホテルへ電話 0268-62-0376)"
   },
   {
    "id": "f133",
@@ -3450,12 +3457,14 @@
    "officialUrl": "https://hirugami-kukan.com/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1デスク 半日(4時間以内)500円・1日1,000円。2Fミーティング1時間2,200円",
    "extras": "要確認",
    "lat": 35.4454,
    "lng": 137.6938,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(半日・1日・時間単位の料金あり)",
+   "access": "open",
+   "reg": "登録の記載なし。予約は専用フォーム(必須かは記載なし)"
   },
   {
    "id": "f137",
@@ -3575,12 +3584,13 @@
    "officialUrl": "https://www.vill.minamiminowa.lg.jp/workcation/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1時間あたり: セミナールーム200円・多目的ホール400円・全館1,000円(冷暖房は別途同額)",
    "extras": "要確認",
    "lat": 35.8787,
    "lng": 137.9603,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "時間単位の料金あり(予約の要否は記載なし)",
+   "access": "open"
   },
   {
    "id": "f142",
@@ -3600,12 +3610,13 @@
    "officialUrl": "https://yoroffice.jp",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン4時間2,000円(養老町民600円)。個人会員月12,000円(町民9,000円)",
    "extras": "要確認",
    "lat": 35.3028,
    "lng": 136.5648,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(ドロップイン4時間単位)",
+   "access": "open"
   },
   {
    "id": "f143",
@@ -3975,12 +3986,13 @@
    "officialUrl": "https://fujikichi.net/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン1日1,100円。月額会員13,200円(税込)",
    "extras": "要確認",
    "lat": 34.8665,
    "lng": 138.2538,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(当日利用も可。Webで事前申込を推奨、16:30まで)",
+   "access": "open"
   },
   {
    "id": "f158",
@@ -4005,7 +4017,8 @@
    "lat": 35.1222,
    "lng": 138.9217,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "不可(法人会員制のためドロップインはできない)",
+   "target": "法人会員(法人向けの会員制シェアオフィス)"
   },
   {
    "id": "f159",
@@ -4025,12 +4038,14 @@
    "officialUrl": "https://www.crqt.work/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "月額23,100円〜(法人登記)。ドロップイン・1日利用は公式で確認",
    "extras": "要確認",
    "lat": 35.1222,
    "lng": 138.9217,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1DAY・半日利用。LINEで予約)",
+   "access": "open",
+   "reg": "月額は見学→申込・審査→利用開始。ドロップインはLINE予約"
   },
   {
    "id": "f160",
@@ -4050,12 +4065,14 @@
    "officialUrl": "https://www.nabari.or.jp/coworking",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "3時間500円(ワンドリンク付き)",
    "extras": "要確認",
    "lat": 34.6237,
    "lng": 136.1072,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(営業時間中いつでも何回でも)",
+   "access": "open",
+   "reg": "不要(予約不要。月額利用は申込が必要)"
   },
   {
    "id": "f161",
@@ -4100,12 +4117,14 @@
    "officialUrl": "https://shinyu.work",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "見学・初回利用は無料。2回目以降は公式で確認",
    "extras": "要確認",
    "lat": 34.6237,
    "lng": 136.1072,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1階オープンスペース=ドロップイン)",
+   "access": "open",
+   "reg": "不要(事前予約不要)"
   },
   {
    "id": "f163",
@@ -4175,12 +4194,13 @@
    "officialUrl": "https://inspilake.jp/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "月額: 個人事業主・法人19,500円、学生5,000円。コワーキングルーム1時間1,000円",
    "extras": "要確認",
    "lat": 35.2569,
    "lng": 136.2459,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "不可(飛び入り利用は受け付けない)",
+   "target": "法人・個人事業主・企業団体・学生(月額契約)。飛び入り利用は不可"
   },
   {
    "id": "f166",
@@ -4200,12 +4220,14 @@
    "officialUrl": "https://nagahama36.com/picnicbase/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン1,000円/日。ライト会員6,000円/月",
    "extras": "要確認",
    "lat": 35.4372,
    "lng": 136.2596,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(ドロップイン1日。貸切のない日のみ)",
+   "access": "open",
+   "reg": "ドロップインは申込フォーム。月額会員は審査あり"
   },
   {
    "id": "f167",
@@ -4225,12 +4247,14 @@
    "officialUrl": "https://asoviva.style/hanare/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "一般利用(日帰り)2,200円/日。月額会員16,500円",
    "extras": "要確認",
    "lat": 35.4372,
    "lng": 136.2596,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(一般利用・日帰りあり。要予約)",
+   "access": "open",
+   "reg": "必要(予約。一般利用・月額会員の別に予約)"
   },
   {
    "id": "f168",
@@ -4350,12 +4374,13 @@
    "officialUrl": "https://kagami-forest.jp",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "コワーキング時間利用: 2時間1,100円・4時間2,200円・終日3,300円。月極27,500円〜",
    "extras": "要確認",
    "lat": 35.0734,
    "lng": 136.1183,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(時間単位の料金あり。予約の要否は公式で確認)",
+   "access": "open"
   },
   {
    "id": "f173",
@@ -4375,12 +4400,13 @@
    "officialUrl": "http://www.yoshinogateway.com",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン1,000円(当日24時まで)。月額18,000円",
    "extras": "要確認",
    "lat": 34.3959,
    "lng": 135.8913,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(ドロップインあり)",
+   "access": "open"
   },
   {
    "id": "f174",
@@ -4425,12 +4451,14 @@
    "officialUrl": "http://biyori.localinfo.jp",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1日使い放題500円(村民は無料)。90分以内の打合せは無料",
    "extras": "要確認",
    "lat": 34.0219,
    "lng": 135.9439,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1日単位)",
+   "access": "open",
+   "reg": "必要なし(個室は予約をおすすめ。会員登録の記載なし)"
   },
   {
    "id": "f176",
@@ -4450,12 +4478,13 @@
    "officialUrl": "https://www.manpa.co.jp/office/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1人3,300円/日(宿泊者1,100円)。月額33,000円。会議室1時間5,500円",
    "extras": "要確認",
    "lat": 34.2302,
    "lng": 135.1753,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1日。フロントで受付)",
+   "access": "open"
   },
   {
    "id": "f177",
@@ -4505,7 +4534,8 @@
    "lat": 34.2302,
    "lng": 135.1753,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1時間〜の短時間利用)",
+   "reg": "複数名の利用は各自会員登録のうえ予約(1名は記載なし)"
   },
   {
    "id": "f179",
@@ -4575,12 +4605,13 @@
    "officialUrl": "https://ritti.pref.wakayama.jp/ict/office/koyacho/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "個人1日1,000円・団体1日5,000円。ワーケーションスペース2,000円/回(3時間)",
    "extras": "要確認",
    "lat": 34.2292,
    "lng": 135.6217,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1日利用)",
+   "access": "open"
   },
   {
    "id": "f182",
@@ -4675,12 +4706,14 @@
    "officialUrl": "https://tobelmo.estate-center.co.jp/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "コワーキング1日300円(ワンドリンク付き)。サテライトオフィス月38,500円",
    "extras": "要確認",
    "lat": 35.4879,
    "lng": 134.2134,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(予約なしで当日利用)",
+   "access": "open",
+   "reg": "不要(予約なしで直接来館。事前予約は不可)"
   },
   {
    "id": "f186",
@@ -4700,12 +4733,14 @@
    "officialUrl": "https://co-working-sanin.com/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン1日1,100円・1時間220円。月会員13,200円〜",
    "extras": "要確認",
    "lat": 35.5401,
    "lng": 133.2331,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(フリーアドレス席・ミーティングルーム)",
+   "access": "open",
+   "reg": "ドロップインは予約・決済(登録の記載なし)。月会員は面談・審査あり"
   },
   {
    "id": "f187",
@@ -4730,7 +4765,7 @@
    "lat": 35.3693,
    "lng": 132.757,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(時間単位で借りられるコワーキングあり)"
   },
   {
    "id": "f188",
@@ -4900,12 +4935,14 @@
    "officialUrl": "https://tsuyama-telework.jp/cotoyado/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "月額8,800円(2026年8月に料金改定あり。公式で確認)",
    "extras": "要確認",
    "lat": 35.0634,
    "lng": 134.0097,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "access": "open",
+   "reg": "必要(会員登録。現地で登録すればその場で利用可)"
   },
   {
    "id": "f195",
@@ -4975,12 +5012,14 @@
    "officialUrl": "https://kajigahama.jp/coworking/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "4時間まで200円・8時間まで400円・13時間まで650円",
    "extras": "要確認",
    "lat": 34.2465,
    "lng": 132.5754,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(4時間単位・予約不要)",
+   "access": "open",
+   "reg": "不要(通常利用は予約なし。貸切は2週間前までに予約)"
   },
   {
    "id": "f198",
@@ -5125,12 +5164,14 @@
    "officialUrl": "https://www.city.mihara.hiroshima.jp/soshiki/24/111024.html",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "無料(飲食費・消耗品は自己負担)。旅費補助あり",
    "extras": "要確認",
    "lat": 34.3984,
    "lng": 133.0616,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "1日から最長1か月まで",
+   "target": "三原市でサテライトオフィス開設・起業を検討している法人・団体・個人(市内に事業所と住民票がある事業者は対象外)",
+   "reg": "必要(利用日の2週間前までに申請書を提出)"
   },
   {
    "id": "f204",
@@ -5275,12 +5316,12 @@
    "officialUrl": "https://note.com/inaka_consult/n/na4fe94cb78c0",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "コワーキングラウンジ ドロップイン1日1,100円(初回550円)。※2021年5月の記事時点",
    "extras": "要確認",
    "lat": 33.9635,
    "lng": 131.2556,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(ドロップイン。2021年の記事時点)"
   },
   {
    "id": "f210",
@@ -5325,12 +5366,14 @@
    "officialUrl": "https://www.city.hagi.lg.jp/soshiki/111/h27887.html",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1組7,000円/6泊7日。以降1泊1,000円追加",
    "extras": "要確認",
    "lat": 34.4159,
    "lng": 131.4024,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "利用期間は1週間〜最長4週間",
+   "target": "萩への移住・二地域居住を検討する方、萩市内でサテライトオフィス開設を検討する方(観光・旅行目的の宿泊は不可)",
+   "reg": "必要(予約フォームから申込→書類審査→契約)"
   },
   {
    "id": "f212",
@@ -5350,12 +5393,14 @@
    "officialUrl": "https://iwakuni-classbiz.com/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "コワーキング2時間300円〜(岩国市外在住は2時間500円〜)。シェアオフィス月額7,000円〜",
    "extras": "要確認",
    "lat": 34.1558,
    "lng": 132.1886,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(スポット利用)",
+   "access": "open",
+   "reg": "利用登録フォームあり(必要かは記載なし)"
   },
   {
    "id": "f213",
@@ -5600,12 +5645,14 @@
    "officialUrl": "https://techis.jp/lp-coworking/coworking.html",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン2時間800円・1日2,400円。月額11,000円〜(学生6,600円〜)",
    "extras": "要確認",
    "lat": 33.8444,
    "lng": 132.7691,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(会員登録不要のドロップイン)",
+   "access": "open",
+   "reg": "不要(ドロップインは会員登録不要)"
   },
   {
    "id": "f223",
@@ -5675,12 +5722,14 @@
    "officialUrl": "https://comol-chifune.com/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "一般会員は無料。カウンター席1時間400円・時間貸し個室600円〜(2026年10月改訂)",
    "extras": "要確認",
    "lat": 33.8444,
    "lng": 132.7691,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(ドロップインブース。個室は要予約)",
+   "access": "open",
+   "reg": "会員プランあり。一般会員は無料(使っただけプラン)。個室は予約制"
   },
   {
    "id": "f226",
@@ -5775,12 +5824,14 @@
    "officialUrl": "https://cs-uq.com/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン1日2,200円。月額8,800円",
    "extras": "要確認",
    "lat": 33.2193,
    "lng": 132.5602,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1日・時間単位。要事前予約)",
+   "access": "open",
+   "reg": "登録・申込は問い合わせページ経由。要事前予約"
   },
   {
    "id": "f230",
@@ -5800,12 +5851,14 @@
    "officialUrl": "https://niihama.biz/coworkingspace/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "ドロップイン ゲスト2時間600円・1日1,200円。ドロップイン会員2時間500円・1日1,000円",
    "extras": "要確認",
    "lat": 33.9571,
    "lng": 133.2999,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(ドロップイン=一時利用。スタッフ在室日のみ)",
+   "access": "open",
+   "reg": "必要(ドロップインは会員登録(年500円)が前提・身分証提示。ゲストは受付票記入)"
   },
   {
    "id": "f231",
@@ -5900,12 +5953,14 @@
    "officialUrl": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=10584",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1階ワークスペース1時間200円(18歳以下無料)。個室ブース1時間300円",
    "extras": "要確認",
    "lat": 33.2224,
    "lng": 133.1152,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1時間から)",
+   "access": "open",
+   "reg": "1階ワークスペースは登録の記載なし。個室ブース・キッチンは要予約(施設予約サイト)"
   },
   {
    "id": "f235",
@@ -6050,12 +6105,13 @@
    "officialUrl": "https://mukavaranta.com/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "Free space 1時間550円・3時間1,100円・1日1,650円。月額会員33,000円",
    "extras": "要確認",
    "lat": 32.8211,
    "lng": 129.8792,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1時間・3時間・1日の料金あり)",
+   "access": "open"
   },
   {
    "id": "f241",
@@ -6105,7 +6161,9 @@
    "lat": 32.5066,
    "lng": 130.6084,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(予約なしで都度利用)",
+   "access": "open",
+   "reg": "必要(無料の会員登録。事前予約は不要・利用時にチェックイン)"
   },
   {
    "id": "f243",
@@ -6255,7 +6313,8 @@
    "lat": 33.2309,
    "lng": 131.6307,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1日利用。ドリンク購入でコワーキング無料との記載あり)",
+   "reg": "月額会員は会員登録が必要(1日利用は記載なし)"
   },
   {
    "id": "f249",
@@ -6300,12 +6359,14 @@
    "officialUrl": "https://comall.space/comallcafebeppu/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "30分200円・1時間400円・2時間800円・3時間1,200円・4時間以上1,600円(5時〜24時)",
    "extras": "要確認",
    "lat": 33.2933,
    "lng": 131.4919,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(予約不要のドロップイン)",
+   "access": "open",
+   "reg": "ドロップインは「いいオフィス」のアカウント登録とクレジットカード登録が必要(予約は不要)"
   },
   {
    "id": "f251",
@@ -6325,7 +6386,7 @@
    "officialUrl": "https://3rdtaketa.com/bases/bases-390/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "無料",
    "extras": "要確認",
    "lat": 32.9584,
    "lng": 131.3297,
@@ -6375,7 +6436,7 @@
    "officialUrl": "https://3rdtaketa.com/bases/bases-392/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "無料",
    "extras": "要確認",
    "lat": 32.9584,
    "lng": 131.3297,
@@ -6480,7 +6541,8 @@
    "lat": 32.579,
    "lng": 131.6699,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1日利用も可能)",
+   "reg": "必要(簡単な会員登録のみ)"
   },
   {
    "id": "f258",
@@ -6500,7 +6562,7 @@
    "officialUrl": "https://tenosse.com/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "¥200/日〜¥5,090/月(フリースペースは無料。ブース等は有料)",
    "extras": "要確認",
    "lat": 31.9867,
    "lng": 130.9946,
@@ -6550,12 +6612,14 @@
    "officialUrl": "http://www.city.ichikikushikino.lg.jp/seisaku2/shisetsu/sonota/minato_yoriai_office.html",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1時間100円・1日500円・1月7,500円(1階コワーキング)",
    "extras": "要確認",
    "lat": 31.7179,
    "lng": 130.2728,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1時間・1日単位)",
+   "access": "open",
+   "reg": "1時間・日額の登録要否は記載なし(月額は要会員登録)"
   },
   {
    "id": "f261",
