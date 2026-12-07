@@ -7251,7 +7251,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-278.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "泉州水なす",
+     "desc": "皮がやわらかく水分の多いなす。浅漬けが定番",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "京都府",
@@ -7277,7 +7283,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-277.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "カニ料理",
+     "desc": "日本海で水揚げされるカニを使った料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "兵庫県",
@@ -7285,7 +7297,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "神戸ビーフ",
+     "desc": "兵庫県産の但馬牛のうち、基準を満たした和牛",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "兵庫県",
@@ -7301,7 +7319,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "おばんざい",
+     "desc": "旬の野菜などを使った、京都の家庭の小鉢料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "福岡県",
@@ -7319,7 +7343,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-290.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "博多ラーメン",
+     "desc": "豚骨スープに細い麺",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "もつ鍋",
+     "desc": "牛のもつを野菜と一緒に煮込む鍋",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "福岡県",
@@ -7336,7 +7371,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-290.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "焼きうどん",
+     "desc": "ソースやしょうゆで炒めたうどん",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ぬか炊き",
+     "desc": "いわしなどをぬか床で煮込んだ小倉の郷土料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "福岡県",
@@ -7360,7 +7406,23 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "味噌ラーメン",
+     "desc": "味噌ベースのスープにちぢれ麺",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "スープカレー",
+     "desc": "さらっとしたスープ状のカレーに大きめの具",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ジンギスカン",
+     "desc": "羊肉を焼いて食べる料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7378,7 +7440,23 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-261.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "牛タン",
+     "desc": "厚めに切って焼いた牛の舌。麦ごはん・テールスープと一緒に",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ずんだ餅",
+     "desc": "枝豆をすりつぶしたあんで包んだ餅",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "笹かまぼこ",
+     "desc": "笹の葉の形をした焼きかまぼこ",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "宮城県",
@@ -7401,7 +7479,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-261.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "サンマ料理",
+     "desc": "秋に水揚げされるサンマの塩焼きなど",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7409,7 +7493,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "函館塩ラーメン",
+     "desc": "透き通ったあっさりの塩味スープのラーメン",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "イカ料理",
+     "desc": "刺身や活造りなど、新鮮なイカを味わう",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7417,7 +7512,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "玉ねぎ",
+     "desc": "北見で作られる、甘みのある玉ねぎ",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "塩やきそば",
+     "desc": "塩味で炒めた焼きそば",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7425,7 +7531,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "釧路ラーメン",
+     "desc": "あっさり醤油味のスープに、細めのちぢれ麺",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "炉端焼き",
+     "desc": "目の前の炉で魚介や野菜を焼いて食べる",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7441,7 +7558,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "利尻昆布",
+     "desc": "だしに使われる昆布。利尻島周辺で採れる",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7449,7 +7572,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ハスカップ",
+     "desc": "酸味のある紫色の果実。ジャムやスイーツに",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7457,7 +7586,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "メロン",
+     "desc": "夏に旬を迎える甘い果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7473,7 +7608,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "豚丼",
+     "desc": "甘辛いタレで焼いた豚肉をご飯にのせた丼",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7481,7 +7622,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "室蘭やきとり",
+     "desc": "豚肉と玉ねぎを串に刺して焼き、からしをつけて食べる",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "北海道",
@@ -7513,7 +7660,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "白石温麺",
+     "desc": "油を使わずに作る、短くて細い麺",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "青森県",
@@ -7526,7 +7679,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-259.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ホタテ料理",
+     "desc": "焼きや刺身など、ホタテを味わう",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "青森県",
@@ -7534,7 +7693,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "りんご",
+     "desc": "津軽の代表的な果物。スイーツや料理にも使われる",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "岩手県",
@@ -7551,7 +7716,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-260.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "うに",
+     "desc": "夏に旬を迎える、三陸の海の幸",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "岩手県",
@@ -7563,7 +7734,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-260.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "のだ塩",
+     "desc": "野田村で作られる、海水を煮詰めた塩",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "秋田県",
@@ -7571,7 +7748,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "横手やきそば",
+     "desc": "太めの麺と目玉焼きをのせた焼きそば",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "秋田県",
@@ -7579,7 +7762,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "きりたんぽ",
+     "desc": "つぶしたご飯を棒に巻いて焼いたもの。鍋に入れて食べる",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "秋田県",
@@ -7608,7 +7797,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "そば",
+     "desc": "もりそばなど、そば粉で作る麺料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山形県",
@@ -7616,7 +7811,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ぶどう",
+     "desc": "秋に旬を迎える、高畠の果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山形県",
@@ -7632,7 +7833,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "桃",
+     "desc": "夏に旬を迎える、福島の代表的な果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "福島県",
@@ -7672,7 +7879,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ゆず",
+     "desc": "香りのよい柑橘。調味料やお菓子に",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "東京都",
@@ -7780,7 +7993,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "焼きまんじゅう",
+     "desc": "串に刺したまんじゅうに甘い味噌ダレをぬって焼いたもの",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "埼玉県",
@@ -7788,7 +8007,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "わらじカツ丼",
+     "desc": "わらじのように大きな豚カツをのせたカツ丼",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "栃木県",
@@ -7796,7 +8021,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "りんご",
+     "desc": "矢板で作られる果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "千葉県",
@@ -7841,7 +8072,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-269.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "イタリアン",
+     "desc": "焼きそばにトマトソースをかけた、新潟のB級グルメ",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "新潟県",
@@ -7849,7 +8086,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "長岡生姜醤油ラーメン",
+     "desc": "生姜をきかせた醤油味のラーメン",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "新潟県",
@@ -7857,7 +8100,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "そば",
+     "desc": "つなぎに布のりを使う、新潟のそば",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "新潟県",
@@ -7865,7 +8114,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "へぎそば",
+     "desc": "布のりをつなぎに使い、へぎ(器)に盛るそば",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "新潟県",
@@ -7873,7 +8128,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "燕背脂ラーメン",
+     "desc": "背脂が浮いた醤油味のラーメン",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "燕の産業は、江戸時代の初めに農村の副業として始まった和釘づくりの技術が起こりといわれ、今も金属加工の事業者が集まる町です。2006年3月20日に、旧燕市・分水町・吉田町が合併して今の燕市になりました。",
     "sources": [
@@ -7907,7 +8168,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-269.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ブラック焼きそば",
+     "desc": "イカ墨で黒く仕上げた焼きそば",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "新潟県",
@@ -7968,7 +8235,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "魚沼産コシヒカリ",
+     "desc": "もちもちとした食感の米。おにぎりやご飯に",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "富山県",
@@ -7979,7 +8252,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-270.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "富山ブラックラーメン",
+     "desc": "黒い醤油スープのラーメン",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ます寿司",
+     "desc": "酢で締めた鱒をご飯にのせた押し寿司",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "富山県",
@@ -7987,7 +8271,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "五箇山豆腐",
+     "desc": "かためでしっかりした食感の豆腐",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "富山県",
@@ -7997,7 +8287,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-270.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "白エビ",
+     "desc": "甘みの強い小さなエビ。刺身やかき揚げに",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "富山県",
@@ -8023,7 +8319,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-271.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "香箱ガニ",
+     "desc": "冬に旬を迎えるズワイガニのメス",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "石川県",
@@ -8042,7 +8344,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "治部煮",
+     "desc": "鴨肉などに小麦粉をまぶして煮た、とろみのある郷土料理",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "金沢おでん",
+     "desc": "かにの身を詰めた「かに面」など、独特の具がのるおでん",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "石川県",
@@ -8096,7 +8409,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-272.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "越前おろしそば",
+     "desc": "大根おろしをたっぷりかけて食べるそば",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ソースカツ丼",
+     "desc": "ソースをからめた豚カツをご飯にのせた丼",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山梨県",
@@ -8128,7 +8452,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "ほうとう",
+     "desc": "平たい麺をかぼちゃなどの野菜と味噌で煮込む",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "鳥もつ煮",
+     "desc": "鶏のレバーや砂肝などを甘辛く煮たもの",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "江戸時代は、将軍綱吉の側近だった柳沢吉保と子の吉里が二代にわたって城下町を整え、その後は幕府の直轄地となって甲府城に勤番支配が置かれました。1889年(明治22年)に市制を施行(全国34番目、関東では横浜・水戸・東京に次ぐ4番目)。1945年7月の甲府空襲では市域の74%が焦土となりました。",
     "sources": [
@@ -8638,7 +8973,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-275.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "伊勢エビ",
+     "desc": "お祝いの席でも食べられる大きなエビ",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "てこね寿司",
+     "desc": "漁師の手でこねた、魚の漬けをのせた寿司",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "滋賀県",
@@ -8646,7 +8992,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "近江牛",
+     "desc": "滋賀県で育てられた黒毛和牛",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "彦根ちゃんぽん",
+     "desc": "野菜たっぷりのちゃんぽん",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "滋賀県",
@@ -8654,7 +9011,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "焼き鯖そうめん",
+     "desc": "焼いた鯖を甘辛く煮て、そうめんと一緒に炊く",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "のっぺいうどん",
+     "desc": "とろみのあるあんをかけた、具だくさんのうどん",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "天正年間に羽柴秀吉が「今浜」を「長浜」に改め、商人を集めて楽市の城下町をつくったのが町の基礎です。1943年に長浜町と6つの村が合併して市制を施行。2006年2月に1市2町、2010年1月に1市6町の合併を経て、今の長浜市になりました。",
     "sources": [
@@ -8672,7 +9040,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "土山茶",
+     "desc": "甲賀市土山町で作られる緑茶",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "滋賀県",
@@ -8680,7 +9054,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "近江牛",
+     "desc": "滋賀県で育てられた黒毛和牛",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "奈良県",
@@ -8688,7 +9068,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "柿の葉寿司",
+     "desc": "柿の葉で包んだ押し寿司",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "吉野葛",
+     "desc": "お菓子や料理に使う、とろみのあるでんぷん",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "奈良県",
@@ -8716,7 +9107,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-280.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "和歌山ラーメン",
+     "desc": "豚骨醤油のスープ。地元では「中華そば」とも呼ぶ",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "和歌山県",
@@ -8724,7 +9121,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "柿",
+     "desc": "秋に旬を迎える、橋本の果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "和歌山県",
@@ -8738,7 +9141,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-280.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "みかん",
+     "desc": "冬に旬を迎える、有田の果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "和歌山県",
@@ -8746,7 +9155,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "高野豆腐",
+     "desc": "豆腐を凍らせて乾燥させた、保存食",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "和歌山県",
@@ -8813,7 +9228,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-281.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "二十世紀梨",
+     "desc": "みずみずしく、さっぱりした甘さの梨",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "松葉ガニ",
+     "desc": "冬に水揚げされるズワイガニのオス",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "鳥取県",
@@ -8824,7 +9250,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-281.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "カニ料理",
+     "desc": "冬に水揚げされるカニを使った料理",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "海鮮丼",
+     "desc": "港で水揚げされた魚介をのせた丼",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "島根県",
@@ -8847,7 +9284,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-282.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "出雲そば",
+     "desc": "殻ごと挽いた粉で打つ、色の濃いそば。割子や釜揚げで",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "島根県",
@@ -8893,7 +9336,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-282.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "しじみ汁",
+     "desc": "宍道湖でとれるしじみを使った味噌汁",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "島根県",
@@ -8910,7 +9359,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-282.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "のどぐろ",
+     "desc": "脂ののった赤い魚。塩焼きや煮つけで",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "島根県",
@@ -8935,7 +9390,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-283.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ままかり",
+     "desc": "酢漬けや塩焼きにする小魚",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "岡山県",
@@ -8943,7 +9404,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "津山ホルモンうどん",
+     "desc": "ホルモンとうどんを鉄板で炒めたもの",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "岡山県",
@@ -8970,7 +9437,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-284.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "呉冷麺",
+     "desc": "コシの強い麺を冷たいスープで食べる",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "海軍カレー",
+     "desc": "海軍の伝統を受け継ぐ、呉のカレー",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "広島県",
@@ -8978,7 +9456,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ワニ料理",
+     "desc": "山間の地域で食べられてきた、サメの刺身",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "広島県",
@@ -9013,7 +9497,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-284.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "タコ料理",
+     "desc": "三原の海で獲れるタコを使った料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "広島県",
@@ -9027,7 +9517,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-284.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "カキ",
+     "desc": "冬に旬を迎える、瀬戸内の海の幸",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "広島県",
@@ -9103,7 +9599,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-285.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "岩国寿司",
+     "desc": "具材を重ねて押した寿司",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "徳島県",
@@ -9119,7 +9621,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "すだち",
+     "desc": "香りのよい柑橘。料理にしぼって使う",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "徳島県",
@@ -9156,7 +9664,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-287.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "讃岐うどん",
+     "desc": "コシのある麺。釜揚げや冷やしなどいろいろな食べ方",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "香川県",
@@ -9185,7 +9699,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-287.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "小豆島そうめん",
+     "desc": "手延べで作る細い麺",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "オリーブ",
+     "desc": "オイルやスイーツなどに使われる",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "愛媛県",
@@ -9221,7 +9746,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "焼豚玉子飯",
+     "desc": "焼豚と目玉焼きをご飯にのせたもの",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "愛媛県",
@@ -9254,7 +9785,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "鯛めし",
+     "desc": "鯛を使った炊き込みご飯",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "鍋焼きうどん",
+     "desc": "小さな鍋で煮込んで出すうどん",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "慶長7年(1602年)に加藤嘉明が築城にかかり、翌年に「松山城」と名付けたのが「松山」の名の始まりです。1873年に愛媛県庁が置かれて県都となり、1889年12月15日に市制を施行しました。市の南側には、中央構造線の上に道後温泉が湧いています。",
     "sources": [
@@ -9296,7 +9838,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "いもたき",
+     "desc": "里芋を鍋で煮る、秋の風物詩",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "愛媛県",
@@ -9357,7 +9905,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "宇和島鯛めし",
+     "desc": "刺身の鯛を卵だれでご飯にかけて食べる",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "じゃこ天",
+     "desc": "小魚を丸ごとすり身にして揚げた練り物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "愛媛県",
@@ -9402,7 +9961,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-291.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "シシリアンライス",
+     "desc": "ご飯に野菜と焼いた肉をのせ、マヨネーズなどをかけた料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長崎県",
@@ -9417,7 +9982,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-292.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "具雑煮",
+     "desc": "野菜や肉などをたっぷり入れた雑煮",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "かんざらし",
+     "desc": "白玉を甘い蜜にからめた冷たいお菓子",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長崎県",
@@ -9435,7 +10011,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-292.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "壱岐牛",
+     "desc": "壱岐島で育てられる和牛",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長崎県",
@@ -9456,7 +10038,23 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-293.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "馬刺し",
+     "desc": "生で食べる馬肉",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "辛子れんこん",
+     "desc": "れんこんの穴に辛子味噌を詰めて揚げたもの",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "太平燕",
+     "desc": "春雨と野菜をたっぷり入れたスープ",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "熊本県",
@@ -9468,7 +10066,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-293.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "晩白柚",
+     "desc": "大きな柑橘",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "トマト",
+     "desc": "八代で作られる野菜",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "熊本県",
@@ -9491,7 +10100,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-293.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "デコポン",
+     "desc": "甘くて皮がむきやすい柑橘",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "熊本県",
@@ -9550,7 +10165,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "高森田楽",
+     "desc": "こんにゃくや里芋などを串に刺して、味噌をつけて焼く",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "大分県",
@@ -9572,7 +10193,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-294.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "関あじ・関さば",
+     "desc": "佐賀関で水揚げされる魚の刺身",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "とり天",
+     "desc": "鶏肉の天ぷら。からしじょうゆなどで",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "大分県",
@@ -9582,7 +10214,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-294.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "地獄蒸し",
+     "desc": "温泉の蒸気で食材を蒸す料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "大分県",
@@ -9605,7 +10243,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-294.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "豊後高田そば",
+     "desc": "地元で栽培したそば",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "宮崎県",
@@ -9617,7 +10261,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-295.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "冷や汁",
+     "desc": "焼いた魚や味噌を使った冷たい汁をご飯にかける",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "チキン南蛮",
+     "desc": "揚げた鶏肉に甘酢とタルタルソースをかけたもの",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "宮崎県",
@@ -9625,7 +10280,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ゆず",
+     "desc": "香りのよい柑橘。調味料やお菓子に",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "宮崎県",
@@ -9638,7 +10299,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-295.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "チキン南蛮",
+     "desc": "揚げた鶏肉に甘酢とタルタルソースをかけたもの",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "宮崎県",
@@ -9654,7 +10321,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "へべす",
+     "desc": "日向で作られる、さわやかな香りの柑橘",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "鹿児島県",
@@ -9668,7 +10341,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-296.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "さつま揚げ",
+     "desc": "魚のすり身を揚げたもの",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "鹿児島県",
@@ -9678,7 +10357,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-296.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "知覧茶",
+     "desc": "南九州市で作られる緑茶",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "鹿児島県",
@@ -9714,7 +10399,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-297.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "沖縄そば",
+     "desc": "そば粉を使わない、小麦粉の麺。豚だしのスープで",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ラフテー",
+     "desc": "泡盛やしょうゆで煮込んだ豚の角煮",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "沖縄県",
@@ -9722,7 +10418,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "タコライス",
+     "desc": "ご飯に、味つけした挽肉と野菜をのせた料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "沖縄県",
@@ -9735,7 +10437,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-297.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "八重山そば",
+     "desc": "細めの丸い麺を使った、八重山のそば",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "石垣牛",
+     "desc": "石垣島で育てられる和牛",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "岡山県",
@@ -9743,7 +10456,13 @@
    "ports": [],
    "portSource": "",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "ばら寿司",
+     "desc": "魚や野菜をたっぷりのせた、岡山の祝い寿司",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "旧岡山藩の城下町を中心に、1889年6月1日に市制を施行して誕生しました(当時の面積5.77km²、人口47,564人)。1945年6月29日の大空襲で中心部は焦土となりましたが、戦後に復興し、1972年に山陽新幹線が開通。2005年と2007年に周辺の町と合併し、2009年4月に全国18番目の政令指定都市になりました。",
     "sources": [
