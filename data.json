@@ -2071,8 +2071,8 @@
    "hours": "要確認",
    "closed": "要確認",
    "note": "池袋駅南口から徒歩7分。令和6年10月1日利用開始用の募集要項に基づく。料金・開館時間は募集要項と利用案内で要確認",
-   "officialUrl": "",
-   "checked": "2026-12-02",
+   "officialUrl": "https://www.city.toshima.lg.jp/documents/47984/goriyouannnai.pdf",
+   "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
    "approxPin": true,
@@ -2086,7 +2086,8 @@
    "lat": 35.726322,
    "lng": 139.705822,
    "id": "f83",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "target": "区内で創業される方・創業後間もない方(豊島区の創業支援。公募・審査あり)"
   },
   {
    "muni": "前橋市",
