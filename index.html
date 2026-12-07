@@ -357,7 +357,7 @@ footer p{margin:6px 0}
     if(/会員制|会員のみ|入会/.test(t)) return '会員制あり(登録の方法は要確認)';
     return '要確認';
   }
-  const targetOf=f=>f.access==='open'?'誰でも(対象を限定する説明は見当たりません)':f.target?f.target:'要確認';
+  const targetOf=f=>f.access==='open'?(f.target?f.target:'誰でも(対象を限定する説明は見当たりません)'):f.target?f.target:'要確認';
   function card(f){
     const m=muniOf(f);
     const has={teiban:m.teiban.length>0,kyodo:m.localDishes.length>0||data.dishes.some(d=>d.pref===f.pref),gyoko:m.ports.length>0};
