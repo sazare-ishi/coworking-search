@@ -349,6 +349,15 @@ footer p{margin:6px 0}
     if(/向け|対象|在勤|在住|創業|スタートアップ|区内|県内|宇宙関連/.test(c))t.push('対象者が限られる');
     if(/審査|募集|応募|見学が必須|採択/.test(c))t.push('審査・募集がある');
     return t.join(' / ')};
+  function regOf(f){
+    const t=(f.conditions||'')+' '+(f.oneTime||'')+' '+(f.fee||'');
+    if(/登録[(（]?要確認|登録の要否|登録・予約の要否/.test(t)) return '要確認';
+    if(/登録(は)?不要/.test(t)) return '不要';
+    if(/登録/.test(t)) return /登録制無料|登録無料|登録[(（]無料|無料の(会員|利用者)?登録|無料の登録|\(無料\)/.test(t)?'必要(無料)':'必要';
+    if(/会員制|会員のみ|入会/.test(t)) return '会員制あり(登録の方法は要確認)';
+    return '要確認';
+  }
+  const targetOf=f=>f.access==='open'?'誰でも(対象を限定する説明は見当たりません)':f.target?f.target:'要確認';
   function card(f){
     const m=muniOf(f);
     const has={teiban:m.teiban.length>0,kyodo:m.localDishes.length>0||data.dishes.some(d=>d.pref===f.pref),gyoko:m.ports.length>0};
@@ -357,7 +366,7 @@ footer p{margin:6px 0}
       <div class="place">${esc(f.pref)} ${esc(f.city)}</div>
       ${f.approxPin?'<p class="pin-note">地図のピンはおおよその位置です</p>':''}
       <div class="badges"><span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${f.access==='open'?'<span class="badge acc-open">誰でも使える</span>':f.target?'<span class="badge acc-lim">対象: '+esc(f.target)+'</span>':''}${f.cat==='library'?`<span class="badge free">PC作業可</span><span class="badge ${/^あり/.test(f.power||'')?'':'warn'}">電源: ${esc(f.power||'要確認')}</span><span class="badge ${/^あり/.test(f.wifi||'')?'':'warn'}">Wi-Fi: ${esc(f.wifi||'要確認')}</span>`:''}${f.cat==='library'?'':needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">${/^\d{4}-\d{2}-\d{2}$/.test(f.checked)?"確認日":"情報の時点"} ${esc(f.checked)}</span></div>
-      <dl>${[[f.cat==='library'?'PC席':'作業場所',f.space],['料金',f.price],...(f.cat==='library'?[]:[['ドロップイン',f.oneTime]]),...(condTypes(f)?[['条件タイプ',condTypes(f)]]:[]),['利用条件',f.conditions],['開館',f.hours],['休館',f.closed],['住所',f.address],...(f.cat==='library'?[]:[['併設',f.extras]]),['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
+      <dl>${[[f.cat==='library'?'PC席':'作業場所',f.space],...(f.cat==='library'?[['料金',f.price],['利用条件',f.conditions]]:[['会員登録',regOf(f)],['料金',f.price],['対象者',targetOf(f)],['ドロップイン',f.oneTime],...(condTypes(f)?[['条件タイプ',condTypes(f)]]:[]),['補足',f.conditions]]),['開館',f.hours],['休館',f.closed],['住所',f.address],...(f.cat==='library'?[]:[['併設',f.extras]]),['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
       <div class="links">
         ${f.officialUrl?`<a class="official" href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイト</a>`:''}
         ${f.sourceUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">情報の出典</a>`:''}
