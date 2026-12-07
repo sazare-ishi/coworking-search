@@ -24,7 +24,8 @@
    "lat": 35.680022,
    "lng": 139.763447,
    "approxPin": false,
-   "oneTime": "可(要会員登録・無料)"
+   "oneTime": "可(要会員登録・無料)",
+   "access": "open"
   },
   {
    "name": "Startup Hub Tokyo TAMA",
@@ -49,7 +50,8 @@
    "lat": 35.707447,
    "lng": 139.40441,
    "approxPin": false,
-   "oneTime": "可(要会員登録・無料)"
+   "oneTime": "可(要会員登録・無料)",
+   "access": "open"
   },
   {
    "name": "赤羽イノベーションサイト",
@@ -99,7 +101,8 @@
    "lat": 35.66357,
    "lng": 139.381696,
    "approxPin": false,
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "access": "limited"
   },
   {
    "name": "K-NIC(Kawasaki-NEDO Innovation Center)",
@@ -124,7 +127,8 @@
    "lat": 35.529545,
    "lng": 139.693133,
    "approxPin": false,
-   "oneTime": "可(要会員登録・無料。席の予約は不要)"
+   "oneTime": "可(要会員登録・無料。席の予約は不要)",
+   "access": "open"
   },
   {
    "name": "SHINみなとみらい",
@@ -150,7 +154,8 @@
    "lat": 35.457124,
    "lng": 139.630645,
    "approxPin": false,
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "access": "limited"
   },
   {
    "name": "Work Place Market ARUYO ODAWARA",
@@ -275,7 +280,8 @@
    "lat": 35.176178,
    "lng": 136.888086,
    "approxPin": false,
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "access": "limited"
   },
   {
    "name": "STATION Ai",
@@ -325,7 +331,8 @@
    "lat": 35.410015,
    "lng": 136.759536,
    "approxPin": false,
-   "oneTime": "可(ビジター550円/3時間・1,100円/日。方法は要確認)"
+   "oneTime": "可(ビジター550円/3時間・1,100円/日。方法は要確認)",
+   "access": "open"
   },
   {
    "name": "YOROffice(養老町テレワーク施設)",
@@ -350,7 +357,8 @@
    "lat": 35.26707,
    "lng": 136.552017,
    "approxPin": false,
-   "oneTime": "予約すれば可(電話または予約サイト。会員登録の要否は要確認)"
+   "oneTime": "予約すれば可(電話または予約サイト。会員登録の要否は要確認)",
+   "access": "open"
   },
   {
    "name": "コネクトベース垂井",
@@ -425,7 +433,8 @@
    "lat": 34.86453,
    "lng": 137.815796,
    "approxPin": false,
-   "oneTime": "可(要利用登録・無料)"
+   "oneTime": "可(要利用登録・無料)",
+   "access": "open"
   },
   {
    "name": "Startup Cross Hamamatsu",
@@ -501,7 +510,8 @@
    "lat": 34.766023,
    "lng": 138.08378,
    "approxPin": false,
-   "oneTime": "可(2時間500円〜。席は予約不要。会員登録の要否は要確認)"
+   "oneTime": "可(2時間500円〜。席は予約不要。会員登録の要否は要確認)",
+   "access": "open"
   },
   {
    "name": "シビック・イノベーション拠点スナバ",
@@ -651,7 +661,8 @@
    "lng": 135.407954,
    "approxPin": true,
    "id": "f26",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "access": "limited"
   },
   {
    "name": "阪南サテライトオフィス(サラダステーション)",
@@ -751,7 +762,8 @@
    "extras": "要確認",
    "approxPin": false,
    "id": "f30",
-   "oneTime": "可(要会員登録。当日登録可・身分証が必要)"
+   "oneTime": "可(要会員登録。当日登録可・身分証が必要)",
+   "access": "open"
   },
   {
    "name": "芦屋市商工会 コワーキングスペース",
@@ -776,7 +788,8 @@
    "extras": "要確認",
    "approxPin": false,
    "id": "f31",
-   "oneTime": "可(1日利用は窓口で申込)"
+   "oneTime": "可(1日利用は窓口で申込)",
+   "access": "open"
   },
   {
    "name": "京都リサーチパーク GOCONC-biz(パーソナルブース・ミーティングルーム)",
@@ -951,7 +964,8 @@
    "extras": "会議室・セミナールーム(有料貸出)",
    "approxPin": false,
    "id": "f38",
-   "oneTime": "可(初回に利用登録。ビジネス目的のみ)"
+   "oneTime": "可(初回に利用登録。ビジネス目的のみ)",
+   "access": "limited"
   },
   {
    "name": "大樹町経済センター サテライトオフィス",
@@ -1426,7 +1440,8 @@
    "approxPin": true,
    "extras": "要確認",
    "id": "f57",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "access": "limited"
   },
   {
    "name": "ワークスペース SHIFT",
@@ -1526,7 +1541,8 @@
    "approxPin": false,
    "extras": "要確認",
    "id": "f61",
-   "oneTime": "可(初回に利用登録。身分証が必要)"
+   "oneTime": "可(初回に利用登録。身分証が必要)",
+   "access": "open"
   },
   {
    "name": "コワーキングスペース かま蔵",
@@ -1751,7 +1767,8 @@
    "approxPin": false,
    "extras": "要確認",
    "id": "f70",
-   "oneTime": "1時間200円〜で利用可(登録・予約の要否は要確認)"
+   "oneTime": "1時間200円〜で利用可(登録・予約の要否は要確認)",
+   "access": "open"
   },
   {
    "name": "コワーキングスペースたまかわ(すがまプラザ交流センター)",
@@ -1926,7 +1943,8 @@
    "lng": 139.746672,
    "approxPin": true,
    "id": "f77",
-   "oneTime": "可(要会員登録。1日1,800円・1時間450円)"
+   "oneTime": "可(要会員登録。1日1,800円・1時間450円)",
+   "access": "open"
   },
   {
    "muni": "墨田区",
@@ -1951,7 +1969,8 @@
    "lat": 35.698602,
    "lng": 139.817174,
    "id": "f78",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "access": "limited"
   },
   {
    "muni": "品川区",
@@ -2001,7 +2020,8 @@
    "lat": 35.542185,
    "lng": 139.716026,
    "id": "f80",
-   "oneTime": "可(オープンスペース。要会員登録・無料。顔写真付き身分証、現金払い)"
+   "oneTime": "可(オープンスペース。要会員登録・無料。顔写真付き身分証、現金払い)",
+   "access": "open"
   },
   {
    "muni": "江東区",
@@ -2101,7 +2121,8 @@
    "lat": 36.390336,
    "lng": 139.060124,
    "id": "f84",
-   "oneTime": "可(要会員登録・無料)"
+   "oneTime": "可(要会員登録・無料)",
+   "access": "open"
   },
   {
    "muni": "小鹿野町",
@@ -2126,7 +2147,8 @@
    "lat": 36.034926,
    "lng": 138.966173,
    "id": "f85",
-   "oneTime": "可(要利用登録・無料)"
+   "oneTime": "可(要利用登録・無料)",
+   "access": "open"
   },
   {
    "muni": "矢板市",
@@ -2151,7 +2173,8 @@
    "lat": 36.805781,
    "lng": 139.935766,
    "id": "f86",
-   "oneTime": "可(15分110円から。会員登録の要否は要確認)"
+   "oneTime": "可(15分110円から。会員登録の要否は要確認)",
+   "access": "open"
   },
   {
    "muni": "東庄町",
@@ -6726,7 +6749,8 @@
    "lat": 35.1652,
    "lng": 136.8613,
    "id": "f269",
-   "oneTime": "要確認(要利用者登録・要予約)"
+   "oneTime": "要確認(要利用者登録・要予約)",
+   "access": "limited"
   },
   {
    "muni": "相模原市緑区",
