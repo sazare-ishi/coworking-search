@@ -1887,13 +1887,14 @@
       "officialUrl": "http://www.town.tanagura.fukushima.jp/page/page002178.html",
       "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
       "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
-      "price": "要確認",
+      "price": "1時間200円・1日1,000円(ルネサンス棚倉の宿泊者は無料。団体を除く)",
       "lat": 37.034596,
       "lng": 140.394012,
       "approxPin": true,
       "extras": "要確認",
       "id": "f75",
-      "oneTime": "要確認"
+      "oneTime": "可(1時間単位の料金あり。予約は施設へ)",
+      "access": "open"
     },
     {
       "name": "みんなの交流館 ならはCANvas",
