@@ -7437,6 +7437,32 @@
    "wifi": "あり(1階閲覧室・無料。メールなどで認証)",
    "officialUrl": "https://www.library.pref.kagawa.lg.jp/",
    "sourceUrl": "https://www.library.pref.kagawa.lg.jp/kagawa_admin/wp-content/uploads/2018/11/dengen_youkou.pdf"
+  },
+  {
+   "name": "庵日形井(いおりひかたい)",
+   "pref": "岩手県",
+   "city": "野田村",
+   "muni": "野田村",
+   "fee": "要確認",
+   "space": "ワーケーション施設",
+   "conditions": "受付停止中",
+   "hours": "受付停止中",
+   "closed": "要確認",
+   "address": "岩手県九戸郡野田村大字野田6-62",
+   "operator": "野田村(国の地方創生テレワーク交付金で整備)",
+   "status": "公式で確認",
+   "note": "野田村の移住交流体験施設(南部曲り家)。村の公式ページで、当面の間、利用申請の受付が停止されていると確認。再開の時期は公式ページで確認してください",
+   "officialUrl": "https://www.vill.noda.iwate.jp/kurashi_tetsuzuki/iju_teiju/934.html",
+   "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
+   "checked": "2026-12-07",
+   "price": "要確認",
+   "lat": 40.091885,
+   "lng": 141.785779,
+   "approxPin": true,
+   "extras": "要確認",
+   "id": "f60",
+   "oneTime": "要確認",
+   "suspended": "利用申請の受付停止中(野田村の公式ページ。当面の間)"
   }
  ],
  "municipalities": [
