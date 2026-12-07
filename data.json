@@ -6603,7 +6603,8 @@
      "name": "カレー(神田カレー)",
      "source": "千代田区観光協会「神田カレー街」",
      "url": "https://visit-chiyoda.tokyo/app/spot/detail/500",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "スパイスの効いたものから欧風まで、店ごとに個性の違うカレー"
     }
    ],
    "history": {
@@ -6645,7 +6646,13 @@
    "localDishes": [
     "d1"
    ],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "赤羽のもつ焼き",
+     "desc": "串に刺した豚や鶏のモツを焼いた居酒屋の定番",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "武蔵野台地の崖線が区を南北に走り、湧き水や緑の多い地形です。その景色から、王子は江戸時代を代表する行楽地でした。いまは23区でいちばんJRの駅が多い区(11駅)です。",
     "sources": [
@@ -6694,7 +6701,8 @@
      "name": "ニュータンタンメン",
      "source": "川崎市 市制100周年ページ",
      "url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000179/179981/actions/c-724820241226/",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "ニンニクと唐辛子の効いた辛めのスープに、溶き卵が入ったタンメン"
     }
    ],
    "history": {
@@ -6725,13 +6733,15 @@
      "name": "ナポリタン",
      "source": "横浜市観光情報サイト「横浜発祥グルメ」",
      "url": "https://www.welcome.city.yokohama.jp/gourmet/original.php",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "ケチャップで炒めたスパゲッティ。昔ながらの洋食店の味"
     },
     {
      "name": "シーフードドリア",
      "source": "横浜市観光情報サイト「横浜発祥グルメ」",
      "url": "https://www.welcome.city.yokohama.jp/gourmet/original.php",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "ご飯にシーフードをのせ、ホワイトソースをかけて焼いたグラタン風の料理"
     }
    ],
    "history": {
@@ -6769,13 +6779,15 @@
      "name": "小田原どん",
      "source": "神奈川県「県西地域 ご当地グルメ」",
      "url": "https://www.pref.kanagawa.jp/docs/m2g/cnt/f533448/p1203021.html",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "地元の海の幸を使った丼もの"
     },
     {
      "name": "小田原おでん",
      "source": "神奈川県「県西地域 ご当地グルメ」",
      "url": "https://www.pref.kanagawa.jp/docs/m2g/cnt/f533448/p1203021.html",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "かまぼこなどの練り物を使ったおでん"
     }
    ],
    "history": {
@@ -6806,7 +6818,8 @@
      "name": "厚木のホルモン(シロコロ・ホルモン)",
      "source": "神奈川県観光協会「厚木のホルモン」",
      "url": "https://kanagawa-kankou.or.jp/features/326",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "豚の大腸を使ったホルモン焼き。歯ごたえのある焼肉"
     }
    ],
    "history": {
@@ -6837,31 +6850,36 @@
      "name": "味噌カツ",
      "source": "名古屋市 名古屋観光検定 公式テキスト(令和5年度)",
      "url": "https://www.city.nagoya.jp/kankobunkakoryu/cmsfiles/contents/0000146/146891/R5kankoukenteitekisuto.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "揚げた豚カツに、濃いめの味噌ダレをかけて食べる"
     },
     {
      "name": "手羽先",
      "source": "名古屋市 名古屋観光検定 公式テキスト(令和5年度)",
      "url": "https://www.city.nagoya.jp/kankobunkakoryu/cmsfiles/contents/0000146/146891/R5kankoukenteitekisuto.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "鶏の手羽先を揚げて、甘辛いタレやコショウで味つけしたもの"
     },
     {
      "name": "ひつまぶし",
      "source": "名古屋市 名古屋観光検定 公式テキスト(令和5年度)",
      "url": "https://www.city.nagoya.jp/kankobunkakoryu/cmsfiles/contents/0000146/146891/R5kankoukenteitekisuto.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "刻んだうなぎのかば焼きをご飯にのせ、薬味やだしで食べ方を変えて楽しむ"
     },
     {
      "name": "味噌煮込みうどん",
      "source": "名古屋市 名古屋観光検定 公式テキスト(令和5年度)",
      "url": "https://www.city.nagoya.jp/kankobunkakoryu/cmsfiles/contents/0000146/146891/R5kankoukenteitekisuto.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "味噌仕立てのスープで、土鍋などで煮込むかためのうどん"
     },
     {
      "name": "きしめん",
      "source": "名古屋市 名古屋観光検定 公式テキスト(令和6年度)",
      "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/013/748/r6kankokenteip16-21_.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "平たくて幅の広い麺のうどん"
     }
    ],
    "history": {
@@ -6892,7 +6910,8 @@
      "name": "鮎料理",
      "source": "岐阜県観光連盟「鮎」",
      "url": "https://www.kankou-gifu.jp/gourmet/detail_6332.html",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "川魚の鮎を、塩焼きなどで味わう料理"
     }
    ],
    "history": {
@@ -6917,13 +6936,15 @@
      "name": "養老飯",
      "source": "岐阜県観光連盟 地元レポーターのコラム",
      "url": "https://www.kankou-gifu.jp/blog/detail_341.html",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "ご飯に炒めた牛肉と目玉焼きをのせた丼。店ごとにアレンジが違う"
     },
     {
      "name": "養老焼肉街道(焼肉)",
      "source": "岐阜県観光連盟「岐阜の旅ガイド」養老焼肉街道",
      "url": "https://www.kankou-gifu.jp/gourmet/detail_1138.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "焼肉店が集まるエリアで、いろいろな店の焼肉を食べ比べられる"
     }
    ],
    "history": {
@@ -6994,13 +7015,15 @@
      "name": "浜松餃子",
      "source": "浜松市「浜松・浜名湖グルメ」(市の冊子PDF)",
      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/80596/29food.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "焼き餃子にゆでもやしを添えるのが定番のスタイル"
     },
     {
      "name": "うなぎ(浜名湖うなぎ)",
      "source": "浜松市「浜松・浜名湖グルメ」(市の冊子PDF)",
      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/80596/29food.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "浜名湖周辺で育てられたうなぎの、かば焼きなど"
     }
    ],
    "history": {
@@ -7022,7 +7045,18 @@
    "localDishes": [
     "d143"
    ],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "つけナポリタン",
+     "desc": "ナポリタンをスープにつけて食べるスタイルのパスタ",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "田子の浦しらす",
+     "desc": "しらす丼や釜揚げなど、新鮮なしらす料理",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "富士山のふもとで約3万年前から人が暮らしてきた土地。明治時代に入山瀬で洋紙づくりが始まり、やがて製紙工場が立ち並ぶ紙のまちになりました。1966年に吉原市・富士市・鷹岡町が合併して今の富士市が誕生しました。",
     "sources": [
@@ -7044,7 +7078,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-273.pdf",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "深蒸し茶",
+     "desc": "長めに蒸して作る、コクのある緑茶",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "2005年に菊川町と小笠町が合併してできた市。市の名前になった菊川は水量の少ない川で、昔はため池をたくさん作って日照りに備えました。のちに大井川から水を引く大井川用水が作られています。",
     "sources": [
@@ -7071,7 +7111,8 @@
      "name": "山賊焼",
      "source": "塩尻市 PR資料(豊中市サイト掲載)",
      "url": "https://www.city.toyonaka.osaka.jp/machi/kukou/link/kuukoushukou.files/shiojirishi.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "鶏のもも肉をニンニク入りのタレに漬けて、揚げた料理"
     }
    ],
    "history": {
@@ -7099,7 +7140,8 @@
      "name": "鯉料理(鯉こく・うま煮・洗い)",
      "source": "長野県「おいしいお魚事典」",
      "url": "https://www.pref.nagano.lg.jp/enchiku/documents/oisiiosakanajiten-5.pdf",
-     "checked": "2026-12-01"
+     "checked": "2026-12-01",
+     "desc": "鯉を味噌汁仕立てや甘辛い煮物、刺身風にして食べる料理"
     }
    ],
    "history": {
@@ -7123,7 +7165,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/sub81.html",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "りんご",
+     "desc": "甘みと酸味のバランスがよい信州の果物",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "2005年に牟礼村と三水村が合併してできた町。りんごが町の主要な農産物で、りんごを軸にした地域づくりに取り組んでいます。",
     "sources": [
@@ -7611,7 +7659,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "桜もち",
+     "desc": "桜の葉で包んだ和菓子",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "東京都",
@@ -7641,7 +7695,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "蒲田の餃子",
+     "desc": "皮がパリッと焼けた、ひとくちサイズの餃子",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "東京都",
@@ -7649,7 +7709,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "深川めし",
+     "desc": "あさりを使った、ご飯ものの料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "東京都",
@@ -7665,7 +7731,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "塩大福",
+     "desc": "ほんのり塩気のきいた大福",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "群馬県",
@@ -8048,7 +8120,8 @@
      "name": "おやき",
      "source": "長野市観光コンベンションビューロー「セカンドトリップ ナガノ」",
      "url": "https://nagano-cvb.or.jp/second_trip_nagano/pdf/powd.pdf",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "野菜やあんを小麦粉などの生地で包んで焼いたり蒸したりした、信州の軽食"
     }
    ]
   },
@@ -8063,13 +8136,15 @@
      "name": "飯田焼肉",
      "source": "飯田市ホームページ「飯田市・南信州の観光情報」",
      "url": "https://www.city.iida.lg.jp/soshiki/175/navi.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "焼肉店が多く、地元で親しまれている焼肉"
     },
     {
      "name": "市田柿(干し柿)",
      "source": "go NAGANO 長野県公式観光ウェブサイト「市田柿」",
      "url": "https://www.go-nagano.net/food-and-drink/id17681",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "皮をむいて干した柿。ねっとり甘いのが特徴"
     }
    ]
   },
@@ -8084,7 +8159,8 @@
      "name": "くるみそば",
      "source": "こもろ観光局「小諸の○○の秋」",
      "url": "https://www.komoro-tour.jp/blog/id_18760/",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "くるみを使った甘めのタレにつけて食べるそば"
     }
    ]
   },
@@ -8099,7 +8175,8 @@
      "name": "巨峰(「巨峰の王国」)",
      "source": "信州とうみ観光協会「巨峰の王国」資料",
      "url": "https://tomikan.jp/cms/wp-content/uploads/2021/08/lrtteokyoho-fes_2021.pdf",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "粒が大きく甘い黒紫色のぶどう"
     }
    ]
   },
@@ -8133,7 +8210,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "五平餅",
+     "desc": "つぶしたご飯に味噌ダレをぬって焼いたもの",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8170,7 +8253,8 @@
      "name": "山賊焼き",
      "source": "松本市公式サイト「食べて伝えよう!松本の郷土食」",
      "url": "https://www.city.matsumoto.nagano.jp/soshiki/65/115566.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "鶏のもも肉をニンニク入りのタレに漬けて、揚げた料理"
     }
    ]
   },
@@ -8193,7 +8277,8 @@
      "name": "水まんじゅう",
      "source": "岐阜県観光連盟「岐阜の旅ガイド」大垣市観光ガイド",
      "url": "https://www.kankou-gifu.jp/article/detail_282.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "冷やして食べる、つるんとした口当たりの和菓子"
     }
    ],
    "history": {
@@ -8226,13 +8311,15 @@
      "name": "高山ラーメン",
      "source": "岐阜県観光連盟「岐阜の旅ガイド」飛騨地域観光協議会「飛騨のグルメ」",
      "url": "https://www.kankou-gifu.jp/article/detail_345.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "醤油ベースのあっさりスープに、細い縮れ麺"
     },
     {
      "name": "朴葉みそ",
      "source": "岐阜県観光連盟「岐阜の旅ガイド」飛騨地域観光協議会「飛騨のグルメ」",
      "url": "https://www.kankou-gifu.jp/article/detail_345.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "朴の葉にみそと薬味をのせて焼き、ご飯のおかずにする飛騨の味"
     }
    ],
    "history": {
@@ -8283,7 +8370,8 @@
      "name": "えなハヤシ(ハヤシライス)",
      "source": "岐阜県観光連盟「岐阜の旅ガイド」えなハヤシ(問い合わせ先: 恵那市観光協会)",
      "url": "https://www.kankou-gifu.jp/gourmet/detail_3195.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "ハヤシライスのご当地メニュー"
     }
    ],
    "history": {
@@ -8312,7 +8400,8 @@
      "name": "堂上蜂屋柿(干し柿)",
      "source": "岐阜県観光連盟「岐阜の旅ガイド」美濃加茂市観光ガイド",
      "url": "https://www.kankou-gifu.jp/article/detail_275.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "大ぶりの渋柿を干した、甘い干し柿"
     }
    ]
   },
@@ -8327,7 +8416,8 @@
      "name": "各務原キムチ",
      "source": "岐阜県観光連盟「岐阜の旅ガイド」各務原キムチ",
      "url": "https://www.kankou-gifu.jp/gourmet/detail_3909.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "白菜などを辛い味つけで漬けたキムチ"
     }
    ],
    "history": {
@@ -8351,7 +8441,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "飛騨牛",
+     "desc": "岐阜県で育てられた黒毛和牛。焼肉やステーキなど",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "岐阜県",
@@ -8364,7 +8460,8 @@
      "name": "奥美濃カレー",
      "source": "岐阜県観光連盟「岐阜の旅ガイド」奥美濃カレー",
      "url": "https://www.kankou-gifu.jp/gourmet/detail_3066.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "奥美濃地域のご当地カレー"
     }
    ]
   },
@@ -8374,7 +8471,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "川根茶",
+     "desc": "お茶どころ静岡の緑茶。茶葉を使った食べ物も",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "静岡県",
@@ -8389,7 +8492,8 @@
      "name": "黒はんぺん(静岡おでん)",
      "source": "駿河湾観光連盟「黒はんぺん」",
      "url": "https://www.surugawan.net/shopping/kurohanpen.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "魚のすり身で作る黒っぽいはんぺん。静岡おでんの定番の具"
     }
    ]
   },
@@ -8404,7 +8508,8 @@
      "name": "朝ラーメン",
      "source": "藤枝市ホームページ「藤枝独自の食文化 朝ラーメン」",
      "url": "https://www.city.fujieda.shizuoka.jp/soshiki/sports_bunka/kankokoryu/oshirase/22135.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "朝に食べるラーメン"
     }
    ]
   },
@@ -8419,13 +8524,15 @@
      "name": "みしまコロッケ",
      "source": "三島市公式ホームページ「みしまコロッケ」",
      "url": "https://www.city.mishima.shizuoka.jp/site/mishima-korokke/",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "三島産のじゃがいもを使ったコロッケ"
     },
     {
      "name": "うなぎ",
      "source": "三島市公式ホームページ「観光 いいね!三島」",
      "url": "https://www.city.mishima.shizuoka.jp/cp/mpr05.html",
-     "checked": "2026-12-07"
+     "checked": "2026-12-07",
+     "desc": "うなぎのかば焼きやうな重"
     }
    ]
   },

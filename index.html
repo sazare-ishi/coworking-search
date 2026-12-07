@@ -182,7 +182,7 @@ footer p{margin:6px 0}
 <footer>
   <p>施設の情報は、自治体や運営団体の公式ページなどをもとにまとめています(各施設の「確認日」時点)。料金や開館時間は変わることがあるので、出かける前に公式ページで確かめてください。「要確認」の施設は「Googleで確認」から最新の情報を探せます。</p>
   <p>郷土料理・伝統食の説明は、農林水産省ウェブサイト「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/">うちの郷土料理</a>」「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/">にっぽん伝統食図鑑</a>」の内容を元に要約・加工して作成しています(公共データ利用規約 第1.0版)。</p>
-  <p>ご当地の定番グルメは、自治体や観光協会などの公式ページで紹介されている料理名だけを載せています。漁港名は水産庁の漁港一覧によります。お店の情報はこのサイトでは持たず、Googleの検索結果で探します。</p>
+  <p>ご当地の定番グルメは、その土地で親しまれている料理のジャンルを、このサイトの言葉で一言にまとめたものです(お店の紹介ではありません)。漁港名は水産庁の漁港一覧によります。お店の情報はこのサイトでは持たず、Googleの検索結果で探します。</p>
   <p>地図は国土地理院の地理院タイル(淡色地図)を使っています。ピンの位置は Geolonia 住所データ(CC BY 4.0、国土交通省の位置参照情報が元)の町丁目の代表点で、建物の正確な位置ではありません。市区町村名で探したときの移動先も、同じデータの町丁目代表点から計算した目安の位置です。現在地はブラウザの位置情報を使い、端末の外には送りません。</p>
   <p id="updated"></p>
 </footer>
@@ -324,7 +324,7 @@ footer p{margin:6px 0}
     const m=muniOf(f);
     if(kind==='teiban'){
       return `<h3>${esc(m.name)}の定番グルメ</h3>`+m.teiban.map(t=>`<div class="item"><div class="nm">${esc(t.name)}</div>
-        <div class="credit">出典:<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source)}</a></div>
+        ${t.desc?`<p>${esc(t.desc)}</p>`:''}${t.url?`<div class="credit">参考:<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source)}</a></div>`:''}
         <div class="links" style="margin:6px 0 0"><a href="${gsearch(lunchQuery(t.name,f))}" target="_blank" rel="noopener">近くのお店をGoogleで探す</a></div></div>`).join('');
     }
     if(kind==='gyoko'){
