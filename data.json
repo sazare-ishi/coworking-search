@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "facilities": [
   {
    "name": "Startup Hub Tokyo 丸の内",
@@ -6918,6 +6918,12 @@
      "source": "岐阜県観光連盟 地元レポーターのコラム",
      "url": "https://www.kankou-gifu.jp/blog/detail_341.html",
      "checked": "2026-12-01"
+    },
+    {
+     "name": "養老焼肉街道(焼肉)",
+     "source": "岐阜県観光連盟「岐阜の旅ガイド」養老焼肉街道",
+     "url": "https://www.kankou-gifu.jp/gourmet/detail_1138.html",
+     "checked": "2026-12-07"
     }
    ],
    "history": {
@@ -8037,7 +8043,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "おやき",
+     "source": "長野市観光コンベンションビューロー「セカンドトリップ ナガノ」",
+     "url": "https://nagano-cvb.or.jp/second_trip_nagano/pdf/powd.pdf",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8045,7 +8058,20 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "飯田焼肉",
+     "source": "飯田市ホームページ「飯田市・南信州の観光情報」",
+     "url": "https://www.city.iida.lg.jp/soshiki/175/navi.html",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "市田柿(干し柿)",
+     "source": "go NAGANO 長野県公式観光ウェブサイト「市田柿」",
+     "url": "https://www.go-nagano.net/food-and-drink/id17681",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8053,7 +8079,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "くるみそば",
+     "source": "こもろ観光局「小諸の○○の秋」",
+     "url": "https://www.komoro-tour.jp/blog/id_18760/",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8061,7 +8094,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "巨峰(「巨峰の王国」)",
+     "source": "信州とうみ観光協会「巨峰の王国」資料",
+     "url": "https://tomikan.jp/cms/wp-content/uploads/2021/08/lrtteokyoho-fes_2021.pdf",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8125,7 +8165,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "山賊焼き",
+     "source": "松本市公式サイト「食べて伝えよう!松本の郷土食」",
+     "url": "https://www.city.matsumoto.nagano.jp/soshiki/65/115566.html",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8141,7 +8188,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "水まんじゅう",
+     "source": "岐阜県観光連盟「岐阜の旅ガイド」大垣市観光ガイド",
+     "url": "https://www.kankou-gifu.jp/article/detail_282.html",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "1918年(大正7年)に市制を施行し、周辺の16町村を編入。2006年に上石津町・墨俣町も加わって今の市域になりました。揖斐川水系の自噴帯にあり、古くから「水都」と呼ばれる町で、大正初期から繊維工業を中心に発展。北西部の赤坂では明治初期に金生山が開発され、石灰・大理石の工業が育ちました。1945年の空襲で市街の大半を焼失しています。",
     "sources": [
@@ -8167,7 +8221,20 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "高山ラーメン",
+     "source": "岐阜県観光連盟「岐阜の旅ガイド」飛騨地域観光協議会「飛騨のグルメ」",
+     "url": "https://www.kankou-gifu.jp/article/detail_345.html",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "朴葉みそ",
+     "source": "岐阜県観光連盟「岐阜の旅ガイド」飛騨地域観光協議会「飛騨のグルメ」",
+     "url": "https://www.kankou-gifu.jp/article/detail_345.html",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "1588年から金森長近が城下町づくりを始めた飛騨の中心地。元禄5年(1692年)に幕府が飛騨を直轄地とし、高山陣屋で代官・郡代が25代177年にわたり治めました。1936年(昭和11年)に高山町と大名田町が合併して市制を施行。2005年に周辺9町村を編入し、面積は2,177.61km²と日本一広く、92%が森林です。",
     "sources": [
@@ -8211,7 +8278,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "えなハヤシ(ハヤシライス)",
+     "source": "岐阜県観光連盟「岐阜の旅ガイド」えなハヤシ(問い合わせ先: 恵那市観光協会)",
+     "url": "https://www.kankou-gifu.jp/gourmet/detail_3195.html",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "1954年に8つの町村が合併して旧恵那市が生まれ、2004年10月25日に旧恵那市と岩村町・山岡町・明智町・串原村・上矢作町が新設合併して今の恵那市になりました。面積は504.24km²で、約78%が山林。江戸時代は岩村三万石の松平氏や旗本の明知遠山氏が治めた地域が大半を占めます。",
     "sources": [
@@ -8233,7 +8307,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "堂上蜂屋柿(干し柿)",
+     "source": "岐阜県観光連盟「岐阜の旅ガイド」美濃加茂市観光ガイド",
+     "url": "https://www.kankou-gifu.jp/article/detail_275.html",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "岐阜県",
@@ -8241,7 +8322,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "各務原キムチ",
+     "source": "岐阜県観光連盟「岐阜の旅ガイド」各務原キムチ",
+     "url": "https://www.kankou-gifu.jp/gourmet/detail_3909.html",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "1963年(昭和38年)4月1日に那加町・稲羽町・鵜沼町・蘇原町が合併して生まれた、県内13番目の市。市内の各務原飛行場は現存する飛行場として日本最古で、航空機や自動車の産業を中心に発展してきました。1998年には研究開発拠点「テクノプラザ」が整備されています。",
     "sources": [
@@ -8271,7 +8359,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "奥美濃カレー",
+     "source": "岐阜県観光連盟「岐阜の旅ガイド」奥美濃カレー",
+     "url": "https://www.kankou-gifu.jp/gourmet/detail_3066.html",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "静岡県",
@@ -8289,7 +8384,14 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-273.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "黒はんぺん(静岡おでん)",
+     "source": "駿河湾観光連盟「黒はんぺん」",
+     "url": "https://www.surugawan.net/shopping/kurohanpen.html",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "静岡県",
@@ -8297,7 +8399,14 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "朝ラーメン",
+     "source": "藤枝市ホームページ「藤枝独自の食文化 朝ラーメン」",
+     "url": "https://www.city.fujieda.shizuoka.jp/soshiki/sports_bunka/kankokoryu/oshirase/22135.html",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "静岡県",
@@ -8305,7 +8414,20 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "みしまコロッケ",
+     "source": "三島市公式ホームページ「みしまコロッケ」",
+     "url": "https://www.city.mishima.shizuoka.jp/site/mishima-korokke/",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "うなぎ",
+     "source": "三島市公式ホームページ「観光 いいね!三島」",
+     "url": "https://www.city.mishima.shizuoka.jp/cp/mpr05.html",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "三重県",
