@@ -6678,7 +6678,13 @@
    "localDishes": [
     "d1"
    ],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "東光寺大根",
+     "desc": "辛みの強い、漬物向けの在来の大根。江戸東京野菜のひとつ",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "甲州道中の宿場・日野宿があった町。名主の佐藤彦五郎が開いた天然理心流の道場で近藤勇や土方歳三らが稽古し、のちの新選組につながりました。彦五郎の屋敷「日野宿本陣」(1864年完成)は都内で唯一残る本陣建築です。",
     "sources": [
@@ -7746,7 +7752,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "せたがやそだち(区内産の野菜・果物)",
+     "desc": "区内の畑で育てた、旬の野菜や果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "東京都",
@@ -8209,7 +8221,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "松茸",
+     "desc": "辰野町で採れる秋の味覚",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8217,7 +8235,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "フルーツトマト",
+     "desc": "箕輪町で育てる、甘みの強いトマト",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8247,7 +8271,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "下條にんにく",
+     "desc": "下條村で作られている、信州の伝統野菜のにんにく",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
