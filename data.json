@@ -126,7 +126,8 @@
    "lat": 35.529545,
    "lng": 139.693133,
    "approxPin": false,
-   "oneTime": "可(要会員登録・無料。席の予約は不要)"
+   "oneTime": "可(要会員登録・無料。席の予約は不要)",
+   "target": "研究開発型スタートアップ(主な対象)"
   },
   {
    "name": "SHINみなとみらい",
@@ -153,7 +154,7 @@
    "lng": 139.630645,
    "approxPin": false,
    "oneTime": "要確認",
-   "access": "limited"
+   "target": "県内に拠点のある中小企業(株式会社)・採択制"
   },
   {
    "name": "Work Place Market ARUYO ODAWARA",
@@ -278,7 +279,8 @@
    "lat": 35.176178,
    "lng": 136.888086,
    "approxPin": false,
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "target": "起業家・ベンチャー(育成拠点)"
   },
   {
    "name": "STATION Ai",
@@ -958,7 +960,7 @@
    "approxPin": false,
    "id": "f38",
    "oneTime": "可(初回に利用登録。ビジネス目的のみ)",
-   "access": "limited"
+   "target": "札幌市でビジネスに携わる人(ビジネス目的のみ)"
   },
   {
    "name": "大樹町経済センター サテライトオフィス",
@@ -1433,7 +1435,8 @@
    "approxPin": true,
    "extras": "要確認",
    "id": "f57",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "target": "起業・創業の相談が中心"
   },
   {
    "name": "ワークスペース SHIFT",
@@ -1962,7 +1965,7 @@
    "lng": 139.817174,
    "id": "f78",
    "oneTime": "要確認",
-   "access": "limited"
+   "target": "スタートアップ・区内事業者(審査あり)"
   },
   {
    "muni": "品川区",
@@ -6741,7 +6744,7 @@
    "lng": 136.8613,
    "id": "f269",
    "oneTime": "要確認(要利用者登録・要予約)",
-   "access": "limited"
+   "target": "県内の中小企業等(主な対象)"
   },
   {
    "muni": "相模原市緑区",
