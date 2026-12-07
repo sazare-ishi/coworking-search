@@ -2772,12 +2772,13 @@
    "officialUrl": "https://mizutotakumi.jp/zentokuji-telework/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1日3,300円・月額8,250円(税込)。会議室は無料",
    "extras": "要確認",
    "lat": 36.5412,
    "lng": 136.913,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(日単位の料金あり)",
+   "reg": "予約・登録に利用規約への同意が必要(月額は別途登録フォーム)"
   },
   {
    "id": "f110",
@@ -2872,12 +2873,13 @@
    "officialUrl": "http://www.painduce.com/shop/daishoji.html",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
-   "price": "要確認",
+   "price": "1回利用200円(学生・障がい者100円)。パン購入で1回無料。会議室1時間2,000円",
    "extras": "要確認",
    "lat": 36.3075,
    "lng": 136.3549,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(1回利用あり)",
+   "access": "open"
   },
   {
    "id": "f114",
@@ -2902,7 +2904,7 @@
    "lat": 36.8967,
    "lng": 136.7839,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "可(個人の時間利用あり。料金は公式で確認)"
   },
   {
    "id": "f115",
@@ -2944,7 +2946,7 @@
    "operator": "準公的:運営者は要確認(自治体の支援対象の既存施設)",
    "status": "二次情報のみ",
    "note": "既存施設の拡充・利用促進として自治体が支援(地方創生テレワーク交付金)。内閣府の施設一覧(地方創生テレワーク交付金)に掲載。利用条件・料金・開館時間は公式サイトで要確認",
-   "officialUrl": "http://ringisland.jp/nagaya/",
+   "officialUrl": "https://wajima-nagaya.jp/",
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-02",
    "price": "要確認",
@@ -3002,7 +3004,8 @@
    "lat": 36.4457,
    "lng": 136.5029,
    "approxPin": true,
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "target": "創造的企業活動を行う企業・創業間もない中小企業・起業を目指す個人(学生含む)。入居は書類審査あり"
   },
   {
    "id": "f119",
