@@ -101,8 +101,7 @@
    "lat": 35.66357,
    "lng": 139.381696,
    "approxPin": false,
-   "oneTime": "要確認",
-   "access": "limited"
+   "oneTime": "要確認"
   },
   {
    "name": "K-NIC(Kawasaki-NEDO Innovation Center)",
@@ -127,8 +126,7 @@
    "lat": 35.529545,
    "lng": 139.693133,
    "approxPin": false,
-   "oneTime": "可(要会員登録・無料。席の予約は不要)",
-   "access": "open"
+   "oneTime": "可(要会員登録・無料。席の予約は不要)"
   },
   {
    "name": "SHINみなとみらい",
@@ -280,8 +278,7 @@
    "lat": 35.176178,
    "lng": 136.888086,
    "approxPin": false,
-   "oneTime": "要確認",
-   "access": "limited"
+   "oneTime": "要確認"
   },
   {
    "name": "STATION Ai",
@@ -331,8 +328,7 @@
    "lat": 35.410015,
    "lng": 136.759536,
    "approxPin": false,
-   "oneTime": "可(ビジター550円/3時間・1,100円/日。方法は要確認)",
-   "access": "open"
+   "oneTime": "可(ビジター550円/3時間・1,100円/日。方法は要確認)"
   },
   {
    "name": "YOROffice(養老町テレワーク施設)",
@@ -510,8 +506,7 @@
    "lat": 34.766023,
    "lng": 138.08378,
    "approxPin": false,
-   "oneTime": "可(2時間500円〜。席は予約不要。会員登録の要否は要確認)",
-   "access": "open"
+   "oneTime": "可(2時間500円〜。席は予約不要。会員登録の要否は要確認)"
   },
   {
    "name": "シビック・イノベーション拠点スナバ",
@@ -661,8 +656,7 @@
    "lng": 135.407954,
    "approxPin": true,
    "id": "f26",
-   "oneTime": "要確認",
-   "access": "limited"
+   "oneTime": "要確認"
   },
   {
    "name": "阪南サテライトオフィス(サラダステーション)",
@@ -788,8 +782,7 @@
    "extras": "要確認",
    "approxPin": false,
    "id": "f31",
-   "oneTime": "可(1日利用は窓口で申込)",
-   "access": "open"
+   "oneTime": "可(1日利用は窓口で申込)"
   },
   {
    "name": "京都リサーチパーク GOCONC-biz(パーソナルブース・ミーティングルーム)",
@@ -1440,8 +1433,7 @@
    "approxPin": true,
    "extras": "要確認",
    "id": "f57",
-   "oneTime": "要確認",
-   "access": "limited"
+   "oneTime": "要確認"
   },
   {
    "name": "ワークスペース SHIFT",
@@ -2020,8 +2012,7 @@
    "lat": 35.542185,
    "lng": 139.716026,
    "id": "f80",
-   "oneTime": "可(オープンスペース。要会員登録・無料。顔写真付き身分証、現金払い)",
-   "access": "open"
+   "oneTime": "可(オープンスペース。要会員登録・無料。顔写真付き身分証、現金払い)"
   },
   {
    "muni": "江東区",
@@ -2147,8 +2138,7 @@
    "lat": 36.034926,
    "lng": 138.966173,
    "id": "f85",
-   "oneTime": "可(要利用登録・無料)",
-   "access": "open"
+   "oneTime": "可(要利用登録・無料)"
   },
   {
    "muni": "矢板市",
@@ -2173,8 +2163,7 @@
    "lat": 36.805781,
    "lng": 139.935766,
    "id": "f86",
-   "oneTime": "可(15分110円から。会員登録の要否は要確認)",
-   "access": "open"
+   "oneTime": "可(15分110円から。会員登録の要否は要確認)"
   },
   {
    "muni": "東庄町",
