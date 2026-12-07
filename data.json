@@ -7636,7 +7636,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "米・はくさい・玉ねぎ",
+     "desc": "道内でも作付けの多い農産物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "宮城県",
@@ -7644,7 +7650,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ブルーベリー",
+     "desc": "富谷市の特産の果物。つみとり農園もある",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "宮城県",
@@ -7776,7 +7788,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "米",
+     "desc": "仙北平野で作られる、日本有数の穀倉地帯の米",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "秋田県",
@@ -7825,7 +7843,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "山菜・わらび",
+     "desc": "春に採れる山菜。観光わらび園もある",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "福島県",
@@ -7847,7 +7871,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "サルナシ",
+     "desc": "ミニキウイのような小さな果実。加工品づくりも進む",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "福島県",
@@ -8051,7 +8081,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "白菜・トウモロコシ・トマト",
+     "desc": "市南部の畑で作られる野菜",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "埼玉県",
@@ -8217,7 +8253,23 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-269.pdf",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "寒ブリ",
+     "desc": "両津湾で水揚げされる冬のブリ",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ブリカツ丼",
+     "desc": "ブリのカツをのせた丼",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "おけさ柿",
+     "desc": "羽茂地区で作られる柿",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "佐渡島の全域が市域で、2004年(平成16年)に島内の旧10市町村が合併して生まれました。面積は約855km²、海岸線は約280kmあり、日本海側で最大の島です。",
     "sources": [
@@ -8309,7 +8361,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "米粉うどん",
+     "desc": "地元の米を使って作るうどん",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ますの寿司",
+     "desc": "酢で締めた鱒をご飯にのせた押し寿司",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "石川県",
@@ -8336,7 +8399,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-271.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "UFO料理",
+     "desc": "空飛ぶ円盤などの形をした、飲食店のオリジナル料理",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "石川県",
@@ -8376,7 +8445,23 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-271.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "輪島ふぐ",
+     "desc": "輪島港で水揚げされる天然のフグ",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ズワイガニ",
+     "desc": "冬に輪島港で水揚げされるカニ",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "アワビ・サザエ",
+     "desc": "海女が素潜りで獲る海の幸",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "石川県",
@@ -8428,7 +8513,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ブルーベリー",
+     "desc": "北杜市で多く作られている果物。生食やジャムに",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山梨県",
@@ -8436,7 +8527,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "おふくろ定食",
+     "desc": "棡原地区で昔食べられていた食事を、定食にしたもの",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山梨県",
@@ -8444,7 +8541,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "こんにゃく",
+     "desc": "村で作られてきた農産物",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "丹波ワサビ",
+     "desc": "村で栽培されてきたわさび",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山梨県",
@@ -8584,7 +8692,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "梨",
+     "desc": "寒暖差のある気候で育つ、甘みの強い果物",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "馬肉製品",
+     "desc": "町の名物として知られる馬肉の加工品",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "長野県",
@@ -8942,7 +9061,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "ぶどう・いちご",
+     "desc": "青蓮寺湖周辺の観光農園で作られる果物",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "万葉の時代から東西往来の要所として栄えてきた町です。能楽の始祖・観阿弥が初めて座を興した地とされ、伊賀忍者の修行の地としても知られます。赤目四十八滝や香落渓といった景勝地があり、室生赤目青山国定公園などに指定されています。",
     "sources": [
@@ -9205,7 +9330,23 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-280.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "くろしおイチゴ",
+     "desc": "串本町のブランドイチゴ",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "くろしおポンカン",
+     "desc": "温暖な気候で育つ柑橘",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "キンカン",
+     "desc": "大島で古くから作られている柑橘",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "鳥取県",
@@ -9310,7 +9451,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "山くじら(猪肉)",
+     "desc": "中国山地のイノシシ肉。「おおち山くじら」としてブランド化",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "島根県",
@@ -9418,7 +9565,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "キャベツ・白菜・大根",
+     "desc": "市内で作られ、学校給食にも使われる地元の野菜",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "広島県",
@@ -9470,7 +9623,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ワニ料理",
+     "desc": "山間の地域で祝い事に食べられてきた、サメの刺身",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "広島県",
@@ -9486,7 +9645,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ゆず・野菜",
+     "desc": "町内で採れる農産物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "広島県",
@@ -9533,7 +9698,23 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-284.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "みかん",
+     "desc": "島の斜面で育つ柑橘",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "レモン",
+     "desc": "島で栽培されている柑橘",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "ブルーベリー",
+     "desc": "町が栽培に力を入れる果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "広島県",
@@ -9541,7 +9722,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "神石牛",
+     "desc": "神石高原町の牛肉",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山口県",
@@ -9556,7 +9743,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-285.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "甘露醤油",
+     "desc": "再仕込みで作る、味の濃い醤油",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "自然薯",
+     "desc": "山芋の仲間。栽培が盛ん",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山口県",
@@ -9568,7 +9766,18 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-285.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "幽霊寿司",
+     "desc": "具材を表面にのせない、吉部地区に伝わる押し寿司",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "レンコン",
+     "desc": "厚南地区で盛んに作られる野菜",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山口県",
@@ -9586,7 +9795,23 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-285.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "夏みかん",
+     "desc": "城下町の土塀越しに枝を伸ばす柑橘",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "須佐男命いか",
+     "desc": "須佐の剣先イカ。地域ブランド",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "大根",
+     "desc": "むつみ地区で多く作られる野菜",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "山口県",
@@ -9814,7 +10039,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "いもたき",
+     "desc": "里芋を鍋で煮る郷土料理",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "どてかぼちゃ",
+     "desc": "東温市の特産のかぼちゃ",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "愛媛県",
@@ -9822,7 +10058,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ぶどう・なし・もも",
+     "desc": "傾斜地で作られる果物。観光果樹園もある",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "愛媛県",
@@ -9936,7 +10178,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "土佐あかうし",
+     "desc": "土佐褐毛和種の和牛",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "れいほく高原牛乳",
+     "desc": "町の酪農で生産される牛乳",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "高知県",
@@ -9948,7 +10201,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-289.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ショウガ",
+     "desc": "日本有数の生産量の農産物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "佐賀県",
@@ -10025,7 +10284,18 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "みかん",
+     "desc": "丘陵地で盛んに作られる、町の農業を代表する果物",
+     "checked": "2026-12-07"
+    },
+    {
+     "name": "いちじく・びわ",
+     "desc": "海沿いの地域で作られる果物",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "熊本県",
@@ -10378,7 +10648,13 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-296.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "コシヒカリ",
+     "desc": "温暖な気候で、全国でも早く出荷される米",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "鹿児島県",
