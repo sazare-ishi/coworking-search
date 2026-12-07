@@ -6626,7 +6626,13 @@
    "localDishes": [
     "d1"
    ],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "東京うど",
+     "desc": "穴蔵で光を当てずに育てる、白くやわらかいうど。サラダや和え物に",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "1922年に立川飛行場ができ、飛行場とともに大きくなった町。戦後は米軍基地の町となり、1963年に砂川町と合併。1977年に基地が全面返還され、その跡地で新しいまちづくりが進みました。",
     "sources": [
@@ -6964,7 +6970,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/sub81.html",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "自然薯(垂井ジネンジョ)",
+     "desc": "山芋の仲間。粘りが強く、すりおろして食べる",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "奈良時代、美濃国の役所「美濃国府」が今の府中地区に置かれていたことが発掘調査でわかっています。江戸時代の垂井宿は中山道の宿場で、東海道の熱田(宮)へ向かう美濃路の起点でもある交通の要所でした。",
     "sources": [
@@ -6982,7 +6994,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/sub81.html",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "梅の加工品",
+     "desc": "安八百梅園の梅を使った梅干しなど",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "長良川と揖斐川にはさまれた南北に細長い町で、標高は4〜7mほど。洪水から集落を守るため堤防で囲んだ「輪中」がいくつも作られてきました。1976年には長良川の堤防が切れる大水害も経験しています。",
     "sources": [
@@ -8264,7 +8282,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [
+    {
+     "name": "ブラメシ",
+     "desc": "食用の炭を使った、見た目が真っ黒なメニュー",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "pref": "岐阜県",
@@ -8347,7 +8371,13 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "アユ料理",
+     "desc": "長良川流域の鮎を、塩焼きや甘露煮などで味わう",
+     "checked": "2026-12-07"
+    }
+   ],
    "history": {
     "text": "1600年の関ヶ原の合戦のあと、金森長近が長良川のほとりに小倉山城を築き、1606年ごろに今の町割りができました。長良川に上有知湊を開き、和紙を中心に商業の町として栄えました。1911年に地名を「美濃町」に改め、1954年4月1日に美濃町と6つの村が合併して美濃市が誕生しました。",
     "sources": [
