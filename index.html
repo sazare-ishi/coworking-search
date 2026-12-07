@@ -155,7 +155,7 @@ footer p{margin:6px 0}
     <p class="sm"><b>「誰でも使える」</b>は、公式の資料で、住んでいる場所・勤務先・職業などの制限が見当たらず、地域の外の人も対象と読めるものです(登録や料金は条件に数えていません)。<b>「対象: ○○」</b>は、公式の資料に対象者が書かれているものです。どちらも付いていないものは、確認できていません。</p>
     <p class="sm">運営の「公的」は自治体などが運営、「準公的」は自治体が設置して民間が運営(補助を含む)です。図書館は、持ち込みPCが使えると確認できたものだけを載せています。</p>
   </div></details>
-  <div class="cattabs" id="cattabs" role="tablist"><div class="cwrap"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span>誰でも</label></div><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>両方</button></div>
+  <div class="cattabs" id="cattabs" role="tablist"><div class="cwrap"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span>対象制限なし</label></div><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>両方</button></div>
     <div class="legend" id="legend" aria-label="ピンの色" style="margin:0 0 10px"></div>
   <div class="searchrow">
     <div class="searchbox">
@@ -252,7 +252,7 @@ footer p{margin:6px 0}
     const all=data.facilities.filter(f=>inCat(f)&&(!p||f.pref===p));
     if(!p){map.setView([37.5,137.5],5);msg('');return;}
     if(fs.length){fitTo(fs);msg('');}
-    else{map.fitBounds(prefBounds(p),{padding:[16,16]});msg(all.length?p+'には表示できる施設がありません(「誰でも」の切替をオフにすると表示されます)。':p+'の施設はまだ登録していません。順次追加します。');}
+    else{map.fitBounds(prefBounds(p),{padding:[16,16]});msg(all.length?p+'には表示できる施設がありません(「対象制限なし」の切替をオフにすると表示されます)。':p+'の施設はまだ登録していません。順次追加します。');}
   }
   map.on('dragstart',()=>msg(''));
   const countIn=p=>data.facilities.filter(f=>inCat(f)&&f.pref===p).length;
@@ -405,10 +405,10 @@ footer p{margin:6px 0}
     const fs=visibleFacilities().filter(f=>f.lat!=null&&b.contains([f.lat,f.lng]))
       .sort((a,c)=>PREFS.indexOf(a.pref)-PREFS.indexOf(c.pref));
     const key=fs.map(f=>f.id).join(',');
-    document.getElementById('count').textContent='地図に表示中の施設 '+fs.length+'件'+(state.free&&state.cat!=='library'?'(コワーキングは「誰でも使える」のみ)':'');
+    document.getElementById('count').textContent='地図に表示中の施設 '+fs.length+'件'+(state.free&&state.cat!=='library'?'(コワーキングは「対象制限なし」のみ)':'');
     if(key===lastKey&&!force) return;
     lastKey=key;
-    list.innerHTML=fs.length?fs.map(card).join(''):`<p class="hint">この範囲に${state.free&&state.cat==='cowork'?'「誰でも使える」':''}施設はありません。地図を広げるか、上のボタンで地域を選んでください。</p>`;
+    list.innerHTML=fs.length?fs.map(card).join(''):`<p class="hint">この範囲に${state.free&&state.cat==='cowork'?'「対象制限なし」の':''}施設はありません。地図を広げるか、上のボタンで地域を選んでください。</p>`;
   }
   map.on('moveend',()=>render());
   syncMarkers();
