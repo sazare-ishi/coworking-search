@@ -370,7 +370,7 @@ footer p{margin:6px 0}
       <dl>${[[f.cat==='library'?'PC席':'作業場所',f.space],...(f.cat==='library'?[['料金',f.price],['利用条件',f.conditions]]:[['会員登録',regOf(f)],['料金',f.price],['対象者',targetOf(f)],['ドロップイン',f.oneTime],...(condTypes(f)?[['条件タイプ',condTypes(f)]]:[]),['補足',f.conditions]]),['開館',f.hours],['休館',f.closed],['住所',f.address],...(f.cat==='library'?[]:[['併設',f.extras]]),['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
       <div class="links">
         ${f.officialUrl?`<a class="official" href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイト</a>`:''}
-        ${f.sourceUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">情報の出典</a>`:''}
+        ${f.sourceUrl&&f.sourceUrl!==f.officialUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">${/chisou\.go\.jp/.test(f.sourceUrl)?'国の一覧(内閣府)':/\.pdf(\?|$)/i.test(f.sourceUrl)?'出典(PDF)':'情報の出典'}</a>`:''}
         <a class="${needsCheck(f)?'check':''}" href="${gsearch(f.name+' '+f.city)}" target="_blank" rel="noopener">Googleで確認</a>
         <a href="${gmaps(placeQuery(f))}" target="_blank" rel="noopener">地図</a>
         <a href="https://github.com/sazare-ishi/coworking-search/issues/new?title=${encodeURIComponent('【施設情報】'+f.name)}&body=${encodeURIComponent('施設名:'+f.name+'\n内容(訂正/最新情報/削除):\n確認できるページ(URL):')}" target="_blank" rel="noopener">情報提供</a>
