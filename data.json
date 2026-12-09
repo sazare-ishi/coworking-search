@@ -11656,7 +11656,21 @@
      "desc": "傾斜地で作られる果物。観光果樹園もある",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2005年1月1日に旧内子町・五十崎町・小田町の3町が合併して誕生しました。江戸後期から明治にかけて製蠟業で栄えた町並みが今も残り、和紙づくりの歴史も古い町です。",
+    "sources": [
+     {
+      "name": "内子町「町の概要」",
+      "url": "https://www.town.uchiko.ehime.jp/site/matinogaiyou/"
+     },
+     {
+      "name": "内子町「内子のこと」",
+      "url": "https://www.town.uchiko.ehime.jp/site/ijyu/uchikonokoto.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "愛媛県",
@@ -11678,7 +11692,21 @@
      "desc": "里芋を鍋で煮る、秋の風物詩",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年9月1日に大洲町など10町村が合併して市制を施行しました。2005年1月11日に長浜町・肱川町・河辺村と合併し、現在の大洲市になりました。",
+    "sources": [
+     {
+      "name": "大洲市「歴史的風致形成の背景」",
+      "url": "https://www.city.ozu.ehime.jp/uploaded/attachment/47034.pdf"
+     },
+     {
+      "name": "大洲市「大洲市の都市計画」",
+      "url": "https://www.city.ozu.ehime.jp/uploaded/life/60969_346660_misc.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "愛媛県",
@@ -11750,7 +11778,21 @@
      "desc": "小魚を丸ごとすり身にして揚げた練り物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1615年に伊達秀宗が入封して以来、伊達家の城下町として栄えました。1921年8月に宇和島町と八幡村が合併して市制を施行し、2005年8月1日に吉田町・三間町・津島町と合併しました。",
+    "sources": [
+     {
+      "name": "宇和島市「市の概要」",
+      "url": "https://www.city.uwajima.ehime.jp/soshiki/1/soumu133.html"
+     },
+     {
+      "name": "宇和島市「都市の現況整理」",
+      "url": "https://www.city.uwajima.ehime.jp/uploaded/attachment/40523.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "愛媛県",
@@ -11762,7 +11804,21 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-288.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1691年の別子銅山の開坑で栄えました。1937年11月3日に新居浜町・金子村・高津村が合併して市制を施行し（全国146番目）、1953〜59年に周辺町村を編入、2003年4月に別子山村と合併しました。",
+    "sources": [
+     {
+      "name": "新居浜市「沿革」",
+      "url": "https://www.city.niihama.lg.jp/site/niihama/enkaku.html"
+     },
+     {
+      "name": "新居浜市「新居浜市の概要」",
+      "url": "https://www.city.niihama.lg.jp/site/niihama/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "高知県",
@@ -11781,7 +11837,21 @@
      "desc": "町の酪農で生産される牛乳",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1955年に森村・地蔵寺村・田井村が合併して土佐村となり、1961年に本山町の一部を編入、1970年4月1日に町制を施行しました。平成の大合併では住民投票で単独の町を選びました。",
+    "sources": [
+     {
+      "name": "土佐町「土佐町の概要」",
+      "url": "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=419"
+     },
+     {
+      "name": "土佐町「過疎地域持続的発展計画書」",
+      "url": "https://www.town.tosa.kochi.jp/download/?fid=2064&id=171&t=LD"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "高知県",
@@ -11799,7 +11869,21 @@
      "desc": "日本有数の生産量の農産物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2006年3月20日に高岡郡の窪川町と、幡多郡の大正町・十和村の2町1村が、郡を越えて合併して誕生しました。四万十川の中流域に広がる、県内で最も広い町です。",
+    "sources": [
+     {
+      "name": "四万十町「地勢・概要」",
+      "url": "https://www.town.shimanto.lg.jp/info/outline.php"
+     },
+     {
+      "name": "四万十町「第1次総合振興計画」",
+      "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=1417"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "佐賀県",
@@ -11818,7 +11902,21 @@
      "desc": "ご飯に野菜と焼いた肉をのせ、マヨネーズなどをかけた料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1889年4月1日に市制を施行しました。2005年10月1日に諸富町・大和町・富士町・三瀬村と対等合併し、2007年10月1日に川副町・東与賀町・久保田町を編入して現在の市域になりました。",
+    "sources": [
+     {
+      "name": "佐賀市「市の概要」",
+      "url": "https://www.city.saga.lg.jp/shisei/sagashioshiru/1/4396.html"
+     },
+     {
+      "name": "佐賀市「土地・気象(合併の経緯)」",
+      "url": "https://www.city.saga.lg.jp/material/files/group/14/p1icl3dl0f1p3nm9u1uar1fof1mmf5.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長崎県",
@@ -11844,7 +11942,21 @@
      "desc": "白玉を甘い蜜にからめた冷たいお菓子",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1618年に松倉重政が島原城を築いて城下町が始まりました。1940年4月に島原町・杉谷村・安中村が合併して県内3番目の市となり、2006年1月1日に有明町と合併しました。",
+    "sources": [
+     {
+      "name": "島原市「市の概要」",
+      "url": "https://www.city.shimabara.lg.jp/page2772.html"
+     },
+     {
+      "name": "島原市「市町村建設計画」",
+      "url": "https://www.city.shimabara.lg.jp/page487.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長崎県",
@@ -11868,7 +11980,21 @@
      "desc": "壱岐島で育てられる和牛",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年3月1日に郷ノ浦町・勝本町・芦辺町・石田町の4町が合併して誕生しました。弥生時代から海上交通の要衝で、魏志倭人伝にも登場する「歴史の島」です。",
+    "sources": [
+     {
+      "name": "壱岐市「壱岐市の紹介」",
+      "url": "https://www.city.iki.nagasaki.jp/soshiki/somuka/soumuhan/shokai/index.html"
+     },
+     {
+      "name": "壱岐市「行政区のあゆみ」",
+      "url": "https://www.city.iki.nagasaki.jp/soshiki/somuka/soumuhan/shokai/3668.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長崎県",
