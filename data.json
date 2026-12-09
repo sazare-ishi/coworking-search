@@ -11330,7 +11330,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2005年3月1日に旧美馬郡の脇町・美馬町・穴吹町の3町と木屋平村が合併して誕生しました。藍の集散地として栄えた脇町には、うだつの町並みが残っています。",
+    "sources": [
+     {
+      "name": "美馬市「市の概要」",
+      "url": "https://www.city.mima.lg.jp/gyosei/docs/shinogaiyou.html"
+     },
+     {
+      "name": "美馬市「市勢要覧」",
+      "url": "https://www.city.mima.lg.jp/gyosei/docs/2312163.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "徳島県",
@@ -11344,7 +11358,17 @@
      "desc": "香りのよい柑橘。料理にしぼって使う",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1889年の町村制で生まれた阿野村・下分上山村と、神領村・鬼籠野村・上分上山村の5村が、1955年に合併して神山町になりました。古くは「粟生の里」と呼ばれた土地です。",
+    "sources": [
+     {
+      "name": "神山町「位置・地勢、歴史・沿革について」",
+      "url": "https://www.town.kamiyama.lg.jp/docs/2025111200062/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "徳島県",
@@ -11352,7 +11376,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2006年3月1日に三好町と三加茂町が合併して誕生しました。三好町は1955年に昼間町と足代村が、三加茂町は1959年に加茂町と三庄村が、それぞれ合併してできた町です。",
+    "sources": [
+     {
+      "name": "東みよし町「東みよし町の概要」",
+      "url": "https://www.town.higashimiyoshi.lg.jp/docs/988.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "徳島県",
@@ -11360,7 +11394,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2004年10月1日に麻植郡の鴨島町・川島町・山川町・美郷村の3町1村が合併して誕生しました。吉野川の中流域南岸に位置し、美郷のホタルは国の天然記念物です。",
+    "sources": [
+     {
+      "name": "吉野川市「市制20周年記念サイト」",
+      "url": "https://www.city.yoshinogawa.lg.jp/docs/2024032600050/"
+     },
+     {
+      "name": "吉野川市「市勢要覧」",
+      "url": "https://www.city.yoshinogawa.lg.jp/docs/2010101200023/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "香川県",
@@ -11387,7 +11435,21 @@
      "desc": "コシのある麺。釜揚げや冷やしなどいろいろな食べ方",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1890年2月15日に市制を施行し、全国で40番目の市になりました。1956年に周辺15町村、1966年に山田町を編入し、2005年に塩江町、2006年に牟礼・庵治・香川・香南・国分寺の5町と合併しました。",
+    "sources": [
+     {
+      "name": "高松市「高松市の都市計画」",
+      "url": "https://www.city.takamatsu.kagawa.jp/jigyosha/toshikeikaku/yoto/toshikeikaku.files/sassi.pdf"
+     },
+     {
+      "name": "高松市「市町合併」",
+      "url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/shinotorikumi/keikaku/gappei/index.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "香川県",
@@ -11427,7 +11489,17 @@
      "desc": "オイルやスイーツなどに使われる",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2006年3月21日に内海町と池田町が合併して誕生しました。内海町は1951年に5町村、池田町は1954年に3町村が合併してできた町で、江戸時代は幕府の天領でした。",
+    "sources": [
+     {
+      "name": "小豆島町「小豆島町の概要」",
+      "url": "https://www.town.shodoshima.lg.jp/gyousei/kakuka/kikakuzaisei/4/498.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "愛媛県",
@@ -11469,7 +11541,21 @@
      "desc": "焼豚と目玉焼きをご飯にのせたもの",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1600年に藤堂高虎が今治城と城下町を築きました。1920年2月11日に今治町と日吉村が合併して市制を施行し、2005年1月16日に12市町村が新設合併して現在の今治市になりました。",
+    "sources": [
+     {
+      "name": "今治市「今治市の概要」",
+      "url": "https://www.city.imabari.ehime.jp/profile/profile.html"
+     },
+     {
+      "name": "今治市「今治の地勢」",
+      "url": "https://www.city.imabari.ehime.jp/kaiji/chisei/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "愛媛県",
@@ -11542,7 +11628,21 @@
      "desc": "東温市の特産のかぼちゃ",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年9月21日に重信町と川内町が合併して誕生しました。松山平野の東部にあり、重信川の流域に広がる農業地帯として発展してきました。",
+    "sources": [
+     {
+      "name": "東温市「市の20年のあゆみ」",
+      "url": "https://www.city.toon.ehime.jp/site/20th/23790.html"
+     },
+     {
+      "name": "東温市「人口ビジョン」",
+      "url": "https://www.city.toon.ehime.jp/uploaded/life/22565_57933_misc.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "愛媛県",
