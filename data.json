@@ -9513,7 +9513,21 @@
      "desc": "棡原地区で昔食べられていた食事を、定食にしたもの",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "昭和30年に8町村が合併して上野原町が誕生し、平成17年2月13日に上野原町と秋山村が対等合併して上野原市となりました。山梨県の最東部で、首都圏中心部から60〜70km圏にあります。",
+    "sources": [
+     {
+      "name": "上野原市「上野原市の紹介」",
+      "url": "https://www.city.uenohara.yamanashi.jp/site/profile/"
+     },
+     {
+      "name": "上野原市「合併の経過」",
+      "url": "https://www.city.uenohara.yamanashi.jp/gyosei/docs/gappei-keika.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山梨県",
@@ -9532,7 +9546,21 @@
      "desc": "村で栽培されてきたわさび",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "戦国期には黒川金山の採掘で栄え、江戸時代は大菩薩峠を越える甲州裏街道の宿場でした。昭和32年の小河内ダム完成で東京方面との往来が便利になり、多摩川源流の山村です。",
+    "sources": [
+     {
+      "name": "丹波山村「地理と歴史」",
+      "url": "https://www.vill.tabayama.yamanashi.jp/syoukai/chiri.html"
+     },
+     {
+      "name": "丹波山村「過疎地域持続的発展計画」",
+      "url": "https://www.vill.tabayama.yamanashi.jp/gyousei/files/kasotiikijizoku.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山梨県",
