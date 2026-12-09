@@ -9661,7 +9661,17 @@
      "desc": "つぶしたご飯に味噌ダレをぬって焼いたもの",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1956年9月30日に会地・伍和・智里の3村が合併して阿智村が発足しました。2006年1月1日に浪合村、2009年3月31日に清内路村と合併し、現在の阿智村になりました。名前は古代の東山道の阿智駅にちなみます。",
+    "sources": [
+     {
+      "name": "阿智村「阿智村の概要」",
+      "url": "https://www.vill.achi.lg.jp/soshiki/2/2009-06-post-51.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -9691,7 +9701,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "江戸時代は「洗馬の郷」に属し、1874年に古見・針尾・小野沢・西洗馬の4か村が合併して山本村になりました。1889年5月1日の市町村制施行で再び合併し、朝日村となりました。",
+    "sources": [
+     {
+      "name": "朝日村「村の概要」",
+      "url": "https://www.vill.asahi.nagano.jp/official/soshikikarasagasu/kikakuzaisei/kikakutanto/8/351.html"
+     },
+     {
+      "name": "朝日村「朝日村のプロフィール」",
+      "url": "https://www.vill.asahi.nagano.jp/official/soshikikarasagasu/somuka/somutanto/9/350.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -9735,7 +9759,21 @@
      "desc": "食用の炭を使った、見た目が真っ黒なメニュー",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1875年2月18日に久保村・大泉村・北殿村・南殿村・田畑村・神子柴村の6村が合併して誕生しました。箕輪郷の南に位置することが村名の由来で、以来合併せずに現在に至ります。",
+    "sources": [
+     {
+      "name": "南箕輪村「私たちの村」",
+      "url": "https://www.vill.minamiminowa.lg.jp/soshiki/soumu/watasitatinomura.html"
+     },
+     {
+      "name": "南箕輪村「2025年、南箕輪村は150歳！」",
+      "url": "https://www.vill.minamiminowa.lg.jp/site/150th-anniv/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "岐阜県",
@@ -10000,7 +10038,21 @@
      "checked": "2026-12-07",
      "desc": "魚のすり身で作る黒っぽいはんぺん。静岡おでんの定番の具"
     }
-   ]
+   ],
+   "history": {
+    "text": "1951年3月1日に県内12番目の市として市制を施行しました。1953年から1957年にかけて周辺の町村を編入し、2008年11月1日に大井川町を編入して現在の焼津市になりました。遠洋漁業の基地として知られます。",
+    "sources": [
+     {
+      "name": "焼津市「市制75周年 特集ページ」",
+      "url": "https://www.city.yaizu.lg.jp/city-info/koho-miryoku/miryoku/75th/index.html"
+     },
+     {
+      "name": "焼津市議会「令和8年度 焼津市議会概要」",
+      "url": "https://www.city.yaizu.lg.jp/documents/8194/20260501104115.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "静岡県",
@@ -10016,7 +10068,21 @@
      "checked": "2026-12-07",
      "desc": "朝に食べるラーメン"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年3月31日に藤枝町・青島町・葉梨村・高洲村・大洲村・稲葉村の2町4村が合併して市制を施行し、県内14番目の市になりました。1955年に瀬戸谷村、1957年に広幡村の一部を編入し、2009年1月1日に岡部町と合併しました。",
+    "sources": [
+     {
+      "name": "藤枝市「昭和29年～昭和39年」",
+      "url": "https://www.city.fujieda.shizuoka.jp/soshiki/kikakuzaisei/koho/gyomu/4/1445916657014.html"
+     },
+     {
+      "name": "藤枝市「市勢要覧2026 藤枝の歴史」",
+      "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/1/shiseiyouran2026-20-21.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "静岡県",
@@ -10039,7 +10105,21 @@
      "checked": "2026-12-07",
      "desc": "うなぎのかば焼きやうな重"
     }
-   ]
+   ],
+   "history": {
+    "text": "奈良時代に伊豆の国府が置かれ、江戸時代は東海道の宿場として栄えました。1941年4月29日に三島町と錦田村が合併して市制を施行し、1954年に中郷村を編入して現在の市域になりました。",
+    "sources": [
+     {
+      "name": "三島市「市制施行70周年② 三島町と錦田村から三島市へ」",
+      "url": "https://www.city.mishima.shizuoka.jp/ipn017322.html"
+     },
+     {
+      "name": "三島市「現在の三島市域の成立」",
+      "url": "https://www.city.mishima.shizuoka.jp/ipn056781.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "三重県",
@@ -10095,7 +10175,21 @@
      "desc": "漁師の手でこねた、魚の漬けをのせた寿司",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年10月1日に旧志摩郡の浜島町・大王町・志摩町・阿児町・磯部町の5町が合併して誕生しました。古くは万葉集で御食国と詠まれた志摩国にあたり、海の幸の産地として知られます。",
+    "sources": [
+     {
+      "name": "志摩市「志摩市誕生20周年記念式典」",
+      "url": "https://www.city.shima.mie.jp/kakuka/seisakusuishin/kouhoukoutyouka/topics/reiwa6_1/7075.html"
+     },
+     {
+      "name": "志摩市「SDGs未来都市計画」",
+      "url": "https://www.city.shima.mie.jp/material/files/group/25/sdgsplan1.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "滋賀県",
@@ -10114,7 +10208,21 @@
      "desc": "野菜たっぷりのちゃんぽん",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は井伊家の彦根藩35万石の城下町として栄えました。1937年2月11日に彦根町と5村が合併して市制を施行し、その後8町村を編入して、1968年の稲枝町の合併で現在の市域になりました。",
+    "sources": [
+     {
+      "name": "彦根市「彦根市について」",
+      "url": "https://www.city.hikone.lg.jp/kakuka/somubu/7/4/2/4061.html"
+     },
+     {
+      "name": "彦根市「市制施行について」",
+      "url": "https://www.city.hikone.lg.jp/kakuka/somubu/7/4/19021.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "滋賀県",
@@ -10157,7 +10265,21 @@
      "desc": "甲賀市土山町で作られる緑茶",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年10月1日に旧甲賀郡の水口町・土山町・甲賀町・甲南町・信楽町の5町が合併して誕生しました。古代には聖武天皇が紫香楽宮を造り、中世は甲賀武士、江戸時代は東海道の宿場として栄えました。",
+    "sources": [
+     {
+      "name": "甲賀市「市制施行20周年記念事業」",
+      "url": "https://www.city.koka.lg.jp/23445.htm"
+     },
+     {
+      "name": "甲賀市「甲賀市の概要」",
+      "url": "https://www.city.koka.lg.jp/secure/25491/chiikikeikaku-1syou.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "滋賀県",
@@ -10171,7 +10293,21 @@
      "desc": "滋賀県で育てられた黒毛和牛",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1955年4月29日に苗村と鏡山村が合併して竜王町が発足しました。町名は雪野山と鏡山に竜神が祀られ「竜王山」と呼ばれたことに由来し、近江牛発祥の地としても知られます。",
+    "sources": [
+     {
+      "name": "竜王町「竜王町バイオマス産業都市構想(概要)」",
+      "url": "https://www.town.ryuoh.shiga.jp/biomass/top/gaiyou.pdf"
+     },
+     {
+      "name": "竜王町「町制施行70周年記念事業」",
+      "url": "https://www.town.ryuoh.shiga.jp/machi/70th_anniversary/70th_anniversary.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "奈良県",
