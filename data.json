@@ -7590,7 +7590,21 @@
      "desc": "笹の葉の形をした焼きかまぼこ",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1600年代はじめに伊達政宗が築いた城下町が始まりで、1889年に市制を施行して仙台市が誕生しました。何度かの編入で市域を広げ、1989年に政令指定都市になっています。",
+    "sources": [
+     {
+      "name": "仙台市「仙台市のあゆみ」",
+      "url": "https://www.city.sendai.jp/sesakukoho/shise/gaiyo/profile/ayumi.html"
+     },
+     {
+      "name": "仙台市「仙台市の基本」",
+      "url": "https://www.city.sendai.jp/sesakukoho/shise/koho/koho/kurashinoguide/documents/4_sendaisinokihon.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮城県",
@@ -7796,7 +7810,21 @@
      "desc": "甘辛いタレで焼いた豚肉をご飯にのせた丼",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1883年に、静岡県出身の依田勉三たちの民間開拓団「晩成社」が入植して開拓が始まりました。1933年に市制を施行し、1957年に周辺の村と合併して今の市域になりました。",
+    "sources": [
+     {
+      "name": "帯広市「振り返る帯広」",
+      "url": "https://www.city.obihiro.hokkaido.jp/shisei/gaiyo/furikaeru/1001414.html"
+     },
+     {
+      "name": "帯広市「帯広市の概況(沿革)」",
+      "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/476/04no1.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7810,7 +7838,21 @@
      "desc": "豚肉と玉ねぎを串に刺して焼き、からしをつけて食べる",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1872年に室蘭港が開かれ、札幌へ向かう道の開削も始まりました。1922年に市制を施行して室蘭市になり、港を中心にものづくりのまちとして発展しています。",
+    "sources": [
+     {
+      "name": "室蘭市「室蘭市のあらまし」",
+      "url": "https://www.city.muroran.lg.jp/content/?content=2019"
+     },
+     {
+      "name": "室蘭市「大正以前(室蘭市のあゆみ)」",
+      "url": "https://www.city.muroran.lg.jp/administration/?content=1990"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7879,7 +7921,21 @@
      "desc": "焼きや刺身など、ホタテを味わう",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1625年に弘前藩が港町づくりを始めたのが青森の起こりです。1898年に市制を施行し、2005年に浪岡町と合併して今の青森市になりました。",
+    "sources": [
+     {
+      "name": "青森市「青森市の歴史」",
+      "url": "https://www.city.aomori.aomori.jp/shisei/aomoricity-konnamchi/1005551/1005555.html"
+     },
+     {
+      "name": "青森市「合併のあゆみ」",
+      "url": "https://www.city.aomori.aomori.jp/shisei/aomoricity-konnamchi/1005458/1005463.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "青森県",
@@ -7893,7 +7949,17 @@
      "desc": "津軽の代表的な果物。スイーツや料理にも使われる",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1611年に津軽信枚が弘前城を築いて城下町が生まれました。1889年に市制を施行し、2006年に岩木町・相馬村と合併して今の市域になっています。",
+    "sources": [
+     {
+      "name": "弘前市「弘前市のあゆみ」",
+      "url": "https://www.city.hirosaki.aomori.jp/gaiyou/rekishi/rekisi-ayumi.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "岩手県",
@@ -8045,7 +8111,21 @@
      "desc": "夏に旬を迎える、福島の代表的な果物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "明治のはじめから養蚕や製糸で栄えた商業の町で、1907年に市制を施行して福島市になりました。その後、周辺の村や町を合併して市域を広げています。",
+    "sources": [
+     {
+      "name": "福島市「近・現代のふくしま」",
+      "url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/3/1/5/740.html"
+     },
+     {
+      "name": "福島市「福島市の概要」",
+      "url": "https://www.city.fukushima.fukushima.jp/material/files/group/38/6gaiyou1.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福島県",
@@ -8105,7 +8185,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1947年3月に、芝区・麻布区・赤坂区の3区が統合して誕生しました。名前は、東京港の発展を願ってつけられたものです。",
+    "sources": [
+     {
+      "name": "港区「港区の誕生」",
+      "url": "http://www.city.minato.tokyo.jp/soumu/kuse/gaiyo/shokai/tanjo.html"
+     },
+     {
+      "name": "港区「区名の由来」",
+      "url": "https://www.city.minato.tokyo.jp/soumu/kuse/gaiyo/shokai/yurai.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "東京都",
@@ -8119,7 +8213,21 @@
      "desc": "桜の葉で包んだ和菓子",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1947年3月15日に、南部の本所区と北部の向島区が一緒になって誕生しました。名前は、墨堤と隅田川から文字をとったものです。",
+    "sources": [
+     {
+      "name": "墨田区「近代すみだの歩み」",
+      "url": "https://www.city.sumida.lg.jp/sisetu_info/siryou/kyoudobunka/sonota/tenzi/h11/kindai_sumida_ayumi.html"
+     },
+     {
+      "name": "墨田区「「墨田区」の名称の由来」",
+      "url": "https://www.city.sumida.lg.jp/faq/kuseijoho/gyousei_zenpan/1460.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "東京都",
@@ -8155,7 +8263,17 @@
      "desc": "皮がパリッと焼けた、ひとくちサイズの餃子",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1947年3月15日に、大森区と蒲田区が合併して誕生しました。区名は、2つの区名から一文字ずつ取っています。",
+    "sources": [
+     {
+      "name": "大田区「大田区のプロフィール」",
+      "url": "https://www.city.ota.tokyo.jp/kuseijoho/info/oota_profile.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "東京都",
@@ -8169,7 +8287,21 @@
      "desc": "あさりを使った、ご飯ものの料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1947年3月に、深川区と城東区が合併して誕生しました。江戸時代の埋め立てと新田開発で広がった、川に囲まれた土地です。",
+    "sources": [
+     {
+      "name": "江東区「江東区のおいたち」",
+      "url": "https://www.city.koto.lg.jp/011501/kuse/profile/shokai/5362.html"
+     },
+     {
+      "name": "江東区「1947年 江東区誕生」",
+      "url": "https://www.city.koto.lg.jp/skoto/kotocity/tanjyo.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "東京都",
