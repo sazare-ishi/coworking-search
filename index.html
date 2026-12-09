@@ -189,7 +189,7 @@ footer p{margin:6px 0}
 <section class="op-box">
   <h3>施設を運営している方・情報をお持ちの方へ</h3>
   <p>掲載内容の訂正、料金や開館時間などの最新情報、掲載していない施設の情報提供、掲載の削除のご希望は、下のボタンからお知らせください。公式ページなど確認できる資料をもとに、内容を直します。</p>
-  <p><a class="btn-link" href="https://github.com/sazare-ishi/coworking-search/issues/new?title=%E3%80%90%E6%96%BD%E8%A8%AD%E6%83%85%E5%A0%B1%E3%80%91&body=%E6%96%BD%E8%A8%AD%E5%90%8D%EF%BC%9A%0A%E3%81%94%E7%94%A8%E4%BB%B6%EF%BC%88%E8%A8%82%E6%AD%A3%EF%BC%8F%E8%BF%BD%E5%8A%A0%EF%BC%8F%E5%89%8A%E9%99%A4%EF%BC%89%EF%BC%9A%0A%E5%86%85%E5%AE%B9%EF%BC%9A%0A%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%83%9A%E3%83%BC%E3%82%B8%EF%BC%88URL%EF%BC%89%EF%BC%9A" target="_blank" rel="noopener">情報を送る(GitHubが開きます)</a></p>
+  <p><a class="btn-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfihK9DMHUyzn_-38ZY4ISdpJOIzAzdnzRXZ7rHwkTI8_rdeQ/viewform" target="_blank" rel="noopener">情報を送る(フォームが開きます)</a></p>
 </section>
 <footer>
   <p>運営:50sPLUS合同会社。このサイトは、同社が公開情報をもとに作成・運営している非公式のサイトで、掲載している施設とは関係がありません。内容の誤りや、掲載内容の訂正は、各カードの「訂正・情報提供」からご連絡ください。</p>
@@ -209,9 +209,9 @@ footer p{margin:6px 0}
   const gmaps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
   // 施設から目的地までの経路(Googleマップが今の道路状況で所要時間を出す)
   const gdir=(from,to,mode)=>'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(from)+'&destination='+encodeURIComponent(to)+'&travelmode='+mode;
-  // 連絡フォーム(Googleフォーム)のURL。作成したらここに入れる。空の間は従来のGitHub投稿画面を使う
-  const REPORT_FORM_URL='';
-  const reportUrl=f=>REPORT_FORM_URL?REPORT_FORM_URL+(REPORT_FORM_URL.includes('?')?'&':'?')+'usp=pp_url':'https://github.com/sazare-ishi/coworking-search/issues/new?title='+encodeURIComponent('【施設情報】'+f.name)+'&body='+encodeURIComponent('施設名:'+f.name+'\n内容(訂正/最新情報/削除):\n確認できるページ(URL):');
+  // 連絡フォーム(Googleフォーム、50sPLUS合同会社のDriveアカウントで作成)のURL
+  const REPORT_FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSfihK9DMHUyzn_-38ZY4ISdpJOIzAzdnzRXZ7rHwkTI8_rdeQ/viewform';
+  const reportUrl=f=>REPORT_FORM_URL+'?usp=pp_url&entry.518960604='+encodeURIComponent(f.name);
   const gsearch=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
   const officialSearch=f=>{const nm=f.name.replace(/[（(][^）)]*[）)]/g,' ').replace(/\s+/g,' ').trim();let host='';try{host=new URL(f.officialUrl).hostname.replace(/^www\./,'')}catch(e){}return gsearch(host?`site:${host} ${nm}`:`${nm} ${f.city} 公式サイト`);};
   // お店さがし用: 番地・ビル名を外して「都県+市区町村+町名」まで(番地まで入れるとビル1件に飛ぶため)
