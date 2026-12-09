@@ -11029,7 +11029,17 @@
      "desc": "山間の地域で祝い事に食べられてきた、サメの刺身",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2005年3月31日に庄原市と比婆郡の西城・東城・口和・高野・比和の5町、甲奴郡の総領町の1市6町が新設合併して誕生しました。旧庄原市は1954年に1町6村が合併して発足しています。",
+    "sources": [
+     {
+      "name": "庄原市「庄原市の沿革」",
+      "url": "https://www.city.shobara.hiroshima.jp/main/government/profile/post_447.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
@@ -11037,7 +11047,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2004年3月1日に高田郡の吉田・八千代・美土里・高宮・甲田・向原の6町が合併し、県内14番目の市として誕生しました。戦国大名の毛利氏が勢力を伸ばした土地です。",
+    "sources": [
+     {
+      "name": "安芸高田市「安芸高田市のあゆみ」",
+      "url": "https://www.akitakata.jp/ja/hakubutsukan/assets/history/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
@@ -11068,7 +11088,21 @@
      "desc": "三原の海で獲れるタコを使った料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1936年11月に三原町・糸崎町など2町4村が合併して市制を施行しました。2005年3月22日に本郷町・久井町・大和町と合併し、現在の三原市になりました。",
+    "sources": [
+     {
+      "name": "三原市「三原市の概要」",
+      "url": "https://www.city.mihara.hiroshima.jp/soshiki/4/gaiyo1.html"
+     },
+     {
+      "name": "三原市「中心市街地活性化基本計画」",
+      "url": "https://www.city.mihara.hiroshima.jp/uploaded/attachment/29637.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
@@ -11088,7 +11122,17 @@
      "desc": "冬に旬を迎える、瀬戸内の海の幸",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年11月1日に江田島町・能美町・沖美町・大柿町の4町が新設合併して市制へ移行しました。広島湾に浮かぶ江田島と能美島などからなる島の市です。",
+    "sources": [
+     {
+      "name": "江田島市「概況」",
+      "url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/719"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
@@ -11114,7 +11158,17 @@
      "desc": "町が栽培に力を入れる果物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2003年4月1日に大崎町・東野町・木江町の3町が合併して誕生しました。県内では「平成の新設合併第1号」にあたります。瀬戸内海の芸予諸島に浮かぶ島の町です。",
+    "sources": [
+     {
+      "name": "大崎上島町「大崎上島町の概要」",
+      "url": "https://www.town.osakikamijima.hiroshima.jp/soshiki/somu/2/2/950.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
@@ -11177,7 +11231,21 @@
      "desc": "厚南地区で盛んに作られる野菜",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1921年11月1日に宇部村が町制を経ずに市制を施行し、県内2番目の市になりました。石炭産業で発展し、周辺の村を編入しながら、2004年11月1日に楠町と合併しました。",
+    "sources": [
+     {
+      "name": "宇部市「市域の移り変わり」",
+      "url": "https://www.city.ube.yamaguchi.jp/shisei/shoukai/1006661.html"
+     },
+     {
+      "name": "宇部市「宇部の歴史」",
+      "url": "https://www.city.ube.yamaguchi.jp/kyouyou/rekishi/uberekishi/1003974.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山口県",
@@ -11211,7 +11279,17 @@
      "desc": "むつみ地区で多く作られる野菜",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1604年に毛利輝元が居城を萩に移して城下町を築き、以後260年余り毛利家の城下町として栄えました。2005年3月6日に1市2町4村が合併して現在の萩市になりました。",
+    "sources": [
+     {
+      "name": "萩市「萩市の概要（歴史）」",
+      "url": "https://www.city.hagi.lg.jp/soshiki/100/2799.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山口県",
@@ -11230,7 +11308,21 @@
      "desc": "具材を重ねて押した寿司",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1940年に岩国町など5町村が合併して市制を施行し、1955年に周辺7村を編入しました。2006年3月20日に由宇・玖珂・周東・錦・美川・美和の6町と本郷村が合併し、現在の市域になりました。",
+    "sources": [
+     {
+      "name": "岩国市「せんごからげんざいのようす」",
+      "url": "https://www.city.iwakuni.lg.jp/soshiki/2/1091.html"
+     },
+     {
+      "name": "岩国市「土地(市域の変遷)」",
+      "url": "https://www.city.iwakuni.lg.jp/uploaded/attachment/35118.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "徳島県",
