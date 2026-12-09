@@ -6587,6 +6587,33 @@
    "lat": 37.967945,
    "lng": 139.677475,
    "approxPin": true
+  },
+  {
+   "name": "東京都立中央図書館",
+   "pref": "東京都",
+   "city": "港区",
+   "muni": "港区",
+   "space": "1〜4階の全閲覧席と、5階の調査研究ルーム・交流ルームで持ち込みパソコンが使える。電源席は約300席(電源のない席は約600席)",
+   "conditions": "5階の閲覧室(約80席)はパソコン・電卓などの電子機器が使えない。キーボードの操作音やイヤホンの音漏れに配慮する。座席は一人一席。利用目的の制限は書かれていない",
+   "address": "東京都港区南麻布5-7-13",
+   "operator": "公的:東京都(都立図書館)",
+   "status": "公式で確認",
+   "note": "電源席数は階ごとに案内あり(2階28席・3階80席など)。休館日は月ごとのカレンダーで案内。ピンはおおよその位置",
+   "officialUrl": "https://www.library.metro.tokyo.lg.jp/guide/central_library/",
+   "sourceUrl": "https://www.library.metro.tokyo.lg.jp/guide/central_library/internet/",
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "hours": "月〜金 10:00〜21:00/土日祝 10:00〜17:30(特別文庫室は10:00〜17:30)",
+   "closed": "要確認(月ごとのカレンダーで案内)",
+   "checked": "2026-12-09",
+   "cat": "library",
+   "approxPin": true,
+   "lat": 35.6483,
+   "lng": 139.7245,
+   "power": "あり(電源席・約300席)",
+   "wifi": "あり(TOKYO FREE Wi-Fi)",
+   "id": "f299"
   }
  ],
  "municipalities": [
