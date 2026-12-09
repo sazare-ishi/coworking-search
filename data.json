@@ -10326,7 +10326,17 @@
      "desc": "お菓子や料理に使う、とろみのあるでんぷん",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1956年5月3日に旧吉野町・上市町・中荘村・中龍門村・国樔村・龍門村の2町4村が合併して現在の吉野町になりました。吉野山の桜で全国的に知られ、吉野杉・檜の産地でもあります。",
+    "sources": [
+     {
+      "name": "吉野町「吉野町について」",
+      "url": "https://www.town.yoshino.nara.jp/soshiki/tyoutyoukoushitsu/yoshinochonogaiyo/36.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "奈良県",
@@ -10334,7 +10344,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1958年3月1日に小川村・四郷村・高見村の3村が合併して東吉野村が発足しました。幕末に天誅組が最期を迎えた地で、吉野林業の中心地としても知られます。",
+    "sources": [
+     {
+      "name": "東吉野村「東吉野村のあゆみ」",
+      "url": "http://www.vill.higashiyoshino.nara.jp/life/%E6%9D%B1%E5%90%89%E9%87%8E%E6%9D%91%E3%81%AE%E3%81%82%E3%82%86%E3%81%BF/"
+     },
+     {
+      "name": "東吉野村「歴史を訪ねる」",
+      "url": "https://vill.higashiyoshino.nara.jp/tourism/village/75"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "奈良県",
@@ -10342,7 +10366,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "北山郷は古くは上組と下組に分かれ、1889年の市町村制施行で下組が下北山村になりました。以来一度も合併・分離をしておらず、修験道の大峯奥駈道が通る山村です。",
+    "sources": [
+     {
+      "name": "下北山村「歴史」",
+      "url": "https://www.vill.shimokitayama.nara.jp/about/about5.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "和歌山県",
@@ -10360,7 +10394,21 @@
      "desc": "豚骨醤油のスープ。地元では「中華そば」とも呼ぶ",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は徳川御三家の紀州藩55万5千石の城下町として栄えました。1889年4月1日に市制を施行し、1959年に海草郡紀伊村を編入して現在の市域になりました。",
+    "sources": [
+     {
+      "name": "和歌山市「市政概要 令和8年度版」",
+      "url": "https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/021/219/SGR08.pdf"
+     },
+     {
+      "name": "和歌山市「和歌山市について」",
+      "url": "https://www.city.wakayama.wakayama.jp/shisei/wakayama/index.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "和歌山県",
@@ -10374,7 +10422,17 @@
      "desc": "秋に旬を迎える、橋本の果物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1955年1月1日に橋本町と岸上村・山田村・紀見村・隅田村・学文路村が合併して橋本市が発足しました。2006年3月1日に高野口町と合併し、現在の橋本市になりました。",
+    "sources": [
+     {
+      "name": "橋本市「沿革・面積」",
+      "url": "https://www.city.hashimoto.lg.jp/shisei/hashimotoshinitsuite/about_hasimoto/enkaku_menseki.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "和歌山県",
@@ -10394,7 +10452,21 @@
      "desc": "冬に旬を迎える、有田の果物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年9月に箕島町・宮原村・保田村・糸我村が合併して有田町となり、1956年5月1日に市制を施行しました。1962年8月に初島町と合併して現在の市域になりました。",
+    "sources": [
+     {
+      "name": "有田市「現況と課題」(都市計画)",
+      "url": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/004/617/toshikeikaku_genkyo_kadai_.pdf"
+     },
+     {
+      "name": "有田市「郷土資料館発行図録」",
+      "url": "https://www.city.arida.lg.jp/kurashi/sportsbunka/bunka/1000924/1003494.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "和歌山県",
@@ -10408,7 +10480,17 @@
      "desc": "豆腐を凍らせて乾燥させた、保存食",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "高野山は弘仁7年(816)に空海へ下賜されて開かれ、明治初年まで寺領でした。1928年に町制を施行して高野町となり、1958年に富貴村と合併して現在に至ります。",
+    "sources": [
+     {
+      "name": "高野町「高野町の概要」",
+      "url": "https://www.town.koya.wakayama.jp/town/profile/540.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "和歌山県",
@@ -10419,7 +10501,21 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-280.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1955年4月1日に広町・南広村・津木村の一町二村が合併して広川町が発足しました。町名は3町村を流れる広川にちなみ、古くは熊野参詣道の経由地として賑わいました。",
+    "sources": [
+     {
+      "name": "広川町「町の概要」",
+      "url": "https://www.town.hirogawa.wakayama.jp/hirogawa/gaiyou.html"
+     },
+     {
+      "name": "広川町「沿革」",
+      "url": "https://www.town.hirogawa.wakayama.jp/hirogawa/enkaku.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "和歌山県",
@@ -10468,7 +10564,17 @@
      "desc": "大島で古くから作られている柑橘",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "明治30年に串本村が町制を施行し、大正以降に周辺の村を編入しました。2005年4月1日に東牟婁郡の古座町と合併して現在の串本町になり、本州最南端の町として知られます。",
+    "sources": [
+     {
+      "name": "串本町「町の概要」",
+      "url": "https://www.town.kushimoto.wakayama.jp/gyosei/kushimoto-town/gaiyou.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "鳥取県",
@@ -10476,7 +10582,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "律令時代に伯耆国の国府が置かれた地で、江戸時代から木綿や稲扱千歯などの商いで栄えました。1953年10月1日に2町7村が合併して市制を施行し、2005年に関金町と合併しました。",
+    "sources": [
+     {
+      "name": "倉吉市「第11次倉吉市総合計画 基本構想」",
+      "url": "https://www.city.kurayoshi.lg.jp/secure/1838/11917.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "鳥取県",
@@ -10502,7 +10618,21 @@
      "desc": "冬に水揚げされるズワイガニのオス",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は鳥取藩池田家32万石の城下町でした。1889年10月1日に市制を施行し、2004年11月1日に周辺の6町2村を編入して、山陰で初めて人口20万人を超えました。",
+    "sources": [
+     {
+      "name": "鳥取市「鳥取市のなりたちとあゆみ」",
+      "url": "https://www.city.tottori.lg.jp/page/1105.html"
+     },
+     {
+      "name": "鳥取市「市勢要覧2025」",
+      "url": "https://www.city.tottori.lg.jp/uploaded/attachment/44588.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "鳥取県",
@@ -10524,7 +10654,21 @@
      "desc": "港で水揚げされた魚介をのせた丼",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年に境町と周辺の5町村が合併して境港町となり、1956年4月に境港市として市制を施行しました。江戸時代から北前船が寄港する港町で、1896年に貿易港に指定されました。",
+    "sources": [
+     {
+      "name": "境港市「境港市の概要」",
+      "url": "https://www.city.sakaiminato.lg.jp/index.php?view=1124"
+     },
+     {
+      "name": "境港市「第7次総合計画」",
+      "url": "https://www.city.sakaiminato.lg.jp/chiikishinkou/keikaku/sougoukeikaku.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "島根県",
