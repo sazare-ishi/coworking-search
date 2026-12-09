@@ -7323,7 +7323,21 @@
      "desc": "日本海で水揚げされるカニを使った料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は田辺藩の城下町で、1869年に舞鶴の名が生まれました。1938年に舞鶴市と東舞鶴市が別々に誕生し、1943年5月に合併して現在の舞鶴市になりました。1957年に加佐町を編入しています。",
+    "sources": [
+     {
+      "name": "舞鶴市「舞鶴市の変遷」",
+      "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000000038.html"
+     },
+     {
+      "name": "舞鶴市「第7次舞鶴市総合計画 基本構想・後期実行計画」",
+      "url": "https://www.city.maizuru.kyoto.jp/shisei/cmsfiles/contents/0000011/11407/7soukei_kouki_honpen.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "兵庫県",
@@ -7564,7 +7578,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1886年に晩成社が生花地区で牧畜を始め、その後に開拓が広がりました。1928年に広尾村から分かれて大樹村となり、1951年に町制を施行、1955年に旧大津村の西部を編入しました。",
+    "sources": [
+     {
+      "name": "大樹町「まちのあゆみ」",
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikakushokoka/2/3/1/493.html"
+     },
+     {
+      "name": "大樹町「第6期大樹町総合計画」",
+      "url": "https://www.town.taiki.hokkaido.jp/material/files/group/3/sogo_keikaku_kihon.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮城県",
@@ -7633,7 +7661,21 @@
      "desc": "秋に水揚げされるサンマの塩焼きなど",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1889年に女川浜など周辺の浜をまとめて女川村となり、1926年4月1日に町制を施行しました。2011年の東日本大震災では町の中心部が津波で大きな被害を受け、2026年に町制100周年を迎えます。",
+    "sources": [
+     {
+      "name": "女川町「町制施行100周年記念事業」",
+      "url": "https://www.town.onagawa.miyagi.jp/100th/"
+     },
+     {
+      "name": "女川町「令和8年度 女川町教育要覧」",
+      "url": "https://town.onagawa.miyagi.jp/pdf/kyoiku/r08_kyouiku_youran.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7866,7 +7908,21 @@
      "desc": "道内でも作付けの多い農産物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1884年に設村され、山口県・鳥取県などから士族277戸が入植して開拓が始まりました。1906年に町制、1943年に市制を施行し、2006年3月に北村・栗沢町と合併して現在の市域になりました。",
+    "sources": [
+     {
+      "name": "岩見沢市「岩見沢のおいたち」",
+      "url": "https://www.city.iwamizawa.hokkaido.jp/soshiki/shomuka/iwamizawashi_shokai/1/3876.html"
+     },
+     {
+      "name": "岩見沢市「岩見沢の誕生と成長」",
+      "url": "https://www.city.iwamizawa.hokkaido.jp/soshiki/hisho/sitte/ayumi/11032.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮城県",
@@ -7880,7 +7936,21 @@
      "desc": "富谷市の特産の果物。つみとり農園もある",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸初期の1620年に奥州街道の宿場「富谷宿」が開かれました。1889年に周辺の村と合併して富谷村、1963年に町制を施行し、2016年10月10日に富谷町単独で市制を施行して富谷市になりました。",
+    "sources": [
+     {
+      "name": "富谷市「あゆみ」",
+      "url": "https://www.tomiya-city.miyagi.jp/shisei/syoukai/ayumi.html"
+     },
+     {
+      "name": "富谷市「2016市制施行」",
+      "url": "https://www.tomiya-city.miyagi.jp/shisei/shiseiunei/shiseishiko/siseisekou.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮城県",
@@ -7902,7 +7972,21 @@
      "desc": "油を使わずに作る、短くて細い麺",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1602年に伊達政宗の重臣・片倉景綱が白石城を与えられ、以後260年余り片倉家の城下町として栄えました。1868年には、この白石城で奥羽越列藩同盟が結ばれています。",
+    "sources": [
+     {
+      "name": "白石市「白石市の歴史」",
+      "url": "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+     },
+     {
+      "name": "白石市「白石城」",
+      "url": "https://www.city.shiroishi.miyagi.jp/soshiki/17/918.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "青森県",
@@ -8014,7 +8098,21 @@
      "desc": "太めの麺と目玉焼きをのせた焼きそば",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1951年に周辺の村と合併して旧横手市が誕生しました。2005年10月1日に旧横手市と平鹿郡の8市町村が合併し、秋田県内で唯一の郡市一体の合併として今の横手市になりました。",
+    "sources": [
+     {
+      "name": "横手市「横手市のなりたち」",
+      "url": "https://www.city.yokote.lg.jp/shisei/1001173/1003698.html"
+     },
+     {
+      "name": "横手市「横手市歴史的風致維持向上計画」",
+      "url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/295/r8.3-1.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "秋田県",
@@ -8055,7 +8153,21 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-262.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1954年3月に本荘町と周辺の6村が合併して旧本荘市が誕生しました。2005年3月22日に本荘市と7町が合併し、由利本荘市になりました。",
+    "sources": [
+     {
+      "name": "由利本荘市「由利本荘市の統計 令和7年度版」",
+      "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/005/402/r7ver3.pdf"
+     },
+     {
+      "name": "由利本荘市「合併協定調印～政府官報告示」",
+      "url": "https://www.city.yurihonjo.lg.jp/1001506/1001562/1004674.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山形県",
