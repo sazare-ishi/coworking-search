@@ -7508,7 +7508,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1943年に、伊田町と後藤寺町が合併して市制を施行しました。筑豊炭田の中心として栄えたまちです。",
+    "sources": [
+     {
+      "name": "福岡県「平成の合併以前の状況」",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/life/654737_61464986_misc.pdf"
+     },
+     {
+      "name": "福岡県「田川保健福祉事務所 業務概要」",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/life/782177_62590985_misc.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7532,7 +7546,17 @@
      "desc": "羊肉を焼いて食べる料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1922年に市制を施行し、1972年の冬季オリンピック札幌大会の年に政令指定都市になりました。",
+    "sources": [
+     {
+      "name": "北海道「北海道データブック あゆみ」",
+      "url": "https://www.pref.hokkaido.lg.jp/ss/tkk/databook/159998.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7614,7 +7638,21 @@
      "desc": "刺身や活造りなど、新鮮なイカを味わう",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1859年に横浜・長崎とともに国際貿易港として開港し、異国の文化が早くから入った港町です。2004年12月に近隣の4町村と合併して、今の市域になりました。",
+    "sources": [
+     {
+      "name": "北海道渡島総合振興局「渡島のまち」",
+      "url": "https://www.oshima.pref.hokkaido.lg.jp/gyosei/machi/index.html"
+     },
+     {
+      "name": "北海道「北海道データブック あゆみ」",
+      "url": "https://www.pref.hokkaido.lg.jp/ss/tkk/databook/2020/0101.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7633,7 +7671,21 @@
      "desc": "塩味で炒めた焼きそば",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1942年に野付牛町が市制を施行して北見市と改称しました。2006年3月に端野町・常呂町・留辺蘂町と合併し、道内で最も広い市のひとつになりました。",
+    "sources": [
+     {
+      "name": "北見市「北見市の概要」",
+      "url": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=5434"
+     },
+     {
+      "name": "北見市「北見市教育のあゆみ(旧北見市)」",
+      "url": "https://www.city.kitami.lg.jp/detail.php?content=2763"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7652,7 +7704,17 @@
      "desc": "目の前の炉で魚介や野菜を焼いて食べる",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1922年に市制を施行して釧路市が誕生しました。2005年10月に阿寒町・音別町と合併して、現在の市域になっています。",
+    "sources": [
+     {
+      "name": "釧路市「釧路市のあらまし」",
+      "url": "https://www.city.kushiro.lg.jp/shisei/gaiyou/1006797/1006798/1006799.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7660,7 +7722,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "登別町が1970年8月に市制を施行して登別市になりました。もとは幌別郡の村から始まり、温泉と鉱山の開発とともに発展しています。",
+    "sources": [
+     {
+      "name": "登別市「登別市について」",
+      "url": "https://www.city.noboribetsu.lg.jp/docs/2013012800108/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
