@@ -12042,7 +12042,21 @@
      "desc": "春雨と野菜をたっぷり入れたスープ",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1889年4月1日に市制を施行しました。2008年10月に富合町、2010年3月に城南町・植木町と合併し、2012年4月に全国20番目、九州3番目の政令指定都市へ移行しました。",
+    "sources": [
+     {
+      "name": "熊本市「熊本市のプロフィール」",
+      "url": "https://www.city.kumamoto.jp/kiji0031928/index.html"
+     },
+     {
+      "name": "熊本市「市町村合併にかかる合併協議項目＆新市基本計画」",
+      "url": "https://www.city.kumamoto.jp/kiji0031331/index.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "熊本県",
@@ -12065,7 +12079,21 @@
      "desc": "八代で作られる野菜",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1940年9月1日に八代町・太田郷町・植柳村・松高村が合体して市制を施行しました。2005年8月1日に坂本村・千丁町・鏡町・東陽村・泉村と合併し、現在の八代市になりました。",
+    "sources": [
+     {
+      "name": "八代市「市域の変遷・沿革」",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00323096/3_23096_up_s18szpsy.pdf"
+     },
+     {
+      "name": "八代市「市政のあらまし」",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji0031331/3_1331_4_7dcbi7vhynwovipbigcjfgfu.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "熊本県",
@@ -12073,7 +12101,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1954年4月に木山町・広安村・飯野村・福田村・津森村の5町村が合併して誕生しました。熊本市の東隣に位置し、2016年の熊本地震からの復興まちづくりを進めています。",
+    "sources": [
+     {
+      "name": "益城町「概要」",
+      "url": "https://www.town.mashiki.lg.jp/kiji0032000/index.html"
+     },
+     {
+      "name": "益城町「都市計画マスタープラン」",
+      "url": "https://www.town.mashiki.lg.jp/kiji0032207/3_2207_5622_up_sb3xe8mv.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "熊本県",
@@ -12094,7 +12136,21 @@
      "desc": "甘くて皮がむきやすい柑橘",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1955年1月に佐敷町・大野村・吉尾村が合併して葦北町となり、1970年11月に湯浦町と合併して芦北町に。2005年1月1日に田浦町と合併し、現在の芦北町が誕生しました。",
+    "sources": [
+     {
+      "name": "芦北町「第二次総合計画」",
+      "url": "https://www.town.ashikita.lg.jp/resource.php?e=60048e8d95c8e75af5e3f83b43f02ecce5d2851e37a61e6c071ac26c569dc98f7cd734810932ec82d3614f49145f3a93"
+     },
+     {
+      "name": "芦北町「過疎地域持続的発展計画」",
+      "url": "https://www.town.ashikita.lg.jp/resource.php?e=f521206617ce5c39d5e6e948e434f6357dc9fed8b7ed144377ee7e3b63aae5aa3dcca9518e313320d77df4dd016e71cd"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "熊本県",
@@ -12145,7 +12201,21 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-293.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2006年3月27日に本渡市・牛深市・有明町・御所浦町・倉岳町・栖本町・新和町・五和町・天草町・河浦町の2市8町が合併して誕生しました。",
+    "sources": [
+     {
+      "name": "天草市「天草市章」(例規集)",
+      "url": "http://www2.city.amakusa.kumamoto.jp/reiki/reiki_honbun/r351RG00000002.html"
+     },
+     {
+      "name": "天草市「天草市立保育所条例」(合併前の自治体名)",
+      "url": "http://www2.city.amakusa.kumamoto.jp/reiki/reiki_honbun/r351RG00000366.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "熊本県",
@@ -12192,7 +12262,21 @@
      "desc": "鶏肉の天ぷら。からしじょうゆなどで",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1911年4月に市制を施行しました。1963年3月に鶴崎市など6市町村が合併して新大分市が発足し、2005年1月1日に佐賀関町・野津原町と合併して現在の市域になりました。",
+    "sources": [
+     {
+      "name": "大分市「大分市のあらまし」",
+      "url": "https://www.city.oita.oita.jp/o029/shisejoho/annai/1269431035754.html"
+     },
+     {
+      "name": "大分市「市域の沿革 市政のあゆみ」",
+      "url": "https://www.city.oita.oita.jp/o029/shisejoho/annai/documents/shiseinoayumi.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "大分県",
@@ -12208,7 +12292,21 @@
      "desc": "温泉の蒸気で食材を蒸す料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1906年に浜脇町と別府町が合併して別府町となり、1924年4月1日に市制を施行しました。1935年9月に石垣村・朝日村・亀川町などを合併し、温泉観光都市の基盤が整いました。",
+    "sources": [
+     {
+      "name": "別府市「別府市の概要」",
+      "url": "https://www.city.beppu.oita.jp/doc/sisei/sinogaiyou/gaiyou.pdf"
+     },
+     {
+      "name": "別府市「観光動態要覧(別府市の変遷)」",
+      "url": "https://www.city.beppu.oita.jp/doc/sangyou/kankou/toukei_r05toukei.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "大分県",
@@ -12216,7 +12314,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "岡藩の城下町として栄えました。1954年3月に2町8村が合併して市制を施行し、2005年4月1日に荻町・久住町・直入町と合併して現在の竹田市が誕生しました。",
+    "sources": [
+     {
+      "name": "竹田市「竹田市の紹介」",
+      "url": "https://www.city.taketa.oita.jp/shisei_machizukuri/taketashinogaiyo/337.html"
+     },
+     {
+      "name": "竹田市「竹田地域の沿革」",
+      "url": "https://www.city.taketa.oita.jp/shisei_machizukuri/taketashinogaiyo/1/342.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "大分県",
@@ -12237,7 +12349,21 @@
      "desc": "地元で栽培したそば",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "奈良時代末から宇佐神宮の影響を受け、六郷満山文化が栄えた地域です。1954年に市制を施行し、2005年3月31日に真玉町・香々地町と合併して現在の市になりました。",
+    "sources": [
+     {
+      "name": "豊後高田市「豊後高田市の紹介」",
+      "url": "https://www.city.bungotakada.oita.jp/soshiki/4/1801.html"
+     },
+     {
+      "name": "豊後高田市「第1章 豊後高田市の現状と課題」",
+      "url": "https://www.city.bungotakada.oita.jp/uploaded/attachment/4498.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮崎県",
@@ -12260,7 +12386,21 @@
      "desc": "揚げた鶏肉に甘酢とタルタルソースをかけたもの",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1924年4月1日に宮崎町・大淀町・大宮村が合併して市制を施行しました。1998年に中核市へ移行し、2006年1月に佐土原町・田野町・高岡町、2010年3月に清武町を編入しました。",
+    "sources": [
+     {
+      "name": "宮崎市「宮崎市の沿革」",
+      "url": "https://www.city.miyazaki.miyazaki.jp/city/public_relations/relations/287.html"
+     },
+     {
+      "name": "宮崎市「市町村合併」",
+      "url": "https://www.city.miyazaki.miyazaki.jp/city/management/merger/2112.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮崎県",
@@ -12274,7 +12414,21 @@
      "desc": "香りのよい柑橘。調味料やお菓子に",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1501年に肥後の菊池氏が入山して以来、約400年にわたり米良一帯を治めました。1889年5月1日の町村制施行で西米良村となり、1989年に村制100周年を迎えました。",
+    "sources": [
+     {
+      "name": "西米良村「第3期健康増進計画(村の概要・沿革)」",
+      "url": "https://www.vill.nishimera.lg.jp/village/wp-content/uploads/2024/12/636d938a652fbb0693909b3350b4b92d.pdf"
+     },
+     {
+      "name": "西米良村「過疎地域持続的発展計画」",
+      "url": "https://www.vill.nishimera.lg.jp/village/wp-content/uploads/2021/07/3a4668a2ad30bd89b0726009b8cc15aa.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮崎県",
