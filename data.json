@@ -8181,7 +8181,21 @@
      "desc": "もりそばなど、そば粉で作る麺料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年11月1日に楯岡町と5つの村が合併して市制を施行し、翌月に袖崎村、翌年1月に大高根村が加わりました。市名は、中心地の楯岡ではなく、この地方の総称から付けられています。",
+    "sources": [
+     {
+      "name": "村山市「市の概要」",
+      "url": "https://www.city.murayama.lg.jp/shisei/gaiyo/shinogaiyou.html"
+     },
+     {
+      "name": "村山市教育委員会「令和8年度 村山市の教育」",
+      "url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuinnkaigi.files/8murayamakyouiku.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山形県",
@@ -8195,7 +8209,21 @@
      "desc": "秋に旬を迎える、高畠の果物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1895年に高畠村が町制を施行しました。1954年に5町村が合併して社郷町となり、翌1955年に糠野目村が加わって、現在の高畠町になりました。",
+    "sources": [
+     {
+      "name": "高畠町「広報たかはた 令和7年11月号」",
+      "url": "https://www.town.takahata.yamagata.jp/uploaded/attachment/3286.pdf"
+     },
+     {
+      "name": "高畠町「第1水源地膜ろ過設備(町の沿革)」",
+      "url": "https://www.town.takahata.yamagata.jp/uploaded/attachment/1419.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山形県",
@@ -8259,7 +8287,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "平安時代には、磐梯山のふもとに会津の拠点となった慧日寺がありました。1889年に4つの村が合併して磐梯村となり、1960年に町制を施行して磐梯町になりました。",
+    "sources": [
+     {
+      "name": "磐梯町「まちの歴史」",
+      "url": "https://www.town.bandai.fukushima.jp/site/machizukuri/history.html"
+     },
+     {
+      "name": "磐梯町「町制50年の歩み」",
+      "url": "https://www.town.bandai.fukushima.jp/soshiki/seisaku/nenpyo.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福島県",
@@ -8267,7 +8309,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "江戸時代は奥州街道屈指の宿場町として栄えました。1954年3月に1町4村が合併して市制を施行し、2005年4月に長沼町・岩瀬村が加わって、現在の須賀川市になりました。",
+    "sources": [
+     {
+      "name": "須賀川市「教育要覧 令和7年度版」",
+      "url": "https://www.city.sukagawa.fukushima.jp/material/files/group/59/r7kyouikuyouran.pdf"
+     },
+     {
+      "name": "須賀川市「統計 令和2年版」",
+      "url": "https://www.city.sukagawa.fukushima.jp/material/files/group/4/r02toukeisyo.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福島県",
@@ -8275,7 +8331,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "江戸時代は棚倉藩の城下町で、1625年に棚倉城の築城が始まりました。1868年の戊辰戦争で城は落ち、1889年の町村制で棚倉町が誕生し、1955年1月に1町3村が合併して現在の棚倉町になりました。",
+    "sources": [
+     {
+      "name": "棚倉町「町の紹介」",
+      "url": "https://www.town.tanagura.fukushima.jp/page/page000016.html"
+     },
+     {
+      "name": "棚倉町「棚倉城跡」",
+      "url": "https://www.town.tanagura.fukushima.jp/machimarugotohakubutsukan/fushigisekaihenoiriguchiheyokoso/page001140.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福島県",
@@ -8289,7 +8359,21 @@
      "desc": "香りのよい柑橘。調味料やお菓子に",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1956年9月1日に木戸村と竜田村が合併して楢葉町が誕生しました。2011年の東日本大震災と原発事故で全町避難となり、2015年9月に避難指示が解除されました。",
+    "sources": [
+     {
+      "name": "楢葉町「シンボル・歴史」",
+      "url": "https://www.town.naraha.lg.jp/admin/cat337/005599.html"
+     },
+     {
+      "name": "楢葉町「町制施行70周年記念式典の開催について」",
+      "url": "https://www.town.naraha.lg.jp/admin/cat337/009963.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "東京都",
@@ -8507,7 +8591,21 @@
      "desc": "わらじのように大きな豚カツをのせたカツ丼",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "平安時代の書物に出る「巨香郷」が地名の始まりとされ、江戸時代は秩父で大宮郷に次ぐ市として栄えました。昭和30年代に周辺の村と合併し、2005年10月1日に両神村と合併して現在の小鹿野町になりました。",
+    "sources": [
+     {
+      "name": "小鹿野町「町の概要(沿革)」",
+      "url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2019/03/001tisei.pdf"
+     },
+     {
+      "name": "小鹿野町「小鹿野町総合振興計画(後期基本計画)」",
+      "url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2024/07/soushinkoukikeikaku.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "栃木県",
@@ -8521,7 +8619,21 @@
      "desc": "矢板で作られる果物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1895年に矢板村が町制を施行して矢板町となり、1955年に矢板町・泉村・片岡村が合併しました。1958年11月1日に市制を施行し、栃木県で11番目の市として矢板市が誕生しました。",
+    "sources": [
+     {
+      "name": "矢板市「矢板市の歴史と誕生」",
+      "url": "https://www.city.yaita.tochigi.jp/site/ijuuteiju/yaita-rekisitotanzyou.html"
+     },
+     {
+      "name": "矢板市「やいた創生未来プラン 矢板市総合計画」",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/11450.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "千葉県",
