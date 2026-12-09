@@ -9041,7 +9041,17 @@
      "desc": "かためでしっかりした食感の豆腐",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年11月1日に城端町・井波町・福野町・福光町と、平村・上平村・利賀村・井口村の4町4村が合併して誕生しました。門前町として栄えた井波や城端、五箇山の合掌造り集落など、歴史ある地域が一つになっています。",
+    "sources": [
+     {
+      "name": "南砺市「南砺市の概要」",
+      "url": "https://www.city.nanto.toyama.jp/1911.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "富山県",
@@ -9057,7 +9067,21 @@
      "desc": "甘みの強い小さなエビ。刺身やかき揚げに",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2005年11月1日に新湊市・小杉町・大門町・大島町・下村の1市3町1村が合併して誕生しました。放生津潟の水郷や北前船の港町として栄え、昭和後期には富山新港や太閤山ニュータウンの整備で発展しました。",
+    "sources": [
+     {
+      "name": "射水市「都市計画マスタープラン 全体構想」",
+      "url": "https://www.city.imizu.toyama.jp/appupload/EDIT/085/085813.pdf"
+     },
+     {
+      "name": "射水市「新斎場整備基本計画」",
+      "url": "https://www.city.imizu.toyama.jp/appupload/EDIT/058/058998.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "富山県",
@@ -9065,7 +9089,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "三のつく日に市が開かれた「三日市」が町の起こりで、1889年の町村制で上市町になりました。昭和に入って周辺の村々と合併を重ね、1963年に立山町の新村を編入して現在の町域になりました。",
+    "sources": [
+     {
+      "name": "上市町「上市町概要」",
+      "url": "https://www.town.kamiichi.toyama.jp/page/2023.html"
+     },
+     {
+      "name": "上市町「統計書 令和6年度」",
+      "url": "https://www.town.kamiichi.toyama.jp/uploaded/attachment/7566.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "富山県",
@@ -9084,7 +9122,21 @@
      "desc": "酢で締めた鱒をご飯にのせた押し寿司",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年1月10日に雄山町と5つの村が合併して立山町が発足し、同年7月に新川村を編入して現在の町域になりました。立山黒部アルペンルートが通り、古くから立山信仰で知られる町です。",
+    "sources": [
+     {
+      "name": "立山町「町制70周年記念式典」",
+      "url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/hishoseisakukakari/5/1/10985.html"
+     },
+     {
+      "name": "立山町「総合計画」",
+      "url": "https://www.town.tateyama.toyama.jp/material/files/group/3/10sougoukeikaku.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "石川県",
@@ -9100,7 +9152,21 @@
      "desc": "冬に旬を迎えるズワイガニのメス",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2005年10月1日に旧加賀市と山中町が合併して現在の加賀市になりました。山中町は1955年に山間部の4町村、旧加賀市は1958年に平野部の9町村が合併して生まれ、江戸時代は大聖寺藩の城下町でした。",
+    "sources": [
+     {
+      "name": "加賀市「議会概要 令和8年度版」",
+      "url": "https://www.city.kaga.ishikawa.jp/material/files/group/19/r081001gikaigaiyou.pdf"
+     },
+     {
+      "name": "加賀市「都市計画マスタープラン」",
+      "url": "https://www.city.kaga.ishikawa.jp/material/files/group/83/MP_1syou.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "石川県",
@@ -9117,7 +9183,21 @@
      "desc": "空飛ぶ円盤などの形をした、飲食店のオリジナル料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年に羽咋町と周辺の村が合併して新しい羽咋町になり、1956年にさらに3町村と合併しました。1958年7月1日に市制を施行し、県内で7番目の市として誕生しました。",
+    "sources": [
+     {
+      "name": "羽咋市「都市の現状と課題」",
+      "url": "https://www.city.hakui.lg.jp/material/files/group/16/genkyou_kadai.pdf"
+     },
+     {
+      "name": "羽咋市「市制施行50周年 広報はくい」",
+      "url": "https://www.city.hakui.lg.jp/material/files/group/3/0000000001_0000002890.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "石川県",
@@ -9183,7 +9263,21 @@
      "desc": "海女が素潜りで獲る海の幸",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年に輪島町など1町6村が合併して輪島市が発足し、2006年2月1日に門前町と新設合併して現在の輪島市になりました。江戸中期以降は北前船の「親の湊」として栄え、輪島塗も発展しました。",
+    "sources": [
+     {
+      "name": "輪島市「統計書 所在地・沿革」",
+      "url": "https://www.city.wajima.ishikawa.jp/docs/2015010700046/file_contents/01tochi.pdf"
+     },
+     {
+      "name": "輪島市議会「議会要覧 令和8年度」",
+      "url": "https://www.city.wajima.ishikawa.jp/docs/2013032600030/file_contents/file_202641758530_1.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "石川県",
@@ -9191,7 +9285,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2005年2月1日に根上町・寺井町・辰口町の3町が合併して誕生しました。名前は823年に加賀国能美郡が置かれた古い地名に由来し、国史跡の能美古墳群など遺跡の多い地域です。",
+    "sources": [
+     {
+      "name": "能美市「能美市の概要」",
+      "url": "https://www.city.nomi.lg.jp/docs/447.html"
+     },
+     {
+      "name": "能美市「能美市の取り組み」",
+      "url": "https://www.city.nomi.lg.jp/docs/403.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "石川県",
@@ -9199,7 +9307,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1955年に野々市町と富奥村が合併し、その後の編入で人口が8000人を超えました。土地区画整理などで都市化が進み、2011年11月11日に石川県内11番目の市として市制を施行しました。",
+    "sources": [
+     {
+      "name": "野々市市「野々市市の概要」",
+      "url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/43798.pdf"
+     },
+     {
+      "name": "野々市市「新しい野々市町の誕生」",
+      "url": "https://www.city.nonoichi.lg.jp/soshiki/37/1304.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福井県",
@@ -9251,7 +9373,21 @@
      "desc": "北杜市で多く作られている果物。生食やジャムに",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年11月1日に明野村・須玉町・高根町・長坂町・大泉村・白州町・武川村の7町村が合併して誕生し、2006年3月15日に小淵沢町が加わって現在の北杜市になりました。",
+    "sources": [
+     {
+      "name": "北杜市「北杜市の沿革」",
+      "url": "https://www.city.hokuto.yamanashi.jp/docs/1498.html"
+     },
+     {
+      "name": "北杜市「合併の経緯」",
+      "url": "https://www.city.hokuto.yamanashi.jp/docs/1052.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山梨県",
