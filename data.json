@@ -10697,7 +10697,21 @@
      "desc": "殻ごと挽いた粉で打つ、色の濃いそば。割子や釜揚げで",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2005年3月22日に出雲市・平田市・佐田町・多伎町・湖陵町・大社町の2市4町が合併して新しい出雲市になり、2011年10月1日に斐川町を編入して現在に至ります。出雲大社で知られる神話の国です。",
+    "sources": [
+     {
+      "name": "出雲市「出雲市の概要」",
+      "url": "https://www.city.izumo.shimane.jp/www/contents/1322197911171/index.html"
+     },
+     {
+      "name": "出雲市「新・出雲市誕生」",
+      "url": "https://www.city.izumo.shimane.jp/www/contents/1317632306087/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "島根県",
@@ -10709,7 +10723,17 @@
    ],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/attach/pdf/sub81-282.pdf",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1954年4月1日に江津町など9町村が合併して市制を施行し、江津市が誕生しました。2004年10月1日に桜江町を編入して現在の市域になり、江戸時代は北前船が寄港する港町でした。",
+    "sources": [
+     {
+      "name": "江津市「江津市の歴史・沿革」",
+      "url": "https://www.city.gotsu.lg.jp/site/gotsu-navi/4468.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "島根県",
@@ -10723,7 +10747,21 @@
      "desc": "中国山地のイノシシ肉。「おおち山くじら」としてブランド化",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年10月1日に邑智郡の邑智町と大和村が合併して美郷町が発足しました。江の川が町を流れ、古くは石見銀山街道の一部として栄えました。",
+    "sources": [
+     {
+      "name": "美郷町「美郷町の概要」",
+      "url": "https://gov.town.shimane-misato.lg.jp/about/92"
+     },
+     {
+      "name": "美郷町「文化財保存活用地域計画」",
+      "url": "https://gov.town.shimane-misato.lg.jp/files/original/20240717170731077c043fa91.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "島根県",
@@ -10755,7 +10793,21 @@
      "desc": "宍道湖でとれるしじみを使った味噌汁",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1889年4月1日に全国の30市とともに市制を施行しました。2005年3月31日に八束郡の7町村と合併し、2011年8月1日に東出雲町を編入して現在の市域になりました。江戸時代は松平家の城下町でした。",
+    "sources": [
+     {
+      "name": "松江市「位置と面積・生い立ち」",
+      "url": "https://www.city.matsue.lg.jp/soshikikarasagasu/somubu_somuka/shinogaiyo/3074.html"
+     },
+     {
+      "name": "松江市「市域のうつりかわり」",
+      "url": "https://www.city.matsue.lg.jp/soshikikarasagasu/somubu_somuka/shinogaiyo/1714.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "島根県",
@@ -10778,7 +10830,21 @@
      "desc": "脂ののった赤い魚。塩焼きや煮つけで",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "浜田町が1940年に市制を施行し、2005年10月1日に金城町・旭町・弥栄村・三隅町と対等合併して現在の浜田市になりました。江戸時代は浜田藩の城下町で、日本海有数の港町です。",
+    "sources": [
+     {
+      "name": "浜田市「浜田市の概要」",
+      "url": "https://www.city.hamada.shimane.jp/www/contents/1001000000007/index.html"
+     },
+     {
+      "name": "浜田市「浜田市の年表」",
+      "url": "https://www.city.hamada.shimane.jp/www/contents/1001000002485/index.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "島根県",
@@ -10786,7 +10852,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2004年11月1日に大東町・加茂町・木次町・三刀屋町・吉田村・掛合町の6町村が合併して誕生しました。「出雲の南」を意味する雲南の呼び名を引き継いだ名前です。",
+    "sources": [
+     {
+      "name": "雲南市「雲南市の由来」",
+      "url": "https://www.city.unnan.shimane.jp/unnan/shiseijouhou/gaiyou/origin.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "岡山県",
@@ -10809,7 +10885,17 @@
      "desc": "酢漬けや塩焼きにする小魚",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1928年に市制を施行し、1967年2月1日に倉敷・児島・玉島の3市が合併して現在の倉敷市になりました。その後庄村・茶屋町を編入し、2005年に船穂町・真備町と合併しました。",
+    "sources": [
+     {
+      "name": "倉敷市「市の沿革」",
+      "url": "https://www.city.kurashiki.okayama.jp/cityinfo/about/1008255.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "岡山県",
@@ -10823,7 +10909,21 @@
      "desc": "ホルモンとうどんを鉄板で炒めたもの",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は森忠政が築いた津山城の城下町として栄えました。1929年に市制を施行し、2005年2月28日に加茂町・阿波村・勝北町・久米町と合併して現在の津山市になりました。",
+    "sources": [
+     {
+      "name": "津山市「津山市の現状とまちづくりの主要課題」",
+      "url": "https://www.city.tsuyama.lg.jp/common/photo/free/files/4596/2syou.pdf"
+     },
+     {
+      "name": "津山市「公共施設等総合管理計画」",
+      "url": "https://www.city.tsuyama.lg.jp/common/photo/free/files/11461/sougoukanri(H29.5).pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "岡山県",
@@ -10837,7 +10937,17 @@
      "desc": "市内で作られ、学校給食にも使われる地元の野菜",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "古代には備中国の国府が置かれた地で、市名は平安時代に建てられた総社宮にちなみます。1954年3月に総社町と周辺6村が合併して市制を施行し、2005年3月22日に山手村・清音村と合併しました。",
+    "sources": [
+     {
+      "name": "総社市「総社市の概要・沿革」",
+      "url": "https://www.city.soja.okayama.jp/soshiki/2/1011.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
@@ -10867,7 +10977,21 @@
      "desc": "海軍の伝統を受け継ぐ、呉のカレー",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1902年10月1日に和庄町・荘山田村・宮原村・二川町が合併して市制を施行しました。海軍の拠点として発展し、2003年から2005年にかけて近隣8町と合併して現在の呉市になりました。",
+    "sources": [
+     {
+      "name": "呉市「呉の歴史」",
+      "url": "https://www.city.kure.lg.jp/soshiki/106/kurehistory.html"
+     },
+     {
+      "name": "呉市「呉の主なあゆみ」",
+      "url": "https://www.city.kure.lg.jp/soshiki/64/ayumi2022.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
@@ -10881,7 +11005,17 @@
      "desc": "山間の地域で食べられてきた、サメの刺身",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は広島藩の分家である三次藩が治め、舟運と街道の要衝でした。1954年に三次市となり、2004年4月1日に君田村・布野村・作木村・吉舎町・三良坂町・三和町・甲奴町と合併しました。",
+    "sources": [
+     {
+      "name": "三次市「三次市の歴史」",
+      "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3521.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
