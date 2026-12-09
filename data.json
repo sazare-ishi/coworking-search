@@ -8237,7 +8237,21 @@
      "desc": "春に採れる山菜。観光わらび園もある",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1889年の町村制で小国郷の59か村が4つの村に再編されました。1942年に小国本村が町制を施行し、1954年に小国町・南小国村・北小国村が合併、1960年に津川村を編入して現在の小国町になりました。",
+    "sources": [
+     {
+      "name": "小国町「小国町及び集落の現況」",
+      "url": "https://www.town.oguni.yamagata.jp/uploaded/attachment/1317.pdf"
+     },
+     {
+      "name": "小国町「昭和20年(1945)～」",
+      "url": "https://www.town.oguni.yamagata.jp/site/ayumi/1068.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福島県",
@@ -8279,7 +8293,21 @@
      "desc": "ミニキウイのような小さな果実。加工品づくりも進む",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1889年の市町村制で泉村と須釜村が生まれました。1955年3月31日に2村が合併して玉川村になり、2025年に村制施行70周年を迎えています。",
+    "sources": [
+     {
+      "name": "玉川村「玉川村について」",
+      "url": "https://www.vill.tamakawa.fukushima.jp/outline/outline.html"
+     },
+     {
+      "name": "玉川村「玉川村の懐かしい写真を募集」",
+      "url": "https://www.vill.tamakawa.fukushima.jp/guide/adms/006386.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福島県",
@@ -8649,7 +8677,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1928年11月に皆野村が町制を施行して皆野町になりました。1943年に周辺の町村と合併して美野町になったものの1946年に解体し、1955年3月に1町3村が合併、1957年に三沢村を編入して現在に至ります。",
+    "sources": [
+     {
+      "name": "皆野町「位置・地勢・歴史」",
+      "url": "https://www.town.minano.saitama.jp/shoukai/chisei/"
+     },
+     {
+      "name": "皆野町「第5次皆野町総合振興計画」",
+      "url": "https://www.town.minano.saitama.jp/wp-content/uploads/2012/03/702c7d2887bba197fed1cb0588aa6436.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "茨城県",
@@ -8663,7 +8705,21 @@
      "desc": "市南部の畑で作られる野菜",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "鎌倉時代から結城家の城下町として栄え、結城紬の産地として発展しました。1954年3月15日に結城町と4つの村が合併して市制を施行し、茨城県で6番目の市になりました。",
+    "sources": [
+     {
+      "name": "結城市「沿革」",
+      "url": "https://www.city.yuki.lg.jp/shisei/introduction/page000366.html"
+     },
+     {
+      "name": "結城市「3月15日 結城市誕生の日について」",
+      "url": "https://www.city.yuki.lg.jp/shisei/introduction/anniversary/page000763.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "埼玉県",
@@ -8746,7 +8802,21 @@
      "desc": "つなぎに布のりを使う、新潟のそば",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "街道が出会う宿場町であり、信濃川の船着場、小千谷縮の産地として栄えました。1954年3月10日に小千谷町・城川村・千田村が合併して市制を施行し、町村合併促進法による新潟県の新市第1号になりました。",
+    "sources": [
+     {
+      "name": "小千谷市「小千谷市のあゆみ：小千谷市の誕生」",
+      "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/ojiya-ayumitanjo.html"
+     },
+     {
+      "name": "小千谷市「小千谷市の紹介」",
+      "url": "https://www.city.ojiya.niigata.jp/site/furusato-tax/ojiya-profile.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "新潟県",
@@ -8760,7 +8830,21 @@
      "desc": "布のりをつなぎに使い、へぎ(器)に盛るそば",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "昔、毎月10日に市が開かれていたことが名前の由来です。旧十日町市は1954年に誕生し、2005年4月1日に川西町・中里村・松代町・松之山町との5市町村で新設合併して、今の十日町市になりました。",
+    "sources": [
+     {
+      "name": "十日町市「十日町市の沿革」",
+      "url": "https://www.city.tokamachi.lg.jp/soshiki/somubu/kikakuseisakuka/4/gyomu/gi_tokamachi/1450418205999.html"
+     },
+     {
+      "name": "十日町市「市章・市の花・市の木」",
+      "url": "https://www.city.tokamachi.lg.jp/soshiki/somubu/somuka/1/gyomu/1450419638557.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "新潟県",
@@ -8814,7 +8898,21 @@
      "desc": "イカ墨で黒く仕上げた焼きそば",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1954年6月1日に1町8村が合併して市制を施行しました。2005年3月19日に能生町・青海町と合併して、現在の糸魚川市になりました。ヒスイの産地としても知られます。",
+    "sources": [
+     {
+      "name": "糸魚川市「糸魚川市の沿革・地勢など」",
+      "url": "https://www.city.itoigawa.lg.jp/3101.htm"
+     },
+     {
+      "name": "糸魚川市「糸魚川の歴史年表」",
+      "url": "https://www.city.itoigawa.lg.jp/page/2161.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "新潟県",
