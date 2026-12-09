@@ -9506,7 +9506,17 @@
      "checked": "2026-12-07",
      "desc": "皮をむいて干した柿。ねっとり甘いのが特徴"
     }
-   ]
+   ],
+   "history": {
+    "text": "1937年4月1日に飯田町と上飯田町が合併して市制を施行しました。昭和30年代に周辺の村々と合併を重ね、1984年に鼎町、1993年に上郷町、2005年に上村・南信濃村を編入し、現在の市域になりました。",
+    "sources": [
+     {
+      "name": "飯田市「飯田市のあゆみ(歴史/沿革)」",
+      "url": "https://www.city.iida.lg.jp/soshiki/160/rekisi.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -9538,7 +9548,21 @@
      "checked": "2026-12-07",
      "desc": "粒が大きく甘い黒紫色のぶどう"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年4月1日に小県郡東部町と北佐久郡北御牧村が合併し、県内18番目の市として誕生しました。古くから馬の産地で、江戸時代の宿場の面影を残す北国街道海野宿でも知られます。",
+    "sources": [
+     {
+      "name": "東御市「東御市のあらまし」",
+      "url": "https://www.city.tomi.nagano.jp/category/tomisyoukai/101769.html"
+     },
+     {
+      "name": "東御市「合併の推進」",
+      "url": "https://www.city.tomi.nagano.jp/category/gappeiayumi/101847.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -9552,7 +9576,21 @@
      "desc": "辰野町で採れる秋の味覚",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1947年1月1日に伊那富村が町制を施行して辰野町になりました。その後、1955年に朝日村、1956年に川島村、1961年に小野村と合併し、現在の町域になりました。",
+    "sources": [
+     {
+      "name": "辰野町「町勢要覧2026」",
+      "url": "https://www.town.tatsuno.lg.jp/material/files/group/3/2026cyoseiyouran_hp.pdf"
+     },
+     {
+      "name": "辰野町「新町発足70周年記念式典」",
+      "url": "https://www.town.tatsuno.lg.jp/gyosei/choseijoho/machinogaiyo/promotion/3911.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -9566,7 +9604,21 @@
      "desc": "箕輪町で育てる、甘みの強いトマト",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1955年1月1日に中箕輪町・箕輪村・東箕輪村の1町2村が合併して箕輪町が発足しました。発足時は約1万8千人でしたが、その後は工場の進出で人口が増え、田園工業都市へと発展しました。",
+    "sources": [
+     {
+      "name": "箕輪町「箕輪町の概要」",
+      "url": "https://www.town.minowa.lg.jp/soshiki/somu/gyomu/13/25.html"
+     },
+     {
+      "name": "箕輪町「箕輪町発足70周年記念事業」",
+      "url": "https://www.town.minowa.lg.jp/s/kikaku/70anniversary.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -9585,7 +9637,17 @@
      "desc": "町の名物として知られる馬肉の加工品",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代に幕府の飯島陣屋が置かれ、明治初めには伊那県庁もありました。1954年1月1日に町制を施行して飯島町となり、1956年9月30日に七久保村と合併して現在の飯島町になりました。",
+    "sources": [
+     {
+      "name": "飯島町「町の歴史と歩み」",
+      "url": "https://www.town.iijima.lg.jp/soshikiichiran/somuka/bunshokouhou/iijimagaiyo/117.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -9862,7 +9924,21 @@
      "desc": "岐阜県で育てられた黒毛和牛。焼肉やステーキなど",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2004年2月1日に旧吉城郡の古川町・河合村・宮川村・神岡町の2町2村が合併して誕生しました。岐阜県の最北端に位置し、市域の大半は森林が占めています。",
+    "sources": [
+     {
+      "name": "飛騨市「市の概要」",
+      "url": "https://www.city.hida.gifu.jp/soshiki/8/gaiyou.html"
+     },
+     {
+      "name": "飛騨市「飛騨市制20周年記念誌」",
+      "url": "https://www.city.hida.gifu.jp/site/20th/67624.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "岐阜県",
@@ -9892,7 +9968,21 @@
      "desc": "お茶どころ静岡の緑茶。茶葉を使った食べ物も",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1948年1月1日に島田町が市制を施行し、1955年と1961年に周辺の村を編入しました。2005年5月5日に金谷町と合併して新しい島田市になり、2008年4月に川根町が加わりました。",
+    "sources": [
+     {
+      "name": "島田市「島田市の概要」",
+      "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/simadagaiyou.html"
+     },
+     {
+      "name": "島田市「市域の変遷」",
+      "url": "https://www.city.shimada.shizuoka.jp/fs/9/1/4/3/7/_/toti.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "静岡県",
