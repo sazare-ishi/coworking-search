@@ -180,7 +180,7 @@ footer p{margin:6px 0}
   <p><a class="btn-link" href="https://github.com/sazare-ishi/coworking-search/issues/new?title=%E3%80%90%E6%96%BD%E8%A8%AD%E6%83%85%E5%A0%B1%E3%80%91&body=%E6%96%BD%E8%A8%AD%E5%90%8D%EF%BC%9A%0A%E3%81%94%E7%94%A8%E4%BB%B6%EF%BC%88%E8%A8%82%E6%AD%A3%EF%BC%8F%E8%BF%BD%E5%8A%A0%EF%BC%8F%E5%89%8A%E9%99%A4%EF%BC%89%EF%BC%9A%0A%E5%86%85%E5%AE%B9%EF%BC%9A%0A%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%83%9A%E3%83%BC%E3%82%B8%EF%BC%88URL%EF%BC%89%EF%BC%9A" target="_blank" rel="noopener">情報を送る(GitHubが開きます)</a></p>
 </section>
 <footer>
-  <p>施設の情報は、自治体や運営団体の公式ページなどをもとにまとめています(各施設の「確認日」時点)。料金や開館時間は変わることがあるので、出かける前に公式ページで確かめてください。「要確認」の施設は「Googleで確認」から最新の情報を探せます。</p>
+  <p>施設の情報は、自治体や運営団体の公式ページなどをもとにまとめています(各施設の「確認日」時点)。料金や開館時間は変わることがあるので、出かける前に公式ページで確かめてください。「公式サイトを探す」は、その施設の公式サイトのドメインに絞ったGoogle検索です(ページの場所が変わっても、最新のページを見つけられます)。</p>
   <p>郷土料理・伝統食の説明は、農林水産省ウェブサイト「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/">うちの郷土料理</a>」「<a href="https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/">にっぽん伝統食図鑑</a>」の内容を元に要約・加工して作成しています(公共データ利用規約 第1.0版)。</p>
   <p>ご当地の定番グルメは、その土地で親しまれている料理のジャンルを、このサイトの言葉で一言にまとめたものです(お店の紹介ではありません)。漁港名は水産庁の漁港一覧によります。お店の情報はこのサイトでは持たず、Googleの検索結果で探します。</p>
   <p>地図は国土地理院の地理院タイル(淡色地図)を使っています。ピンの位置は Geolonia 住所データ(CC BY 4.0、国土交通省の位置参照情報が元)の町丁目の代表点で、建物の正確な位置ではありません。市区町村名で探したときの移動先も、同じデータの町丁目代表点から計算した目安の位置です。現在地はブラウザの位置情報を使い、端末の外には送りません。</p>
@@ -197,6 +197,7 @@ footer p{margin:6px 0}
   // 施設から目的地までの経路(Googleマップが今の道路状況で所要時間を出す)
   const gdir=(from,to,mode)=>'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(from)+'&destination='+encodeURIComponent(to)+'&travelmode='+mode;
   const gsearch=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
+  const officialSearch=f=>{const nm=f.name.replace(/[（(][^）)]*[）)]/g,' ').replace(/\s+/g,' ').trim();let host='';try{host=new URL(f.officialUrl).hostname.replace(/^www\./,'')}catch(e){}return gsearch(host?`site:${host} ${nm}`:`${nm} ${f.city} 公式サイト`);};
   // お店さがし用: 番地・ビル名を外して「都県+市区町村+町名」まで(番地まで入れるとビル1件に飛ぶため)
   const lunchArea=f=>{
     if(f.lunchArea) return f.lunchArea;
@@ -369,9 +370,8 @@ footer p{margin:6px 0}
       <div class="badges">${f.suspended?'<span class="badge warn">利用申請の受付停止中</span>':''}<span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${f.access==='open'?'<span class="badge acc-open">誰でも使える</span>':f.target?'<span class="badge acc-lim">対象: '+esc(f.target)+'</span>':''}${f.cat==='library'?`<span class="badge free">PC作業可</span><span class="badge ${/^あり/.test(f.power||'')?'':'warn'}">電源: ${esc(f.power||'要確認')}</span><span class="badge ${/^あり/.test(f.wifi||'')?'':'warn'}">Wi-Fi: ${esc(f.wifi||'要確認')}</span>`:''}${f.cat==='library'?'':needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">${/^\d{4}-\d{2}-\d{2}$/.test(f.checked)?"確認日":"情報の時点"} ${esc(f.checked)}</span></div>
       <dl>${[[f.cat==='library'?'PC席':'作業場所',f.space],...(f.cat==='library'?[['料金',f.price],['利用条件',f.conditions]]:[['会員登録',regOf(f)],['料金',f.price],['対象者',targetOf(f)],['ドロップイン',f.oneTime],...(condTypes(f)?[['条件タイプ',condTypes(f)]]:[]),['補足',f.conditions]]),['開館',f.hours],['休館',f.closed],['住所',f.address],...(f.cat==='library'?[]:[['併設',f.extras]]),['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
       <div class="links">
-        ${f.officialUrl?`<a class="official" href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイト</a>`:''}
+        <a class="official ${needsCheck(f)?'check':''}" href="${officialSearch(f)}" target="_blank" rel="noopener">公式サイトを探す</a>
         ${f.sourceUrl&&f.sourceUrl!==f.officialUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">${/chisou\.go\.jp/.test(f.sourceUrl)?'国の一覧(内閣府)':/\.pdf(\?|$)/i.test(f.sourceUrl)?'出典(PDF)':'情報の出典'}</a>`:''}
-        <a class="${needsCheck(f)?'check':''}" href="${gsearch(f.name+' '+f.city)}" target="_blank" rel="noopener">Googleで確認</a>
         <a href="${gmaps(placeQuery(f))}" target="_blank" rel="noopener">地図</a>
         <a href="https://github.com/sazare-ishi/coworking-search/issues/new?title=${encodeURIComponent('【施設情報】'+f.name)}&body=${encodeURIComponent('施設名:'+f.name+'\n内容(訂正/最新情報/削除):\n確認できるページ(URL):')}" target="_blank" rel="noopener">情報提供</a>
       </div>
