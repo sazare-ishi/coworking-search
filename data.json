@@ -7240,7 +7240,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1974年に住吉区から分かれて誕生しました。区の大半は、江戸時代の大和川の付け替えと新田開発で海が陸になった土地で、1977年に南港ポートタウンがまちびらきしました。",
+    "sources": [
+     {
+      "name": "大阪市住之江区「区の概要」",
+      "url": "https://www.city.osaka.lg.jp/suminoe/page/0000100014.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "大阪府",
@@ -7257,7 +7267,17 @@
      "desc": "皮がやわらかく水分の多いなす。浅漬けが定番",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1972年に南海町と東鳥取町が合併して阪南町となり、1991年に市制を施行して阪南市になりました。",
+    "sources": [
+     {
+      "name": "阪南市「市の生い立ち」",
+      "url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/oitachi.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "京都府",
@@ -7265,7 +7285,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1950年8月に綾部町と近隣の6か村が合併して市制を施行し、1955〜56年の合併で現在の市域になりました。同年10月には世界連邦都市宣言をしています。",
+    "sources": [
+     {
+      "name": "綾部市「綾部市のあゆみ」",
+      "url": "https://www.city.ayabe.lg.jp/0000000728.html"
+     },
+     {
+      "name": "綾部市「紫水ヶ丘公園」",
+      "url": "https://www.city.ayabe.lg.jp/0000001878.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "京都府",
@@ -7303,7 +7337,21 @@
      "desc": "兵庫県産の但馬牛のうち、基準を満たした和牛",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1867年の神戸開港をきっかけに、居留地や異人館のある街へ変わっていきました。1980年12月に、葺合区と生田区が合区して中央区が誕生しました。",
+    "sources": [
+     {
+      "name": "神戸市中央区「区の概要」",
+      "url": "https://www.city.kobe.lg.jp/d49614/kuyakusho/chuoku/shoukai/gaiyou.html"
+     },
+     {
+      "name": "神戸市中央区「中央区の歴史解説」",
+      "url": "https://www.city.kobe.lg.jp/d49614/kuyakusho/chuoku/shoukai/rekisi/rekishi_top.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "兵庫県",
@@ -7311,7 +7359,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1889年に4つの村が合併して精道村になり、1940年に村から一気に市制を施行して芦屋市が誕生しました。1951年には「芦屋国際文化住宅都市建設法」が公布されています。",
+    "sources": [
+     {
+      "name": "芦屋市「芦屋市の歴史と略年表」",
+      "url": "https://www.city.ashiya.lg.jp/kouhou/ayumi.html"
+     },
+     {
+      "name": "芦屋市「芦屋市の概要」",
+      "url": "https://www.city.ashiya.lg.jp/toshikeikaku/gaiyou.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "京都府",
@@ -7325,7 +7387,21 @@
      "desc": "旬の野菜などを使った、京都の家庭の小鉢料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1879年に上京区とともに誕生し、1955年に南区を分けて今の区域になりました。京都駅や西本願寺・東本願寺があり、伝統産業の店や百貨店が集まる地域です。",
+    "sources": [
+     {
+      "name": "京都市下京区「下京区の歩み」",
+      "url": "https://www.city.kyoto.lg.jp/shimogyo/page/0000011948.html"
+     },
+     {
+      "name": "京都市下京区「下京区の基本データ」",
+      "url": "https://www.city.kyoto.lg.jp/shimogyo/page/0000011965.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福岡県",
@@ -7354,7 +7430,21 @@
      "desc": "牛のもつを野菜と一緒に煮込む鍋",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1889年に、武士の町の福岡と商人の町の博多を中心に市制を施行しました。1972年に政令指定都市になっています。",
+    "sources": [
+     {
+      "name": "福岡市「福岡市の概要」",
+      "url": "https://www.city.fukuoka.lg.jp/keizai/kankou/shisei/documents/09_shinogaiyou.pdf"
+     },
+     {
+      "name": "福岡市「市制施行130年」",
+      "url": "https://dayori.city.fukuoka.lg.jp/75606/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福岡県",
@@ -7382,7 +7472,17 @@
      "desc": "いわしなどをぬか床で煮込んだ小倉の郷土料理",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1963年に、門司・小倉・若松・八幡・戸畑の5市が対等合併して誕生し、九州で最初の政令指定都市になりました。1974年から7区制です。",
+    "sources": [
+     {
+      "name": "北九州市「7区の紹介」",
+      "url": "https://www.city.kitakyushu.lg.jp/category/90000752.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福岡県",
@@ -7390,7 +7490,17 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "2005年3月に、小石原村と宝珠山村が合併して発足しました。合併後も村制を続ける、全国でも数少ない自治体です。",
+    "sources": [
+     {
+      "name": "福岡県「福岡県の市町村合併に関する資料集」",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/gappeishiryousyu.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "福岡県",
