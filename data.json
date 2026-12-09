@@ -12447,7 +12447,21 @@
      "desc": "揚げた鶏肉に甘酢とタルタルソースをかけたもの",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は延岡藩の城下町として栄え、大正期に旭化成の前身の工場ができて工業都市に発展しました。1933年2月11日に市制を施行し、2006年に北方町・北浦町、2007年に北川町と合併しました。",
+    "sources": [
+     {
+      "name": "延岡市「延岡市の歴史」",
+      "url": "https://www.city.nobeoka.miyazaki.jp/soshiki/6/1689.html"
+     },
+     {
+      "name": "延岡市「第6次長期総合計画 基本構想(沿革)」",
+      "url": "https://www.city.nobeoka.miyazaki.jp/uploaded/attachment/6825.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮崎県",
@@ -12455,7 +12469,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1889年に小林村が誕生し、1912年に町制、1950年4月1日に市制を施行しました。2006年3月に須木村、2010年3月に野尻町と合併して現在の市域になりました。",
+    "sources": [
+     {
+      "name": "小林市「小林市の沿革」",
+      "url": "https://www.city.kobayashi.lg.jp/soshikikarasagasu/sogoseisakubukikakuseisakuka/shinogaiyo/2/1266.html"
+     },
+     {
+      "name": "小林市「過疎地域持続的発展計画(案)」",
+      "url": "https://www.city.kobayashi.lg.jp/material/files/group/6/zenbun_kasokeikaku2.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮崎県",
@@ -12469,7 +12497,21 @@
      "desc": "日向で作られる、さわやかな香りの柑橘",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1951年4月1日に富島町と岩脇村が合併し、県内6番目の市として誕生しました。1955年に美々津町、2006年2月25日に東郷町と合併し、重要港湾の細島港を擁する港湾工業都市です。",
+    "sources": [
+     {
+      "name": "日向市「日向市の概要」",
+      "url": "https://www.hyugacity.jp/display.php?cont=160629102608"
+     },
+     {
+      "name": "日向市「第2次過疎地域持続的発展計画」",
+      "url": "https://www.hyugacity.jp/sp/tempimg/20260217094132.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "鹿児島県",
@@ -12489,7 +12531,21 @@
      "desc": "魚のすり身を揚げたもの",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "旧串木野市は1950年10月に市制を施行しました。2005年10月11日に串木野市と市来町が対等合併して、いちき串木野市が誕生しました。",
+    "sources": [
+     {
+      "name": "いちき串木野市「市のあゆみ」",
+      "url": "http://www.city.ichikikushikino.lg.jp/somu1/shise/koho/ayumi.html"
+     },
+     {
+      "name": "いちき串木野市「過疎地域持続的発展計画(案)」",
+      "url": "http://www.city.ichikikushikino.lg.jp/shise/koho/public-comment/documents/kasochiiki_jizokuhatten_an.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "鹿児島県",
@@ -12505,7 +12561,21 @@
      "desc": "南九州市で作られる緑茶",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2007年12月1日に頴娃町・知覧町・川辺町の3町が合併して誕生しました。知覧茶の産地が一つになり、市町村単位で国内有数のお茶の生産量を誇ります。",
+    "sources": [
+     {
+      "name": "南九州市「沿革」",
+      "url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/somuka/somujinji/6/661.html"
+     },
+     {
+      "name": "南九州市「知覧茶の歴史」",
+      "url": "https://www.city.minamikyushu.lg.jp/chirancha/about/chiranchatoha/8110.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "鹿児島県",
@@ -12558,7 +12628,21 @@
      "desc": "泡盛やしょうゆで煮込んだ豚の角煮",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1921年5月20日に沖縄県で初めて市制を施行しました。戦後の1954年に首里市・小禄村、1957年に真和志市と合併し、現在の市域になりました。",
+    "sources": [
+     {
+      "name": "那覇市「那覇市のあゆみ」",
+      "url": "https://www.city.naha.okinawa.jp/admin/cityhall/profile/history/ayumi.html"
+     },
+     {
+      "name": "那覇市「那覇市の位置・面積(市の変遷)」",
+      "url": "https://www.city.naha.okinawa.jp/admin/cityhall/1003914/1003922.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "沖縄県",
@@ -12596,7 +12680,21 @@
      "desc": "石垣島で育てられる和牛",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1926年に石垣村が町制を施行して石垣町となり、1947年7月に石垣町が石垣市に昇格しました。1964年に大浜町を編入合併し、石垣島全島が市域になりました。",
+    "sources": [
+     {
+      "name": "石垣市「都市計画マスタープラン(石垣市の沿革)」",
+      "url": "https://www.city.ishigaki.okinawa.jp/material/files/group/27/toshimasterplan.pdf"
+     },
+     {
+      "name": "石垣市「八重山 近・現代史 略年表」",
+      "url": "https://www.city.ishigaki.okinawa.jp/soshiki/bunkazaisisihennsyuka/shishihenshu/1_1/3187.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "岡山県",
