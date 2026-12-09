@@ -87,6 +87,7 @@ dt{color:var(--sub)} dd{margin:0}
 .more{font-size:12px;background:none;border:none;color:#3b5b9a;cursor:pointer;padding:6px 0}
 .hint{font-size:11px;color:var(--sub);margin:6px 0 0}
  .mapbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 8px;flex-wrap:wrap}
+.chks{display:flex;gap:6px;margin:0 0 8px;flex-wrap:wrap}.chk{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;background:#fff;cursor:pointer;user-select:none}.chk input{position:absolute;opacity:0;pointer-events:none}.chk::before{content:"";width:14px;height:14px;border:1.5px solid #b7bfcc;border-radius:4px;background:#fff;box-sizing:border-box}.chk:has(input:checked){background:#eaf6ef;border-color:#8fcfa8}.chk:has(input:checked)::before{background:#1c8c4e;border-color:#1c8c4e;content:"✓";color:#fff;font-size:11px;line-height:11px;text-align:center}.chk.off{opacity:.45;pointer-events:none}
 .switch{display:inline-flex;align-items:center;gap:8px;font-size:14px;cursor:pointer;user-select:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 6px;background:#fff}
 .switch input{position:absolute;opacity:0;pointer-events:none}
 .switch .knob{width:36px;height:20px;border-radius:999px;background:#e5e7eb;position:relative;transition:.15s}
@@ -157,7 +158,8 @@ footer p{margin:6px 0}
     <p class="sm"><b>「誰でも使える」</b>は、公式の資料で、住んでいる場所・勤務先・職業などの制限が見当たらず、地域の外の人も対象と読めるものです(登録や料金は条件に数えていません)。<b>「対象: ○○」</b>は、公式の資料に対象者が書かれているものです。どちらも付いていないものは、確認できていません。</p>
     <p class="sm">運営の「公的」は自治体などが運営、「準公的」は自治体が設置して民間が運営(補助を含む)です。図書館は、持ち込みPCが使えると確認できたものだけを載せています。</p>
   </div></details>
-  <div class="cattabs" id="cattabs" role="tablist"><div class="cwrap"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#7a8699"></i></span>コワーキング</button><label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span>誰でも使える</label></div><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#7a8699"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="lodge" aria-selected="false"><span class="tpw dia"><i class="tp" style="background:#7a8699"></i></span>公営の宿</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both">すべて</button></div>
+  <div class="cattabs" id="cattabs" role="tablist"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#7a8699"></i></span>コワーキング</button><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#7a8699"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="lodge" aria-selected="false"><span class="tpw dia"><i class="tp" style="background:#7a8699"></i></span>公営の宿</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both">すべて</button></div>
+  <div class="chks" id="chks"><label class="chk" id="freeLabel"><input type="checkbox" id="freeOnly"><span>誰でも使える</span></label><label class="chk"><input type="checkbox" id="dropOnly"><span>ドロップイン可</span></label><label class="chk"><input type="checkbox" id="noFee"><span>無料</span></label></div>
     <div class="legend" id="legend" aria-label="ピンの色" style="margin:0 0 10px"></div>
   <div class="searchrow">
     <div class="searchbox">
@@ -219,9 +221,10 @@ footer p{margin:6px 0}
     return f.name+' '+(/\d/.test(a)?a:f.pref+f.city);
   };
   const isFree=f=>f.fee.includes('無料');
-  const passFree=f=>!state.free||catOf(f)!=='cowork'||f.access==='open';
+  const dropYes=f=>catOf(f)!=='cowork'||(/^(可|ドロップインあり|自由に利用可)|予約不要|予約なしで可/.test(f.oneTime||'')&&!/^不可|行っていない/.test(f.oneTime||''));
+  const passFree=f=>(!state.free||catOf(f)!=='cowork'||f.access==='open')&&(!state.drop||dropYes(f))&&(!state.nofee||isFree(f));
   const needsCheck=f=>f.status==='要確認'||!/^2026-/.test(f.checked);
-  const state={free:false,cat:'cowork'};
+  const state={free:false,drop:false,nofee:false,cat:'cowork'};
   const catOf=f=>f.cat==='library'?'library':f.cat==='lodge'?'lodge':'cowork';
   const inCat=f=>state.cat==='all'||catOf(f)===state.cat;
 
@@ -315,6 +318,8 @@ footer p{margin:6px 0}
   document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));syncFree();buildRegions();syncMarkers();msg(state.cat==='lodge'?'公営の宿(国民宿舎など)のうち、テレワーク室やワークスペースがあるものだけを載せています。日帰りで使えるか、宿泊者だけかは施設ごとに違うので、各カードで確認してください。':(state.cat==='library'||state.cat==='all')?'図書館は、持ち込みPCが使えると公式資料で確認できたものだけを載せています。':'');render(true);});
   const syncFree=()=>{const l=document.getElementById('freeLabel'),off=state.cat==='library'||state.cat==='lodge';l.classList.toggle('off',off);document.getElementById('freeOnly').disabled=off;};syncFree();
   document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
+  document.getElementById('dropOnly').onchange=e=>{state.drop=e.target.checked;syncMarkers();render(true);};
+  document.getElementById('noFee').onchange=e=>{state.nofee=e.target.checked;syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
       <p>${esc(d.summary)}</p>
@@ -409,10 +414,10 @@ footer p{margin:6px 0}
     const fs=visibleFacilities().filter(f=>f.lat!=null&&b.contains([f.lat,f.lng]))
       .sort((a,c)=>PREFS.indexOf(a.pref)-PREFS.indexOf(c.pref));
     const key=fs.map(f=>f.id).join(',');
-    document.getElementById('count').textContent='地図に表示中の施設 '+fs.length+'件'+(state.free&&(state.cat==='cowork'||state.cat==='all')?'(コワーキングは「誰でも使える」のみ)':'');
+    document.getElementById('count').textContent='地図に表示中の施設 '+fs.length+'件'+(()=>{const t=[];if(state.free&&(state.cat==='cowork'||state.cat==='all'))t.push('コワーキングは「誰でも使える」のみ');if(state.drop)t.push('ドロップイン可と確認できたもの');if(state.nofee)t.push('無料');return t.length?'('+t.join('・')+')':'';})();
     if(key===lastKey&&!force) return;
     lastKey=key;
-    list.innerHTML=fs.length?fs.map(card).join(''):`<p class="hint">この範囲に${state.free&&state.cat==='cowork'?'「誰でも使える」の':''}施設はありません。地図を広げるか、上のボタンで地域を選んでください。</p>`;
+    list.innerHTML=fs.length?fs.map(card).join(''):`<p class="hint">この範囲に${(state.free&&state.cat==='cowork')||state.drop||state.nofee?'条件に合う':''}施設はありません。地図を広げるか、上のボタンで地域を選んでください。</p>`;
   }
   map.on('moveend',()=>render());
   syncMarkers();
