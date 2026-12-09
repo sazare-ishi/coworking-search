@@ -8315,7 +8315,21 @@
      "desc": "区内の畑で育てた、旬の野菜や果物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1932年10月に、世田谷町・駒沢町・玉川村・松沢村が合併して誕生しました。1936年に千歳村・砧村が加わり、今の区域になりました。",
+    "sources": [
+     {
+      "name": "世田谷区「世田谷区基本構想」",
+      "url": "https://www.city.setagaya.lg.jp/02005/5962.html"
+     },
+     {
+      "name": "世田谷区「区のおしらせ せたがや 令和5年1月1日号」",
+      "url": "https://www.city.setagaya.lg.jp/kuhou/oshirase20230101/p06-07.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "東京都",
@@ -8329,7 +8343,17 @@
      "desc": "ほんのり塩気のきいた大福",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1932年10月に、巣鴨町・西巣鴨町・高田町・長崎町の4町が合併して誕生しました。区名は、この地にあった北豊島郡の由緒ある名前を引き継いだものです。",
+    "sources": [
+     {
+      "name": "豊島区「区の歴史・年表」",
+      "url": "https://www.city.toshima.lg.jp/012/kuse/gaiyo/000782.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "群馬県",
@@ -8343,7 +8367,21 @@
      "desc": "串に刺したまんじゅうに甘い味噌ダレをぬって焼いたもの",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1892年に、群馬県で最初、関東で4番目に市制を施行しました。江戸時代から生糸の取引で栄え、「糸のまち」として知られました。",
+    "sources": [
+     {
+      "name": "前橋市「前橋市の歴史」",
+      "url": "https://www.city.maebashi.gunma.jp/soshiki/seisaku/kohobrand/gyomu/3/2/3777.html"
+     },
+     {
+      "name": "前橋市「前橋の歴史略年表」",
+      "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/3/5095.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "埼玉県",
@@ -8428,7 +8466,21 @@
      "desc": "焼きそばにトマトソースをかけた、新潟のB級グルメ",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1858年の条約で開港五港のひとつに挙げられ、1869年に開港しました。1889年に市制を施行し、2005年の大合併を経て、2007年に本州の日本海側で初めての政令指定都市になりました。",
+    "sources": [
+     {
+      "name": "新潟市「市勢概要」",
+      "url": "https://www.city.niigata.lg.jp/shisei/gaiyo/profile/siseigaiyou.html"
+     },
+     {
+      "name": "新潟市「新潟港の歴史」",
+      "url": "https://www.city.niigata.lg.jp/kurashi/doro/port/rekisi.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "新潟県",
@@ -8442,7 +8494,21 @@
      "desc": "生姜をきかせた醤油味のラーメン",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は牧野氏の城下町で、1906年に市制を施行して長岡市が誕生しました。2005年以降の合併で、山地から日本海までの広い市域になっています。",
+    "sources": [
+     {
+      "name": "長岡市「長岡市の歩みと性格」",
+      "url": "https://www.city.nagaoka.niigata.jp/shisei/cate99/gappeikyougikai/nagaoka.html"
+     },
+     {
+      "name": "長岡市「市政のあゆみ(明治・大正期)」",
+      "url": "https://www.city.nagaoka.niigata.jp/elibrary/ayumi/nagaoka01/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "新潟県",
@@ -8629,7 +8695,17 @@
      "desc": "酢で締めた鱒をご飯にのせた押し寿司",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は富山藩の城下町で、薬業で知られました。1889年に市制を施行し、2005年に周辺の6町村と合併して、今の富山市になりました。",
+    "sources": [
+     {
+      "name": "富山市「富山市の概要と歴史」",
+      "url": "https://www.city.toyama.lg.jp/shisei/profile/1008142.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "富山県",
@@ -8738,7 +8814,17 @@
      "desc": "かにの身を詰めた「かに面」など、独特の具がのるおでん",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "加賀藩前田家の城下町として栄え、1889年に市制を施行しました。藩政期からの街路や町並みが今も多く残っています。",
+    "sources": [
+     {
+      "name": "金沢市「金沢市勢要覧 2022」",
+      "url": "https://digilib.city.kanazawa.ishikawa.jp/preview/pdf/DKQ0TwAAA"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "石川県",
@@ -8819,7 +8905,17 @@
      "desc": "ソースをからめた豚カツをご飯にのせた丼",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は福井藩の城下町で、1889年に市制を施行しました。1945年の空襲と1948年の福井大震災で大きな被害を受けましたが復興し、2006年に3町村と合併しました。",
+    "sources": [
+     {
+      "name": "福井市「市の位置・人口と沿革」",
+      "url": "https://www.city.fukui.lg.jp/sisei/fukuisi/sinoitijinkoutoenkaku/growth_location.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "山梨県",
@@ -8915,7 +9011,21 @@
      "checked": "2026-12-07",
      "desc": "野菜やあんを小麦粉などの生地で包んで焼いたり蒸したりした、信州の軽食"
     }
-   ]
+   ],
+   "history": {
+    "text": "善光寺の門前町として発展し、1897年に県内で初めて市制を施行しました。1966年に周辺の市町村と大合併し、2005年・2010年にも編入して今の市域になっています。",
+    "sources": [
+     {
+      "name": "長野市「長野市都市計画マスタープラン(沿革)」",
+      "url": "https://www.city.nagano.nagano.jp/documents/3005/5-5.pdf"
+     },
+     {
+      "name": "長野市「ごみ処理概要」",
+      "url": "https://www.city.nagano.nagano.jp/documents/270/r8_gomisyorigaiyo.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -9077,7 +9187,21 @@
      "checked": "2026-12-07",
      "desc": "鶏のもも肉をニンニク入りのタレに漬けて、揚げた料理"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代は松本城を中心とした城下町で、1907年5月に市制を施行しました。2005年と2010年に周辺の村や町と合併して、今の市域になっています。",
+    "sources": [
+     {
+      "name": "松本市「松本市の概要」",
+      "url": "https://www.city.matsumoto.nagano.jp/soshiki/214/5892.html"
+     },
+     {
+      "name": "松本市「松本市のおもなできごと(明治から昭和まで)」",
+      "url": "https://www.city.matsumoto.nagano.jp/soshiki/214/5904.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
