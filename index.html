@@ -41,7 +41,7 @@ label.free{font-size:13px;color:var(--sub);display:flex;gap:4px;align-items:cent
 .countrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:10px 0 4px}
 .legend{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:11px;color:var(--sub)}
 .pin-c{filter:drop-shadow(0 1px 2px rgba(0,0,0,.55))}.leaflet-tile-pane{filter:grayscale(1) contrast(.9) brightness(1.04)}.pin-dia{display:block;width:14px;height:14px;margin:2px;border-radius:2px;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.6);transform:rotate(45deg)}.pin-sq{display:block;width:16px;height:16px;border-radius:3px;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.6)}
-.legend i.sq{border-radius:2px}
+.legend i.sq{border-radius:2px}.legend i.dia{border-radius:1px;transform:rotate(45deg) scale(.85)}.legend .lgt i{margin-right:2px}.legend .lgt i:nth-of-type(3){margin-right:4px}
 .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:3px;vertical-align:-1px;border:1px solid #fff;box-shadow:0 0 0 1px #d8dce3}
 .card{border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:14px 14px 12px;margin:12px 0;background:#fff}
 .card[data-pref="東京都"]{border-left-color:var(--tokyo)}
@@ -157,7 +157,7 @@ footer p{margin:6px 0}
     <p class="sm"><b>「誰でも使える」</b>は、公式の資料で、住んでいる場所・勤務先・職業などの制限が見当たらず、地域の外の人も対象と読めるものです(登録や料金は条件に数えていません)。<b>「対象: ○○」</b>は、公式の資料に対象者が書かれているものです。どちらも付いていないものは、確認できていません。</p>
     <p class="sm">運営の「公的」は自治体などが運営、「準公的」は自治体が設置して民間が運営(補助を含む)です。図書館は、持ち込みPCが使えると確認できたものだけを載せています。</p>
   </div></details>
-  <div class="cattabs" id="cattabs" role="tablist"><div class="cwrap"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>コワーキング</button><label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span>誰でも使える</label></div><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="lodge" aria-selected="false"><span class="tpw dia"><i class="tp" style="background:#6fae7f"></i><i class="tp" style="background:#e9a24b"></i></span>公営の宿</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both">すべて</button></div>
+  <div class="cattabs" id="cattabs" role="tablist"><div class="cwrap"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#7a8699"></i></span>コワーキング</button><label class="switch" id="freeLabel"><input type="checkbox" id="freeOnly"><span class="knob"></span>誰でも使える</label></div><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#7a8699"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="lodge" aria-selected="false"><span class="tpw dia"><i class="tp" style="background:#7a8699"></i></span>公営の宿</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both">すべて</button></div>
     <div class="legend" id="legend" aria-label="ピンの色" style="margin:0 0 10px"></div>
   <div class="searchrow">
     <div class="searchbox">
@@ -226,8 +226,7 @@ footer p{margin:6px 0}
   const map=L.map('map',{zoomControl:true,attributionControl:true});
   L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>'}).addTo(map);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
-  function legend(){document.getElementById('legend').innerHTML='<span><i style="background:#1c8c4e"></i>公式で確認済み</span><span><i style="background:#e8710a"></i>要確認あり</span><span>●コワーキング ■図書館 ◆公営の宿</span>';}
-  legend();
+  function legend(){document.getElementById('legend').innerHTML='<span class="lgt"><i class="" style="background:#1c8c4e"></i><i class="sq" style="background:#1c8c4e"></i><i class="dia" style="background:#1c8c4e"></i>公式で確認済み</span><span class="lgt"><i class="" style="background:#e8710a"></i><i class="sq" style="background:#e8710a"></i><i class="dia" style="background:#e8710a"></i>要確認あり</span>';}  legend();
   const markers={};
   data.facilities.forEach(f=>{
     if(f.lat==null) return;
