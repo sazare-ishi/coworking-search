@@ -7802,7 +7802,21 @@
      "desc": "だしに使われる昆布。利尻島周辺で採れる",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1949年に沓形村が町制を施行して沓形町となり、1956年に沓形町と仙法志村が合併して利尻町が誕生しました。利尻昆布やウニで知られる漁業と観光の町です。",
+    "sources": [
+     {
+      "name": "利尻町「町の概要」",
+      "url": "http://www.town.rishiri.hokkaido.jp/rishiri/1012.htm"
+     },
+     {
+      "name": "利尻町「利尻町年表」",
+      "url": "http://www.town.rishiri.hokkaido.jp/rishiri/1014.htm"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7816,7 +7830,21 @@
      "desc": "酸味のある紫色の果実。ジャムやスイーツに",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "1897年に苫小牧外6カ村戸長役場から独立して厚真村となり、1960年の町制施行で厚真町になりました。苫小牧東部工業地帯の開発を機に発展し、道内最大級の火力発電所があります。",
+    "sources": [
+     {
+      "name": "厚真町「過疎地域持続的発展市町村計画」",
+      "url": "https://www.town.atsuma.lg.jp/uploaded/attachment/4584.pdf"
+     },
+     {
+      "name": "厚真町「第5次総合計画(素案)」",
+      "url": "https://www.town.atsuma.lg.jp/uploaded/attachment/4325.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7838,7 +7866,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1919年に上湧別村から分村して遠軽村となり、1934年に町制を施行しました。2005年10月1日に生田原町・丸瀬布町・白滝村と合併し、現在の遠軽町が誕生しました。",
+    "sources": [
+     {
+      "name": "遠軽町「沿革」",
+      "url": "https://engaru.jp/information/page.php?id=282"
+     },
+     {
+      "name": "遠軽町「過疎地域持続的発展計画」",
+      "url": "https://engaru.jp/common/img/content/content_20260305_111857.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "北海道",
@@ -7958,7 +8000,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1889年の町村制で27村が1町5村に統合され、1954年の昭和の大合併を経て中新田町・小野田町・宮崎町の3町になりました。2003年4月1日に3町が合併し、加美町が誕生しました。",
+    "sources": [
+     {
+      "name": "加美町「加美町の概要」",
+      "url": "https://www.town.kami.miyagi.jp/soshikikarasagasu/somuka/kamimachinogaiyo/470.html"
+     },
+     {
+      "name": "加美町「新町建設計画」",
+      "url": "https://www.town.kami.miyagi.jp/choseijoho/seisaku_keikaku/keikaku/1202.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "宮城県",
@@ -8066,7 +8122,21 @@
      "desc": "夏に旬を迎える、三陸の海の幸",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "旧種市町と旧大野村が合併し、2006年1月1日に洋野町が誕生しました。江戸時代は八戸藩領で、古くから馬の産地として知られていました。",
+    "sources": [
+     {
+      "name": "洋野町「洋野町プロフィール」",
+      "url": "https://www.town.hirono.iwate.jp/profile.html"
+     },
+     {
+      "name": "洋野町「合併20周年記念講演」",
+      "url": "https://www.town.hirono.iwate.jp/doc/2026050100017/"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "岩手県",
@@ -8084,7 +8154,21 @@
      "desc": "野田村で作られる、海水を煮詰めた塩",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "江戸時代から製塩が盛んで、塩を運んだ道は「野田塩ベコの道」と呼ばれます。1889年2月16日に野田村と玉川村が合併し、現在の野田村が成立しました。",
+    "sources": [
+     {
+      "name": "野田村「村の案内」",
+      "url": "https://www.vill.noda.iwate.jp/gyoseijoho/nodamuranogaiyo/734.html"
+     },
+     {
+      "name": "野田村「村勢要覧 資料編」",
+      "url": "https://www.vill.noda.iwate.jp/material/files/group/1/r7sonseiyouran2.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "秋田県",
@@ -8140,7 +8224,21 @@
      "desc": "仙北平野で作られる、日本有数の穀倉地帯の米",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "2005年3月22日に大曲市・神岡町・西仙北町・中仙町・協和町・南外村・仙北町・太田町の1市6町1村が合併して誕生しました。毎年8月に全国花火競技大会「大曲の花火」が開かれます。",
+    "sources": [
+     {
+      "name": "大仙市「市のプロフィール」",
+      "url": "https://www.city.daisen.lg.jp/docs/2021022600038/"
+     },
+     {
+      "name": "大仙市「市町村合併の歴史」",
+      "url": "https://www.city.daisen.lg.jp/uploads/contents/archive_0000001388_00/R1_kikakuten03.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "秋田県",
@@ -8727,7 +8825,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "1955年2月11日に芦ヶ久保村と横瀬村が合併し、1984年10月1日に町制を施行しました。秩父地方の東の玄関口で、2025年に合併70周年・町制施行40周年を迎えました。",
+    "sources": [
+     {
+      "name": "横瀬町「令和6年度 施政方針」",
+      "url": "https://www.town.yokoze.saitama.jp/yokoze/machitukuri/236"
+     },
+     {
+      "name": "横瀬町「令和8年度 施政方針」",
+      "url": "https://www.town.yokoze.saitama.jp/yokoze/machitukuri/62627"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "新潟県",
