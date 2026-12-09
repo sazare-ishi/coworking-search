@@ -361,6 +361,7 @@ footer p{margin:6px 0}
     if(pref.length>5) h+=`<button class="more" data-more="${pref.length-5}">ほかに${pref.length-5}件を見る</button><div class="pref-rest" hidden>`+pref.slice(5).map(d=>dishItem(d,f)).join('')+`</div>`;
     return h;
   }
+  const purposeOf=f=>/調べもの|調査研究|学習|自習/.test(f.conditions||'')?'学習・調査研究が目的。仕事などでの利用が認められるかは図書館の判断なので、窓口で確認':'目的の制限は確認できていません。仕事などで使う場合は窓口で確認';
   const condTypes=f=>{const c=f.conditions||'';if(f.cat==='library'||!c||/要確認/.test(c))return '';const t=[];
     if(/誰でも|だれでも|無人受付/.test(c)&&!/登録|会員制/.test(c))t.push('だれでも使える');
     if(/無料.{0,6}登録|登録\(無料|利用者登録|利用登録/.test(c))t.push('無料の登録で使える');
@@ -386,7 +387,7 @@ footer p{margin:6px 0}
       <div class="place">${esc(f.pref)} ${esc(f.city)}</div>
       ${f.approxPin?'<p class="pin-note">地図のピンはおおよその位置です</p>':''}
       <div class="badges">${f.suspended?'<span class="badge warn">利用申請の受付停止中</span>':''}<span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${f.access==='open'?'<span class="badge acc-open">誰でも使える</span>':f.target?'<span class="badge acc-lim">対象: '+esc(f.target)+'</span>':''}${f.cat==='library'?`<span class="badge free">PC作業可</span><span class="badge ${/^あり/.test(f.power||'')?'':'warn'}">電源: ${esc(f.power||'要確認')}</span><span class="badge ${/^あり/.test(f.wifi||'')?'':'warn'}">Wi-Fi: ${esc(f.wifi||'要確認')}</span>`:''}${f.cat==='library'?'':needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">${/^\d{4}-\d{2}-\d{2}$/.test(f.checked)?"確認日":"情報の時点"} ${esc(f.checked)}</span></div>
-      <dl>${[[f.cat==='library'?'PC席':'作業場所',f.space],...(f.cat==='library'?[['料金',f.price],['利用条件',f.conditions]]:[['会員登録',regOf(f)],['料金',f.price],['対象者',targetOf(f)],['ドロップイン',(!f.oneTime||f.oneTime==='要確認')?'問い合わせて確認':f.oneTime.replace(/^要確認/,'問い合わせて確認 ')],...(condTypes(f)?[['条件タイプ',condTypes(f)]]:[]),['補足',f.conditions]]),['開館',f.hours],['休館',f.closed],['住所',f.address],...(f.cat==='library'?[]:[['併設',f.extras]]),['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
+      <dl>${[[f.cat==='library'?'PC席':'作業場所',f.space],...(f.cat==='library'?[['料金',f.price],['利用目的',purposeOf(f)],['利用条件',f.conditions]]:[['会員登録',regOf(f)],['料金',f.price],['対象者',targetOf(f)],['ドロップイン',(!f.oneTime||f.oneTime==='要確認')?'問い合わせて確認':f.oneTime.replace(/^要確認/,'問い合わせて確認 ')],...(condTypes(f)?[['条件タイプ',condTypes(f)]]:[]),['補足',f.conditions]]),['開館',f.hours],['休館',f.closed],['住所',f.address],...(f.cat==='library'?[]:[['併設',f.extras]]),['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
       <div class="links">
         <a class="official ${needsCheck(f)?'check':''}" href="${officialSearch(f)}" target="_blank" rel="noopener">公式サイトを探す</a>
         ${f.sourceUrl&&f.sourceUrl!==f.officialUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">${/chisou\.go\.jp/.test(f.sourceUrl)?'国の一覧(内閣府)':/\.pdf(\?|$)/i.test(f.sourceUrl)?'出典(PDF)':'情報の出典'}</a>`:''}
