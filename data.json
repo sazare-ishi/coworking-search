@@ -6722,6 +6722,33 @@
    "power": "要確認",
    "wifi": "あり(ギガらくWi-Fi・登録不要)",
    "id": "f303"
+  },
+  {
+   "name": "福井県立図書館",
+   "pref": "福井県",
+   "city": "福井市",
+   "muni": "福井市",
+   "space": "館内の無線LANが自由に使える。持ち込みのパソコンなどの情報端末も使える(利用規程に規定あり)",
+   "conditions": "キーボードの操作音が出るパソコンは、図書館が指定する場所で使う。音を出す場合はイヤホンなどで音漏れに配慮する。接続と利用は自己責任。利用目的の制限は確認できていません。電源・席数は要確認",
+   "address": "福井県福井市下馬町51-11",
+   "operator": "公的:福井県(県立図書館)",
+   "status": "公式で確認",
+   "note": "利用規程第7条・第11条による。電源席・開館時間・休館日は公式ページで要確認。ピンはおおよその位置",
+   "officialUrl": "https://www.library-archives.pref.fukui.lg.jp/tosyo/",
+   "sourceUrl": "https://www.library-archives.pref.fukui.lg.jp/tosyo/file/700163.pdf",
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "hours": "要確認",
+   "closed": "要確認",
+   "checked": "2026-12-09",
+   "cat": "library",
+   "approxPin": true,
+   "lat": 36.0603,
+   "lng": 136.2345,
+   "power": "要確認",
+   "wifi": "あり(公衆無線LAN)",
+   "id": "f304"
   }
  ],
  "municipalities": [
