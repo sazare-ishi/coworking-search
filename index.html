@@ -196,6 +196,9 @@ footer p{margin:6px 0}
   const gmaps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
   // 施設から目的地までの経路(Googleマップが今の道路状況で所要時間を出す)
   const gdir=(from,to,mode)=>'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(from)+'&destination='+encodeURIComponent(to)+'&travelmode='+mode;
+  // 連絡フォーム(Googleフォーム)のURL。作成したらここに入れる。空の間は従来のGitHub投稿画面を使う
+  const REPORT_FORM_URL='';
+  const reportUrl=f=>REPORT_FORM_URL?REPORT_FORM_URL+(REPORT_FORM_URL.includes('?')?'&':'?')+'usp=pp_url':'https://github.com/sazare-ishi/coworking-search/issues/new?title='+encodeURIComponent('【施設情報】'+f.name)+'&body='+encodeURIComponent('施設名:'+f.name+'\n内容(訂正/最新情報/削除):\n確認できるページ(URL):');
   const gsearch=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
   const officialSearch=f=>{const nm=f.name.replace(/[（(][^）)]*[）)]/g,' ').replace(/\s+/g,' ').trim();let host='';try{host=new URL(f.officialUrl).hostname.replace(/^www\./,'')}catch(e){}return gsearch(host?`site:${host} ${nm}`:`${nm} ${f.city} 公式サイト`);};
   // お店さがし用: 番地・ビル名を外して「都県+市区町村+町名」まで(番地まで入れるとビル1件に飛ぶため)
@@ -373,7 +376,7 @@ footer p{margin:6px 0}
         <a class="official ${needsCheck(f)?'check':''}" href="${officialSearch(f)}" target="_blank" rel="noopener">公式サイトを探す</a>
         ${f.sourceUrl&&f.sourceUrl!==f.officialUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">${/chisou\.go\.jp/.test(f.sourceUrl)?'国の一覧(内閣府)':/\.pdf(\?|$)/i.test(f.sourceUrl)?'出典(PDF)':'情報の出典'}</a>`:''}
         <a href="${gmaps(placeQuery(f))}" target="_blank" rel="noopener">地図</a>
-        <a href="https://github.com/sazare-ishi/coworking-search/issues/new?title=${encodeURIComponent('【施設情報】'+f.name)}&body=${encodeURIComponent('施設名:'+f.name+'\n内容(訂正/最新情報/削除):\n確認できるページ(URL):')}" target="_blank" rel="noopener">情報提供</a>
+        <a href="${reportUrl(f)}" target="_blank" rel="noopener">訂正・情報提供</a>
       </div>
       ${m.history?`<div class="land"><div class="land-title">この土地のこと(${esc(m.name)})</div><p>${esc(m.history.text)}</p><div class="src">出典: ${m.history.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join('、')}(公的資料をもとに要約・確認日 ${esc(m.history.checked)})</div></div>`:''}
       <div class="lunch">
