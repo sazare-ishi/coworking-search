@@ -7613,6 +7613,33 @@
    "power": "要確認",
    "wifi": "あり(館内・ID/パスワードは館内掲示)",
    "id": "f336"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "要確認(公式の開館カレンダーで確認)",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "公式で確認",
+   "name": "宮城県図書館(3階 閲覧席・社会人閲覧席)",
+   "pref": "宮城県",
+   "city": "仙台市",
+   "muni": "仙台市",
+   "space": "3階に社会人専用の指定席(4人掛け・テーブル5〜8、25〜32)と誰でも使える一般閲覧席(自由席)",
+   "conditions": "3階のすべての閲覧席で、調査研究目的の電卓・パソコン等の電子機器を使用可(打鍵音に配慮)。社会人閲覧席はカウンターで席札が必要。一般席では当館資料を使わない受験・試験勉強での席の占有は不可。館内でMIYAGI Free Wi-Fiが利用可。席でコンセント使用の可否は公式で未確認",
+   "address": "宮城県仙台市泉区紫山1丁目1-1",
+   "operator": "公的:宮城県(県立図書館)",
+   "note": "電源の有無・開館時間は公式サイトで要確認。ピンは市の代表点",
+   "officialUrl": "https://www.library.pref.miyagi.jp/",
+   "sourceUrl": "https://www.library.pref.miyagi.jp/faq/03.html",
+   "hours": "要確認(公式の開館カレンダーで確認)",
+   "lat": 38.2682,
+   "lng": 140.8694,
+   "power": "要確認",
+   "wifi": "あり(MIYAGI Free Wi-Fi・館内)",
+   "id": "f337"
   }
  ],
  "municipalities": [
