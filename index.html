@@ -97,7 +97,7 @@ dt{color:var(--sub)} dd{margin:0}
 #map{height:46vh;min-height:280px;max-height:520px;border:1px solid var(--line);border-radius:10px;z-index:0}
 .leaflet-container{font-family:inherit}
 .cover{font-size:12px;color:var(--sub)}
-details.about{position:absolute;top:3px;right:6px;z-index:5;text-align:right}details.about summary{cursor:pointer;font-size:11px;color:var(--sub)}details.about[open]{left:6px}details.about p{margin:4px 0 0;text-align:left;font-size:11px;line-height:1.5;background:#fff;border:1px solid #d5dbe8;border-radius:6px;padding:6px 8px}
+details.about{position:absolute;top:3px;right:6px;z-index:5;text-align:right}details.about summary{cursor:pointer;font-size:11px;color:var(--sub)}details.about[open]{position:static;margin:-18px 0 6px}details.about p{margin:4px 0 0;text-align:left;font-size:11px;line-height:1.5;background:#fff;border:1px solid #d5dbe8;border-radius:6px;padding:6px 8px}
 .disc{font-size:11px;color:var(--sub);margin:8px 0 0;line-height:1.5}
 main>.disc{text-align:center;margin:16px 0}
 .locbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;color:var(--ink);font-family:inherit}
@@ -152,10 +152,10 @@ footer p{margin:6px 0}
 </head>
 <body>
 <header>
+  <details class="about"><summary>※非公式サイトです(このサイトについて)</summary><p class="cover">※施設は順次追加中です。運営者からの声お待ちしてます。</p><p class="cover">※施設の公式サイトではありません。公開情報をもとにまとめた非公式のサイトです。利用の前に、必ず各施設の公式情報をご確認ください。</p></details>
   <p class="catch">AI時代だからこそ、PC持って出かけよう!</p>
   <h1>どこでもワーク<span class="amp">&amp;</span>…</h1>
   <p class="lead">訪問先での仕事のあとは『知る・見る・学ぶ・食べる』<br>全国の公的なコワーキングスペースや図書館を検索。<br>仕事のあとの、その土地での過ごし方もご提案します。</p>
-  <details class="about"><summary>※非公式サイトです(このサイトについて)</summary><p class="cover">※施設は順次追加中です。運営者からの声お待ちしてます。</p><p class="cover">※施設の公式サイトではありません。公開情報をもとにまとめた非公式のサイトです。利用の前に、必ず各施設の公式情報をご確認ください。</p></details>
 </header>
 <main>
   <details class="must"><summary>必ずお読みください(コワーキングの利用条件)</summary><div class="mb">
