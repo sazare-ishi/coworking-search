@@ -7343,6 +7343,33 @@
    "power": "要確認",
    "wifi": "あり(Tokushima Free Wi-Fi)",
    "id": "f326"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "要確認(公式の開館カレンダーを参照)",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "一部確認",
+   "name": "愛媛県立図書館(2階 学習室・軽読書室)",
+   "pref": "愛媛県",
+   "city": "松山市",
+   "muni": "松山市",
+   "space": "2階に第1・第2学習室(ブース型の机)と軽読書室。予約不要・先着順",
+   "conditions": "持込PCでの自習は軽読書室を利用(キーボード付き電子機器は軽読書室のみ)。一般図書室(パソコン優先席あり)とえひめ資料室は、その部屋の図書を使う場合にPC利用可。2階が満席でも他の階での自習は不可",
+   "address": "愛媛県松山市(住所は公式サイトで確認)",
+   "operator": "公的:愛媛県(県立図書館)",
+   "note": "館内の電源は使用不可(公式の自習案内)。Wi-Fiは1・2階で利用可。軽読書室は飲食可。開館時間・休館日は公式の開館カレンダーで確認。ピンは市の代表点",
+   "officialUrl": "https://lib.ehimetosyokan.jp/",
+   "sourceUrl": "https://lib.ehimetosyokan.jp/page_id20/zisyu",
+   "hours": "要確認",
+   "lat": 33.8416,
+   "lng": 132.7657,
+   "power": "なし(館内の電源は使用不可)",
+   "wifi": "あり(1・2階)",
+   "id": "f327"
   }
  ],
  "municipalities": [
