@@ -7586,6 +7586,33 @@
    "power": "要確認",
    "wifi": "あり(館内全域)",
    "id": "f335"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "要確認(公式の開館カレンダーで確認)",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "一部確認",
+   "name": "北海道立図書館(閲覧室・無線LAN)",
+   "pref": "北海道",
+   "city": "江別市",
+   "muni": "江別市",
+   "space": "一般資料閲覧室・北方資料閲覧室で資料を閲覧。館内で無線LANが利用可能",
+   "conditions": "公衆無線LANは利用運用要領への同意が必要で、接続用ID・パスワードは館内に掲示。閲覧用インターネット端末は一般資料閲覧室4台・北方資料閲覧室2台(カウンター申込・1回1時間・印刷不可)。持込PC用の席・電源は公式で未確認",
+   "address": "北海道江別市文京台東町41番地",
+   "operator": "公的:北海道(道立図書館)",
+   "note": "席数・電源・持込PCの可否・開館時間は公式サイトで要確認。ピンは市の代表点",
+   "officialUrl": "https://www.library.pref.hokkaido.jp/",
+   "sourceUrl": "https://www.library.pref.hokkaido.jp/web/guide/aj7p5p0000001gzq.html",
+   "hours": "要確認(公式の開館カレンダーで確認)",
+   "lat": 43.1034,
+   "lng": 141.5365,
+   "power": "要確認",
+   "wifi": "あり(館内・ID/パスワードは館内掲示)",
+   "id": "f336"
   }
  ],
  "municipalities": [
