@@ -7235,6 +7235,33 @@
    "power": "なし(席ごとのコンセントなし)",
    "wifi": "あり(館内Wi-Fi・学習室内で利用可)",
    "id": "f322"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "要確認(公式の開館カレンダーを参照)",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "一部確認",
+   "name": "広島県立図書館(パソコン利用席)",
+   "pref": "広島県",
+   "city": "広島市",
+   "muni": "広島市",
+   "space": "パソコン利用席(図書館資料とあわせてノートPC・タブレットを使う席)",
+   "conditions": "図書館資料とあわせて使う場合に利用可。デスクトップPCの持ち込みは不可。持込資料のみの自習は不可。飲食は蓋付き容器での水分補給のみ",
+   "address": "広島県広島市中区千田町三丁目7番47号(広島県情報プラザ内)",
+   "operator": "公的:広島県(県立図書館)",
+   "note": "電源は公式FAQの記載による。Wi-Fiは公式に記載なし。ピンは市の代表点",
+   "officialUrl": "https://www2.hplibra.pref.hiroshima.jp/",
+   "sourceUrl": "https://www2.hplibra.pref.hiroshima.jp/pid96/pid924",
+   "hours": "火〜金 9:30〜19:00 / 土・日 9:30〜17:00",
+   "lat": 34.3853,
+   "lng": 132.4553,
+   "power": "あり(パソコン利用席)",
+   "wifi": "要確認",
+   "id": "f323"
   }
  ],
  "municipalities": [
