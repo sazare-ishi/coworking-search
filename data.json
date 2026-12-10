@@ -7640,6 +7640,33 @@
    "power": "要確認",
    "wifi": "あり(MIYAGI Free Wi-Fi・館内)",
    "id": "f337"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "月曜、毎月第2木曜(祝日の場合は翌平日)、年末年始、館内整理期間",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "一部確認",
+   "name": "愛知県図書館(1階 Yotteko・2〜4階 閲覧席)",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "muni": "名古屋市",
+   "space": "学習室はないが、1階エントランスの「Yotteko(ヨッテコ)」(学習・資料閲覧に利用可)と2〜4階の閲覧席を利用できる。試験期間など混雑時は5階の大会議室を学習室として開放する場合あり(日程は公式で確認)",
+   "conditions": "Wi-Fi(Aichi_Free_Wi-Fi)は1階Yotteko・AV室・2〜4階の閲覧スペース・5階会議室・レストラン・ロビー等で利用可。持込PCの可否・席ごとの電源は公式で未確認",
+   "address": "愛知県名古屋市東区東芸町1丁目1番地(愛知芸術文化センター内)※公式で要確認",
+   "operator": "公的:愛知県(県図書館)",
+   "note": "電源席は要確認。ピンは市の代表点",
+   "officialUrl": "https://www.aichi-pref-library.jp/",
+   "sourceUrl": "https://www.aichi-pref-library.jp/s007/010/090/050/index.html",
+   "hours": "火〜金 10:00〜20:00、土・日・祝 10:00〜18:00(名古屋市の施設案内に基づく・公式で要確認)",
+   "lat": 35.1815,
+   "lng": 136.9066,
+   "power": "要確認",
+   "wifi": "あり(Aichi_Free_Wi-Fi・館内の閲覧スペース等)",
+   "id": "f338"
   }
  ],
  "municipalities": [
