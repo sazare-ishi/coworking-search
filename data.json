@@ -7532,6 +7532,33 @@
    "power": "要確認",
    "wifi": "あり(やまぐち FreeWI-FI Plus・2階インターネットコーナー周辺)",
    "id": "f333"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "要確認(公式の開館カレンダーで確認)",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "一部確認",
+   "name": "県立長野図書館(3階 信州・学び創造ラボ)",
+   "pref": "長野県",
+   "city": "長野市",
+   "muni": "長野市",
+   "space": "3階のCo-Learningゾーン。ワークショップやミーティングなどグループ活動に向く場で、自由に好きな場所を選んで過ごせる",
+   "conditions": "貸しスペースではない(大人数利用は公式の「信州・学び創造ラボの利用」ページを参照)。席数・電源・Wi-Fi・持込PCは公式ページで未確認。館内の貸出用インターネット端末は2階一般図書室(PC2台・タブレット4台、1回2時間、印刷不可)",
+   "address": "長野県長野市若里1丁目1番4号",
+   "operator": "公的:長野県(県立図書館)",
+   "note": "席・電源・Wi-Fiは要確認。ピンは市の代表点",
+   "officialUrl": "https://www.knowledge.pref.nagano.lg.jp/index.html",
+   "sourceUrl": "https://www.knowledge.pref.nagano.lg.jp/guidance/atsumaritai/manabilabo.html",
+   "hours": "ラボ: 平日 9:00〜19:00、土・日・祝 9:00〜17:00",
+   "lat": 36.6486,
+   "lng": 138.1812,
+   "power": "要確認",
+   "wifi": "要確認",
+   "id": "f334"
   }
  ],
  "municipalities": [
