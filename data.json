@@ -7505,6 +7505,33 @@
    "power": "要確認",
    "wifi": "あり(カウンターに案内・回線に限りあり)",
    "id": "f332"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "月曜、年末年始など(公式カレンダーで確認)",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "一部確認",
+   "name": "山口県立山口図書館(2階 閲覧席・パソコン優先席)",
+   "pref": "山口県",
+   "city": "山口市",
+   "muni": "山口市",
+   "space": "自習室はなく、2階の閲覧席を利用。持込PCはパソコン優先席で利用可",
+   "conditions": "優先席表示のある場所(パソコン優先席・新聞閲覧専用席・資料閲覧専用席など)では目的外の自習は不可。2階インターネットコーナー周辺で公衆無線LAN「やまぐち FreeWI-FI Plus」を無料利用可。館内PCはインターネット専用で文書作成・USB保存は不可",
+   "address": "山口県山口市後河原150-1",
+   "operator": "公的:山口県(県立図書館)",
+   "note": "パソコン優先席の電源・席数は公式FAQで未確認(要確認)。ピンは市の代表点",
+   "officialUrl": "https://library.pref.yamaguchi.lg.jp/",
+   "sourceUrl": "https://library.pref.yamaguchi.lg.jp/user_guide/qa/",
+   "hours": "火〜金 9:00〜19:00、土・日・祝 9:00〜17:00(公式の問合せ受付時間に基づく・開館時間は公式で確認)",
+   "lat": 34.1861,
+   "lng": 131.4706,
+   "power": "要確認",
+   "wifi": "あり(やまぐち FreeWI-FI Plus・2階インターネットコーナー周辺)",
+   "id": "f333"
   }
  ],
  "municipalities": [
