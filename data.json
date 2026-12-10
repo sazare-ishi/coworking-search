@@ -7208,6 +7208,33 @@
    "power": "あり(小研修室に用意)",
    "wifi": "要確認",
    "id": "f321"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "毎週月曜、毎月第1木曜、年末年始",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "公式で確認",
+   "name": "島根県立図書館(1階 学習室)",
+   "pref": "島根県",
+   "city": "松江市",
+   "muni": "松江市",
+   "space": "1階の学習室に40席(持ち込み資料での自習用)。利用時間の制限なし",
+   "conditions": "自由席。土・日・祝の開館時(9時)のみ電子申請で予約可(定員40席)。私語・タイプ音に配慮。一人1席まで、約30分以上の荷物放置離席は不可。飲食は基本不可(蓋付き容器の飲み物のみ)",
+   "address": "島根県松江市(県庁のとなり・住所は公式サイトで確認)",
+   "operator": "公的:島根県(県立図書館)",
+   "note": "学習室内は館内Wi-Fi利用可。席ごとのコンセントはなし。ピンは市の代表点",
+   "officialUrl": "https://www.library.pref.shimane.lg.jp/",
+   "sourceUrl": "https://www.library.pref.shimane.lg.jp/user-guide/riyoannai/studyroom.html",
+   "hours": "火〜金 9:00〜19:00(3〜10月)/ 9:00〜18:00(11〜2月)、土・日・祝 9:00〜17:00",
+   "lat": 35.4723,
+   "lng": 133.0505,
+   "power": "なし(席ごとのコンセントなし)",
+   "wifi": "あり(館内Wi-Fi・学習室内で利用可)",
+   "id": "f322"
   }
  ],
  "municipalities": [
