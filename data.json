@@ -7316,6 +7316,33 @@
    "power": "あり(パソコン優先席8席)",
    "wifi": "あり(公衆無線LAN)",
    "id": "f325"
+  },
+  {
+   "fee": "無料",
+   "price": "無料",
+   "extras": "要確認",
+   "closed": "月曜(祝日の場合は直後の平日)、第3木曜(祝日の場合は翌日)、12/29〜1/4、特別整理期間(年10日以内)",
+   "checked": "2026-12-10",
+   "cat": "library",
+   "approxPin": true,
+   "status": "一部確認",
+   "name": "徳島県立図書館",
+   "pref": "徳島県",
+   "city": "徳島市",
+   "muni": "徳島市",
+   "space": "閲覧室(席数・席の種類は公式に記載なし)",
+   "conditions": "PC持ち込み可。資料や参考書を持ち込んでの席のみの利用は不可(夏休みなど長期休暇中は文化の森の各館が持ち回りで自習室を開設)。ペットボトルは閲覧室に持ち込めずロッカー(100円・返却式)に預ける",
+   "address": "徳島県徳島市八万町向寺山1(文化の森総合公園内)",
+   "operator": "公的:徳島県(県立図書館)",
+   "note": "Wi-Fiは徳島県無料公衆無線LAN「Tokushima Free Wi-Fi」。電源は公式に記載なし。ピンは市の代表点",
+   "officialUrl": "https://library.bunmori.tokushima.jp/",
+   "sourceUrl": "https://library.bunmori.tokushima.jp/f03_situmon.html",
+   "hours": "火〜金 9:30〜19:00 / 土・日・祝 9:30〜17:00",
+   "lat": 34.0703,
+   "lng": 134.5548,
+   "power": "要確認",
+   "wifi": "あり(Tokushima Free Wi-Fi)",
+   "id": "f326"
   }
  ],
  "municipalities": [
