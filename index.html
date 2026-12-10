@@ -21,7 +21,7 @@
 }
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:15px}
-header{position:relative;border-top:3px solid #b9c7e6;padding:24px 10px 8px;max-width:1000px;margin:0 auto}
+header{border-top:3px solid #b9c7e6;padding:20px 10px 8px;max-width:1000px;margin:0 auto}
 h1{font-size:20px;margin:0 0 4px;font-weight:700;text-align:center}
 h1 .amp{font-size:.7em}
 .lead{color:var(--sub);font-size:13px;margin:0;text-align:center}
@@ -97,7 +97,6 @@ dt{color:var(--sub)} dd{margin:0}
 #map{height:46vh;min-height:280px;max-height:520px;border:1px solid var(--line);border-radius:10px;z-index:0}
 .leaflet-container{font-family:inherit}
 .cover{font-size:12px;color:var(--sub)}
-details.about{position:absolute;top:3px;right:6px;z-index:5;text-align:right}details.about summary{cursor:pointer;font-size:11px;color:var(--sub)}details.about[open]{position:static;margin:-18px 0 6px}details.about p{margin:4px 0 0;text-align:left;font-size:11px;line-height:1.5;background:#fff;border:1px solid #d5dbe8;border-radius:6px;padding:6px 8px}
 .disc{font-size:11px;color:var(--sub);margin:8px 0 0;line-height:1.5}
 main>.disc{text-align:center;margin:16px 0}
 .locbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;color:var(--ink);font-family:inherit}
@@ -133,7 +132,7 @@ footer p{margin:6px 0}
 .must[open] summary::before{content:'▼ '}
 .must .mb{padding:0 12px 10px;line-height:1.65;color:var(--ink)}
 .must ol{margin:6px 0 8px;padding-left:1.4em}.must li{margin:3px 0}.must li b{font-weight:600}
-.must p{margin:6px 0}.must .sm{font-size:12px;color:var(--sub)}
+.must p{margin:6px 0}.must.info{margin-top:-4px;border-left-color:#b9c7e6;background:#f7f9fd}.must .sm{font-size:12px;color:var(--sub)}
 .cattabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cwrap{grid-column:1/-1;display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:0 8px 0 0}.cwrap:has(button[aria-selected="true"]){background:#f1f4fb;border-color:#7b9ad6}.cwrap button{flex:1;border:0!important;background:transparent!important;text-align:left;padding:10px 12px!important;font-size:14px!important}.cwrap .switch{padding:3px 10px 3px 4px;font-size:13px}.cwrap .switch.off{opacity:.45;pointer-events:none}.cattabs>button{padding:10px 4px!important}.mapbar{justify-content:flex-end}
 .cattabs{grid-template-columns:1.3fr 1.15fr 1fr;align-items:stretch;min-width:0}.cattabs>button.both{grid-column:1/-1;font-size:13px!important}.cattabs>button .tpw{margin-right:3px}.cattabs>button{min-width:0;font-size:11px!important;line-height:1.25;white-space:normal!important}.cwrap{grid-column:auto;flex-direction:column;justify-content:center;gap:2px;padding:6px 2px}.cwrap button{flex:none;width:100%;text-align:center;padding:4px 2px!important}.cwrap .switch{padding:2px 8px 2px 3px;font-size:11px;gap:5px}.cwrap .switch .knob{width:28px;height:16px}.cwrap .switch .knob::after{width:12px;height:12px}.cwrap .switch input:checked+.knob::after{left:14px}.cattabs>button{padding:6px 2px!important;display:flex;align-items:center;justify-content:center}
 .searchrow{display:flex;align-items:flex-start;gap:8px;margin:12px 0 8px}.searchrow .searchbox{flex:1;min-width:0;margin:0}.searchrow .locbtn{white-space:nowrap;padding:8px 12px;flex:none}
@@ -152,7 +151,6 @@ footer p{margin:6px 0}
 </head>
 <body>
 <header>
-  <details class="about"><summary>※非公式サイトです(このサイトについて)</summary><p class="cover">※施設は順次追加中です。運営者からの声お待ちしてます。</p><p class="cover">※施設の公式サイトではありません。公開情報をもとにまとめた非公式のサイトです。利用の前に、必ず各施設の公式情報をご確認ください。</p></details>
   <p class="catch">AI時代だからこそ、PC持って出かけよう!</p>
   <h1>どこでもワーク<span class="amp">&amp;</span>…</h1>
   <p class="lead">訪問先での仕事のあとは『知る・見る・学ぶ・食べる』<br>全国の公的なコワーキングスペースや図書館を検索。<br>仕事のあとの、その土地での過ごし方もご提案します。</p>
@@ -172,6 +170,7 @@ footer p{margin:6px 0}
     <p class="sm"><b>「誰でも使える」</b>は、公式の資料で、住んでいる場所・勤務先・職業などの制限が見当たらず、地域の外の人も対象と読めるものです(登録や料金は条件に数えていません)。<b>「対象: ○○」</b>は、公式の資料に対象者が書かれているものです。どちらも付いていないものは、確認できていません。</p>
     <p class="sm">運営の「公的」は自治体などが運営、「準公的」は自治体が設置して民間が運営(補助を含む)です。図書館は、持ち込みPCが使えると確認できたものだけを載せています。</p>
   </div></details>
+  <details class="must info"><summary>※非公式サイトです(このサイトについて)</summary><div class="mb"><p>※施設は順次追加中です。運営者からの声お待ちしてます。</p><p>※施設の公式サイトではありません。公開情報をもとにまとめた非公式のサイトです。利用の前に、必ず各施設の公式情報をご確認ください。</p></div></details>
   <div class="cattabs" id="cattabs" role="tablist"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#7a8699"></i></span>コワーキング</button><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#7a8699"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="lodge" aria-selected="false"><span class="tpw dia"><i class="tp" style="background:#7a8699"></i></span>公営の宿</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both">すべて</button></div>
   <div class="chks" id="chks"><label class="chk" id="freeLabel"><input type="checkbox" id="freeOnly"><span>誰でも使える</span></label><label class="chk"><input type="checkbox" id="dropOnly"><span>ドロップイン可</span></label><label class="chk"><input type="checkbox" id="noFee"><span>無料</span></label></div>
     <div class="legend" id="legend" aria-label="ピンの色" style="margin:0 0 10px"></div>
