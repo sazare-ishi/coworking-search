@@ -138,6 +138,10 @@ footer p{margin:6px 0}
 .cattabs{grid-template-columns:1.3fr 1.15fr 1fr;align-items:stretch;min-width:0}.cattabs>button.both{grid-column:1/-1;font-size:13px!important}.cattabs>button .tpw{margin-right:3px}.cattabs>button{min-width:0;font-size:11px!important;line-height:1.25;white-space:normal!important}.cwrap{grid-column:auto;flex-direction:column;justify-content:center;gap:2px;padding:6px 2px}.cwrap button{flex:none;width:100%;text-align:center;padding:4px 2px!important}.cwrap .switch{padding:2px 8px 2px 3px;font-size:11px;gap:5px}.cwrap .switch .knob{width:28px;height:16px}.cwrap .switch .knob::after{width:12px;height:12px}.cwrap .switch input:checked+.knob::after{left:14px}.cattabs>button{padding:6px 2px!important;display:flex;align-items:center;justify-content:center}
 .searchrow{display:flex;align-items:flex-start;gap:8px;margin:12px 0 8px}.searchrow .searchbox{flex:1;min-width:0;margin:0}.searchrow .locbtn{white-space:nowrap;padding:8px 12px;flex:none}
 .badge.acc-open{background:#eaf6ee;border-color:#b9dfc4;color:#2f6b45}.badge.acc-lim{background:#fdf3e3;border-color:#ecd2a2;color:#8a5a12}
+.notes{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}.notes .must{flex:1 1 240px;margin:0}.notes .must[open]{flex-basis:100%}.notes .must summary{padding:7px 12px;font-size:12.5px}.must.info{margin-top:0}
+.step{font-size:12px;color:var(--sub);margin:12px 0 5px;font-weight:600}.step b{display:inline-block;width:17px;height:17px;line-height:16px;text-align:center;border:1px solid #b9c7e6;border-radius:50%;background:#f1f4fb;color:#3b5b9a;margin-right:6px;font-size:11px}
+.cattabs button[aria-selected="true"]{background:#e6edfa!important;border-color:#5b7fc4!important;box-shadow:0 0 0 1px #5b7fc4;font-weight:700}.cwrap:has(button[aria-selected="true"]){background:#e6edfa!important;border-color:#5b7fc4!important;box-shadow:0 0 0 1px #5b7fc4}
+@media(min-width:700px){.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr))}.chip{text-align:center;padding:4px 6px}}
 </style>
 <style>
 .cattabs{grid-template-columns:repeat(3,1fr)!important;gap:6px!important}
@@ -157,8 +161,9 @@ footer p{margin:6px 0}
   <p class="lead">訪問先での仕事のあとは『知る・見る・学ぶ・食べる』<br>全国の公的なコワーキングスペースや図書館を検索。<br>仕事のあとの、その土地での過ごし方もご提案します。</p>
 </header>
 <main>
-  <details class="must"><summary>必ずお読みください(コワーキングの利用条件)</summary><div class="mb">
-    <p>コワーキングの条件は施設ごとに違います。行く前に、公式サイトや電話で最新の内容を確認してください。条件は、おおまかに次の6つに分かれます(1つの施設が複数に当てはまることもあります)。</p>
+  <div class="notes">
+  <details class="must"><summary>必ずお読みください</summary><div class="mb">
+    <p><b>コワーキングの利用条件について。</b>コワーキングの条件は施設ごとに違います。行く前に、公式サイトや電話で最新の内容を確認してください。条件は、おおまかに次の6つに分かれます(1つの施設が複数に当てはまることもあります)。</p>
     <ol>
       <li><b>だれでも使える</b>:登録なしで使えます(無人受付など)。</li>
       <li><b>無料の登録で使える</b>:初回に利用者登録をします。身分証が必要なところもあります。</li>
@@ -172,9 +177,13 @@ footer p{margin:6px 0}
     <p class="sm">運営の「公的」は自治体などが運営、「準公的」は自治体が設置して民間が運営(補助を含む)です。図書館は、持ち込みPCが使えると確認できたものだけを載せています。</p>
   </div></details>
   <details class="must info"><summary>このサイトについて(※非公式です)</summary><div class="mb"><p>※施設は順次追加中です。運営者からの声お待ちしてます。</p><p>※施設の公式サイトではありません。公開情報をもとにまとめた非公式のサイトです。利用の前に、必ず各施設の公式情報をご確認ください。</p></div></details>
+  </div>
+  <p class="step"><b>1</b>探すもの</p>
   <div class="cattabs" id="cattabs" role="tablist"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#7a8699"></i></span>コワーキング</button><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#7a8699"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="lodge" aria-selected="false"><span class="tpw dia"><i class="tp" style="background:#7a8699"></i></span>公営の宿</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both">すべて</button></div>
+  <p class="step"><b>2</b>条件(いくつでも)</p>
   <div class="chks" id="chks"><label class="chk" id="freeLabel"><input type="checkbox" id="freeOnly"><span>誰でも使える</span></label><label class="chk"><input type="checkbox" id="dropOnly"><span>ドロップイン可</span></label><label class="chk"><input type="checkbox" id="noFee"><span>無料</span></label></div>
     <div class="legend" id="legend" aria-label="ピンの色" style="margin:0 0 10px"></div>
+  <p class="step"><b>3</b>場所(地図を動かすか、下で選ぶ)</p>
   <div class="searchrow">
     <div class="searchbox">
       <input type="search" id="muniq" placeholder="市区町村名で探す(例: 垂井町、札幌市)" autocomplete="off" aria-label="市区町村名で探す" aria-controls="sugg">
