@@ -141,7 +141,16 @@ footer p{margin:6px 0}
 .notes{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}.notes .must{flex:1 1 240px;margin:0}.notes .must[open]{flex-basis:100%}.notes .must summary{padding:7px 12px;font-size:12.5px}.must.info{margin-top:0}
 .step{font-size:12px;color:var(--sub);margin:12px 0 5px;font-weight:600}.step b{display:inline-block;width:17px;height:17px;line-height:16px;text-align:center;border:1px solid #b9c7e6;border-radius:50%;background:#f1f4fb;color:#3b5b9a;margin-right:6px;font-size:11px}
 .cattabs button[aria-selected="true"]{background:#e6edfa!important;border-color:#5b7fc4!important;box-shadow:0 0 0 1px #5b7fc4;font-weight:700}.cwrap:has(button[aria-selected="true"]){background:#e6edfa!important;border-color:#5b7fc4!important;box-shadow:0 0 0 1px #5b7fc4}
-@media(min-width:700px){.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr))}.chip{text-align:center;padding:4px 6px}}
+.steps{border:1px solid var(--line);border-radius:12px;background:#fff;margin:12px 0 12px;overflow:hidden}
+.stp{padding:10px 12px 12px;border-left:4px solid #b9c7e6}.stp+.stp{border-top:1px solid var(--line)}
+.stp.s1{border-left-color:#b9c7e6;background:#fbfcff}.stp.s2{border-left-color:#bfe0cc;background:#fbfefc}.stp.s3{border-left-color:#f0d3a8;background:#fffdf9}
+.stp .step{margin:0 0 8px;font-size:15px;color:var(--ink)}.stp .step b{width:22px;height:22px;line-height:21px;font-size:13px;margin-right:8px;vertical-align:1px}
+.stp.s2 .step b{border-color:#bfe0cc;background:#eef8f2;color:#2f7a4f}.stp.s3 .step b{border-color:#f0d3a8;background:#fdf3e4;color:#a8651c}
+.stp .step small{font-size:11.5px;font-weight:400;color:var(--sub);margin-left:8px}
+.stp .cattabs,.stp .chks,.stp .searchrow,.stp .chips{margin-bottom:8px}.stp>:last-child{margin-bottom:0}
+.chips{display:grid!important;grid-template-columns:repeat(4,1fr);gap:6px}.chip{text-align:center;padding:5px 2px}
+@media(min-width:700px){.chips{grid-template-columns:repeat(6,1fr)!important}}
+@media(min-width:1040px){.chips{grid-template-columns:repeat(12,1fr)!important}}
 </style>
 <style>
 .cattabs{grid-template-columns:repeat(3,1fr)!important;gap:6px!important}
@@ -178,12 +187,18 @@ footer p{margin:6px 0}
   </div></details>
   <details class="must info"><summary>このサイトについて(※非公式です)</summary><div class="mb"><p>※施設は順次追加中です。運営者からの声お待ちしてます。</p><p>※施設の公式サイトではありません。公開情報をもとにまとめた非公式のサイトです。利用の前に、必ず各施設の公式情報をご確認ください。</p></div></details>
   </div>
-  <p class="step"><b>1</b>探すもの</p>
+  <section class="steps" aria-label="施設をえらぶ3つの手順">
+  <div class="stp s1">
+  <p class="step"><b>1</b>探すもの<small>まず種類をえらぶ</small></p>
   <div class="cattabs" id="cattabs" role="tablist"><button type="button" role="tab" data-cat="cowork" aria-selected="true"><span class="tpw"><i class="tp" style="background:#7a8699"></i></span>コワーキング</button><button type="button" role="tab" data-cat="library" aria-selected="false"><span class="tpw sq"><i class="tp" style="background:#7a8699"></i></span>PC可能図書館</button><button type="button" role="tab" data-cat="lodge" aria-selected="false"><span class="tpw dia"><i class="tp" style="background:#7a8699"></i></span>公営の宿</button><button type="button" role="tab" data-cat="all" aria-selected="false" class="both">すべて</button></div>
-  <p class="step"><b>2</b>条件(いくつでも)</p>
+  </div>
+  <div class="stp s2">
+  <p class="step"><b>2</b>条件<small>しぼりこみ(いくつでも・なくてもOK)</small></p>
   <div class="chks" id="chks"><label class="chk" id="freeLabel"><input type="checkbox" id="freeOnly"><span>誰でも使える</span></label><label class="chk"><input type="checkbox" id="dropOnly"><span>ドロップイン可</span></label><label class="chk"><input type="checkbox" id="noFee"><span>無料</span></label></div>
-    <div class="legend" id="legend" aria-label="ピンの色" style="margin:0 0 10px"></div>
-  <p class="step"><b>3</b>場所(地図を動かすか、下で選ぶ)</p>
+    <div class="legend" id="legend" aria-label="ピンの色" style="margin:0"></div>
+  </div>
+  <div class="stp s3">
+  <p class="step"><b>3</b>場所<small>地図を動かす・名前で探す・県をえらぶ</small></p>
   <div class="searchrow">
     <div class="searchbox">
       <input type="search" id="muniq" placeholder="市区町村名で探す(例: 垂井町、札幌市)" autocomplete="off" aria-label="市区町村名で探す" aria-controls="sugg">
@@ -193,6 +208,8 @@ footer p{margin:6px 0}
   </div>
   <div class="chips" id="prefs"></div>
   <details class="prefpick" id="prefpick"><summary>すべての都道府県から選ぶ(47都道府県)</summary><div id="regions"></div></details>
+  </div>
+  </section>
   <p class="maphint">地図を動かすと、表示されている範囲の施設が下に並びます。ピンを押すとその施設のカードに移ります。</p>
   <div id="map" role="region" aria-label="施設の地図"></div>
   <p class="msg" id="msg" aria-live="polite"></p>
