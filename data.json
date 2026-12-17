@@ -9290,7 +9290,21 @@
      "desc": "つぶしたご飯を棒に巻いて焼いたもの。鍋に入れて食べる",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "久保田藩と南部藩の藩境にあたる要所で、花輪は城下町として栄え、尾去沢は鉱山の町でした。昭和47年4月1日に花輪町・十和田町・尾去沢町・八幡平村が合併し、市制を施行しました。",
+    "sources": [
+     {
+      "name": "鹿角市「まち歩き観光のススメ」",
+      "url": "https://www.city.kazuno.akita.jp/soshiki/sangyokatsuryoku/kankokoryu/gyomu/2/3/2032.html"
+     },
+     {
+      "name": "秋田県「市町村要覧(鹿角市)」",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000003802_00/kauzno.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "秋田県",
@@ -10919,7 +10933,21 @@
      "desc": "下條村で作られている、信州の伝統野菜のにんにく",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "室町時代の文明7年(1475)に下條氏が吉岡城を築き、伊那谷で有力な領主として栄えました。明治22年に2村が合併して以来、ほかの町村と合併せず単独の村を続けています。",
+    "sources": [
+     {
+      "name": "下條村「村指定文化財」",
+      "url": "https://www.vill-shimojo.jp/gyousei/mura/bunkazai/files/siteibunnkazai.pdf"
+     },
+     {
+      "name": "岩手県「下條村視察会記録」",
+      "url": "https://www.pref.iwate.jp/area/dbps_data/_material_/_files/000/000/012/677/siryou1_2.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "長野県",
@@ -11254,7 +11282,21 @@
      "checked": "2026-12-07",
      "desc": "奥美濃地域のご当地カレー"
     }
-   ]
+   ],
+   "history": {
+    "text": "平成16年3月1日に八幡町・大和町・白鳥町・高鷲村・美並村・明宝村・和良村の7町村が新設合併して誕生しました。面積は約1,030平方キロメートルあります。",
+    "sources": [
+     {
+      "name": "岐阜県「岐阜県内の合併状況」",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/17850.pdf"
+     },
+     {
+      "name": "総務省統計局 e-Stat「廃置分合等情報 郡上市」",
+      "url": "https://www.e-stat.go.jp/municipalities/cities/absorption-separation-of-municipalities/21219"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "静岡県",
@@ -12333,7 +12375,21 @@
      "desc": "町内で採れる農産物",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "平成17年2月1日に芸北町・大朝町・千代田町・豊平町の4町が新設合併して誕生しました。広島県北西部の中国山地にある町です。",
+    "sources": [
+     {
+      "name": "総務省統計局 e-Stat「廃置分合等情報 北広島町」",
+      "url": "https://www.e-stat.go.jp/municipalities/cities/absorption-separation-of-municipalities/34369"
+     },
+     {
+      "name": "総務省「広島県の市町村合併」",
+      "url": "https://www.soumu.go.jp/gapei/hensen_hiroshima.html"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "広島県",
@@ -13533,7 +13589,21 @@
      "desc": "こんにゃくや里芋などを串に刺して、味噌をつけて焼く",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "古くは阿蘇家一族の統治下にあり、のちに加藤清正の領地、江戸時代は細川家の所領でした。昭和28年に高森町・色見村・草部村が合併し、昭和32年に野尻村も加わって現在の町になりました。",
+    "sources": [
+     {
+      "name": "高森町立高森中学校「町の沿革」",
+      "url": "https://jh.higo.ed.jp/takamojh/wysiwyg/file/download/15/5051"
+     },
+     {
+      "name": "熊本県「熊本県市町村合併史 高森町」",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/82485_102343_misc.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "大分県",
