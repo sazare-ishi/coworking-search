@@ -668,12 +668,13 @@
    "price": "個別ブース1日500円/会議ブース1時間500円・1か月15,000円(現金・カード・PayPay)",
    "extras": "要確認",
    "muni": "阪南市",
-   "lat": 34.369506,
-   "lng": 135.249325,
-   "approxPin": true,
+   "lat": 34.359455,
+   "lng": 135.239746,
+   "approxPin": false,
    "id": "f27",
    "oneTime": "要確認",
-   "target": "要確認(市外在住者の可否はページに記載なし)"
+   "target": "要確認(市外在住者の可否はページに記載なし)",
+   "pinBasis": "国土地理院 住所検索(番地): 大阪府阪南市尾崎町３５番地"
   },
   {
    "name": "北部産業創造センター フリースペース「コネクト」",
@@ -910,7 +911,7 @@
   {
    "pref": "福岡県",
    "extras": "宿泊(ドミトリー)",
-   "approxPin": true,
+   "approxPin": false,
    "name": "いいかねPalette(田川市芸術起業支援施設)",
    "city": "田川市",
    "muni": "田川市",
@@ -927,10 +928,11 @@
    "sourceUrl": "https://www8.cao.go.jp/pfi/pfi_jouhou/seminar/pdf/r7-2_seminar_4.pdf",
    "checked": "2025年(内閣府PFIセミナー資料)",
    "price": "要確認",
-   "lat": 33.586402,
-   "lng": 130.779824,
+   "lat": 33.598759,
+   "lng": 130.79306,
    "id": "f37",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 福岡県田川市猪国２５５９番地"
   },
   {
    "name": "Sapporo Business HUB(札幌市産業振興センター)",
@@ -1105,13 +1107,14 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-01",
    "price": "ドロップイン1日1,000円(時間によらず一律)。月額 個人10,000円・法人15,000円",
-   "lat": 42.471882,
-   "lng": 141.117954,
-   "approxPin": true,
+   "lat": 42.455204,
+   "lng": 141.107971,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f45",
    "oneTime": "可(ドロップイン1日)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 北海道登別市札内町１８４番地"
   },
   {
    "name": "利尻町サテライトオフィス",
@@ -1156,12 +1159,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 42.71769,
-   "lng": 141.88554,
-   "approxPin": true,
+   "lat": 42.72319,
+   "lng": 141.883072,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f47",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 北海道厚真町新町１０５番地"
   },
   {
    "name": "中富良野町 まちなかオフィス",
@@ -1181,12 +1185,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 43.404203,
-   "lng": 142.422514,
-   "approxPin": true,
+   "lat": 43.405113,
+   "lng": 142.422501,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f48",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 北海道中富良野町南町７番１２号"
   },
   {
    "name": "ワーケーションオフィスENGARU",
@@ -1232,13 +1237,14 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-01",
    "price": "一般 1時間600円・1日3,000円",
-   "lat": 42.920813,
-   "lng": 143.202285,
-   "approxPin": true,
+   "lat": 42.920818,
+   "lng": 143.202667,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f50",
    "oneTime": "可(一般の人も1日・1時間単位で利用。入室パスコードはホテルフロントで発行)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 北海道帯広市西二条南十丁目１８番地"
   },
   {
    "name": "サテライトオフィス室蘭",
@@ -1258,13 +1264,14 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-09",
    "price": "Hot Desk 500円〜(1単位あたりの内容は公式で確認)",
-   "lat": 42.340272,
-   "lng": 141.02586,
-   "approxPin": true,
+   "lat": 42.341347,
+   "lng": 141.026779,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f51",
    "oneTime": "予約すれば可(Googleフォームで予約。ホットデスク1日単位)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 北海道室蘭市東町四丁目２８番１号"
   },
   {
    "name": "岩見沢市テレワークセンター",
@@ -1284,12 +1291,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 43.168853,
-   "lng": 141.836506,
-   "approxPin": true,
+   "lat": 43.163029,
+   "lng": 141.788651,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f52",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 北海道岩見沢市上志文町４１２番地"
   },
   {
    "name": "富谷市まちづくり産業交流プラザ TOMI+",
@@ -1386,12 +1394,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 37.994627,
-   "lng": 140.631323,
-   "approxPin": true,
+   "lat": 37.995663,
+   "lng": 140.632019,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f56",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 宮城県白石市旭町一丁目５番７号"
   },
   {
    "name": "AOMORI STARTUP CENTER",
@@ -1411,14 +1420,15 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-01",
    "price": "要確認",
-   "lat": 40.827154,
-   "lng": 140.737099,
-   "approxPin": true,
+   "lat": 40.826744,
+   "lng": 140.734802,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f57",
    "oneTime": "要確認",
    "access": "open",
-   "reg": "必要(専用アプリへの登録。無料)"
+   "reg": "必要(専用アプリへの登録。無料)",
+   "pinBasis": "国土地理院 住所検索(番地): 青森県青森市新町一丁目２番１８号"
   },
   {
    "name": "ワークスペース SHIFT",
@@ -1438,14 +1448,15 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-01",
    "price": "月9,900円",
-   "lat": 40.604572,
-   "lng": 140.472537,
-   "approxPin": true,
+   "lat": 40.605122,
+   "lng": 140.473373,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f58",
    "oneTime": "一般の方のドロップインは行っていない(見学・お試しは無料・要予約)",
    "target": "弘前で「つくること」を仕事にしている人(面談・審査あり。一般のドロップインは不可)",
-   "reg": "必要(申込フォーム→30分程度の面談・審査→支払い後にSlack招待)"
+   "reg": "必要(申込フォーム→30分程度の面談・審査→支払い後にSlack招待)",
+   "pinBasis": "国土地理院 住所検索(番地): 青森県弘前市百石町３８番地"
   },
   {
    "name": "洋野町にぎわい創造交流施設 ヒロノット",
@@ -1517,12 +1528,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 39.315552,
-   "lng": 140.566809,
-   "approxPin": true,
+   "lat": 39.313889,
+   "lng": 140.567642,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f62",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 秋田県横手市四日町６番６号"
   },
   {
    "name": "鹿角市まちなかオフィス",
@@ -1542,14 +1554,15 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 40.192325,
-   "lng": 140.791588,
-   "approxPin": true,
+   "lat": 40.192326,
+   "lng": 140.791595,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f63",
    "oneTime": "要確認",
    "access": "open",
-   "reg": "必要(事前の利用申込+顔認証登録。本人確認書類を持って平日9〜18時に管理室で手続き)"
+   "reg": "必要(事前の利用申込+顔認証登録。本人確認書類を持って平日9〜18時に管理室で手続き)",
+   "pinBasis": "国土地理院 住所検索(番地): 秋田県鹿角市花輪下花輪３３番地"
   },
   {
    "name": "コミュニティスペース GATHER",
@@ -1569,12 +1582,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 39.47049,
-   "lng": 140.47133,
-   "approxPin": true,
+   "lat": 39.469707,
+   "lng": 140.47316,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f64",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 秋田県大仙市佐野町２番４号"
   },
   {
    "name": "由利本荘サテライトオフィス",
@@ -1621,14 +1635,15 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-07",
    "price": "1階オープンスペース: 無料。2階の座席貸し: 有料(金額は公式で確認)",
-   "lat": 38.474586,
-   "lng": 140.393564,
-   "approxPin": true,
+   "lat": 38.476868,
+   "lng": 140.391525,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f66",
    "oneTime": "1階オープンスペース: 登録・予約なしで可",
    "access": "open",
-   "reg": "不要(1階オープンスペース)。2階の座席貸しと貸切は会員登録と予約"
+   "reg": "不要(1階オープンスペース)。2階の座席貸しと貸切は会員登録と予約",
+   "pinBasis": "国土地理院 住所検索(番地): 山形県村山市楯岡荒町二丁目１番１号"
   },
   {
    "name": "Co-Creating-Lounge & Share House Kiwa",
@@ -1648,12 +1663,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 38.481645,
-   "lng": 140.388411,
-   "approxPin": true,
+   "lat": 38.480938,
+   "lng": 140.386871,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f67",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 山形県村山市楯岡十日町６番４１号"
   },
   {
    "name": "高畠町コワーキングスペース",
@@ -1673,12 +1689,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 37.997824,
-   "lng": 140.148531,
-   "approxPin": true,
+   "lat": 37.98912,
+   "lng": 140.148575,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f68",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 山形県高畠町福沢１９６番地"
   },
   {
    "name": "KAMOS\"Q\"(カモスク)",
@@ -1698,12 +1715,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 38.066268,
-   "lng": 139.736373,
-   "approxPin": true,
+   "lat": 38.059494,
+   "lng": 139.745529,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f69",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 山形県小国町小国小坂町２１３番地"
   },
   {
    "name": "福島市クリエイティブビジネスサロン",
@@ -1775,12 +1793,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 37.567619,
-   "lng": 140.041217,
-   "approxPin": true,
+   "lat": 37.566807,
+   "lng": 140.044708,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f72",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 福島県磐梯町大字磐梯七ツ森７０６６番地"
   },
   {
    "name": "COCO-LABO SUKAGAWA",
@@ -1800,12 +1819,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "1日利用1,000円・月額 法人9,000円/個人7,000円",
-   "lat": 37.288412,
-   "lng": 140.375601,
-   "approxPin": true,
+   "lat": 37.288685,
+   "lng": 140.375336,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f73",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 福島県須賀川市中町１５番地"
   },
   {
    "name": "palette(パレット)",
@@ -1825,12 +1845,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 37.288412,
-   "lng": 140.375601,
-   "approxPin": true,
+   "lat": 37.28828,
+   "lng": 140.375931,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f74",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 福島県須賀川市中町３９番地"
   },
   {
    "name": "棚倉町テレワークスペース",
@@ -1850,13 +1871,14 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "1時間200円・1日1,000円(ルネサンス棚倉の宿泊者は無料。団体を除く)",
-   "lat": 37.034596,
-   "lng": 140.394012,
-   "approxPin": true,
+   "lat": 37.035,
+   "lng": 140.396835,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f75",
    "oneTime": "可(1時間単位の料金あり。予約は施設へ)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 福島県棚倉町大字関口一本松４３番地"
   },
   {
    "name": "みんなの交流館 ならはCANvas",
@@ -1902,13 +1924,14 @@
    "checked": "2026-12-02",
    "price": "個人 1日1,800円・1時間450円/月18,000円/法人 月18,000円〜23,400円",
    "extras": "ワークルーム・会議室・ホール(10・11階)",
-   "lat": 35.647133,
-   "lng": 139.746672,
-   "approxPin": true,
+   "lat": 35.644859,
+   "lng": 139.744904,
+   "approxPin": false,
    "id": "f77",
    "oneTime": "可(要会員登録。1日1,800円・1時間450円)",
    "access": "open",
-   "reg": "必要(会員登録)"
+   "reg": "必要(会員登録)",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都港区芝五丁目３６番"
   },
   {
    "muni": "墨田区",
@@ -1922,7 +1945,7 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "SUMIDA INNOVATION CORE(SIC)",
    "pref": "東京都",
    "city": "墨田区",
@@ -1930,11 +1953,12 @@
    "operator": "墨田区(公式サイトに「墨田区が運営」とあり。事業者はデロイトトーマツコンサルティング合同会社)",
    "status": "一部確認",
    "sourceUrl": "https://sic-sumida.net/",
-   "lat": 35.698602,
-   "lng": 139.817174,
+   "lat": 35.69912,
+   "lng": 139.818832,
    "id": "f78",
    "oneTime": "要確認",
-   "target": "スタートアップ、墨田区のものづくり企業(審査あり)。支援する法人・個人は準会員"
+   "target": "スタートアップ、墨田区のものづくり企業(審査あり)。支援する法人・個人は準会員",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都墨田区錦糸四丁目１７番１号"
   },
   {
    "muni": "品川区",
@@ -1948,7 +1972,7 @@
    "checked": "2026-12-02",
    "price": "要確認(2015年の報道時点の金額は古いため非表示。最新は公式の「暫定ご案内ページ」で確認。電話03-5449-6871)",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "品川産業支援交流施設 SHIP(オープンラウンジ)",
    "pref": "東京都",
    "city": "品川区",
@@ -1956,11 +1980,12 @@
    "operator": "品川区立(指定管理者:品川ビジネスクラブ・マグネットスタジオ共同事業体、2025年4月〜2030年3月)",
    "status": "一部確認",
    "sourceUrl": "https://info.ship-osaki.jp/",
-   "lat": 35.621479,
-   "lng": 139.73227,
+   "lat": 35.621887,
+   "lng": 139.731201,
    "id": "f79",
    "oneTime": "可(要会員登録。当日窓口で新規登録、閉館1時間前まで)",
-   "reg": "必要(会員制のオープンラウンジ)"
+   "reg": "必要(会員制のオープンラウンジ)",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都品川区北品川五丁目５番１５号"
   },
   {
    "muni": "大田区",
@@ -2001,7 +2026,7 @@
    "checked": "2026-12-02",
    "price": "無料(入会金・年会費・施設利用料。一部の実費イベントと有料と定めたサービスを除く)",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "Koto-DX推進支援センター KOTOdX(コワーキングスペース)",
    "pref": "東京都",
    "city": "江東区",
@@ -2009,11 +2034,12 @@
    "operator": "江東区(2026年7月1日開設。運営は「KOTOdX運営事務局」。事業者名は要確認)",
    "status": "公式で確認",
    "sourceUrl": "https://koto-dx.jp/",
-   "lat": 35.69942,
-   "lng": 139.822419,
+   "lat": 35.697506,
+   "lng": 139.824249,
    "id": "f81",
    "oneTime": "可(要会員登録・無料。満18歳以上)",
-   "target": "江東区にゆかりのある法人・個人(区内に拠点のある中小企業/区内在住で就職・転職に取り組む方)"
+   "target": "江東区にゆかりのある法人・個人(区内に拠点のある中小企業/区内在住で就職・転職に取り組む方)",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都江東区亀戸二丁目１９番１号"
   },
   {
    "muni": "世田谷区",
@@ -2027,7 +2053,7 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "HOME/WORK VILLAGE(世田谷区産業活性化拠点)コワーキングスペース",
    "pref": "東京都",
    "city": "世田谷区",
@@ -2035,10 +2061,11 @@
    "operator": "準公的:世田谷区・小田急電鉄・方方株式会社の3者が基本協定で運営(施設運営は方方株式会社)",
    "status": "一部確認",
    "sourceUrl": "https://www.city.setagaya.lg.jp/03647/25215.html",
-   "lat": 35.647786,
-   "lng": 139.681649,
+   "lat": 35.645664,
+   "lng": 139.680908,
    "id": "f82",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都世田谷区池尻二丁目４番５号"
   },
   {
    "muni": "豊島区",
@@ -2052,7 +2079,7 @@
    "checked": "2026-12-07",
    "price": "月額10,000円(インターネット回線・ロッカー・共益費込み)。利用期間は3年以内(条件付きで延長可)",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "としまスタートアップオフィス(シェアデスク)",
    "pref": "東京都",
    "city": "豊島区",
@@ -2060,11 +2087,12 @@
    "operator": "豊島区(区立施設。としまビジネスサポートセンターが専門相談を提供)",
    "status": "一部確認",
    "sourceUrl": "https://www.city.toshima.lg.jp/documents/47984/boshu_yoko_1.pdf",
-   "lat": 35.726322,
-   "lng": 139.705822,
+   "lat": 35.727669,
+   "lng": 139.706528,
    "id": "f83",
    "oneTime": "要確認",
-   "target": "公募・審査あり(誰でも利用できる施設ではありません)。対象は、区内で創業する人・創業後間もない人(起業希望者、創業3年以内の中小企業者)"
+   "target": "公募・審査あり(誰でも利用できる施設ではありません)。対象は、区内で創業する人・創業後間もない人(起業希望者、創業3年以内の中小企業者)",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都豊島区西池袋二丁目３７番４号"
   },
   {
    "muni": "前橋市",
@@ -2078,7 +2106,7 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "NETSUGEN(群馬県庁32階 コワーキング)",
    "pref": "群馬県",
    "city": "前橋市",
@@ -2086,11 +2114,12 @@
    "operator": "群馬県(公的)",
    "status": "一部確認",
    "sourceUrl": "https://netsugen.jp/",
-   "lat": 36.390336,
-   "lng": 139.060124,
+   "lat": 36.391186,
+   "lng": 139.061691,
    "id": "f84",
    "oneTime": "可(要会員登録・無料)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 群馬県前橋市大手町一丁目１番１号"
   },
   {
    "muni": "小鹿野町",
@@ -2104,7 +2133,7 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "小鹿野町コワーキングスペース「働空間」",
    "pref": "埼玉県",
    "city": "小鹿野町",
@@ -2112,11 +2141,12 @@
    "operator": "小鹿野町(指定管理者:オフィスプラス株式会社)",
    "status": "一部確認",
    "sourceUrl": "https://www.town.ogano.lg.jp/coworking/",
-   "lat": 36.034926,
-   "lng": 138.966173,
+   "lat": 36.036415,
+   "lng": 138.978943,
    "id": "f85",
    "oneTime": "可(要利用登録・無料)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 埼玉県小鹿野町飯田８５３番地"
   },
   {
    "muni": "矢板市",
@@ -2130,7 +2160,7 @@
    "checked": "2026-12-02",
    "price": "15分110円〜",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "スローワーク矢板",
    "pref": "栃木県",
    "city": "矢板市",
@@ -2138,10 +2168,11 @@
    "operator": "準公的:矢板SLOW WORK推進コンソーシアム(矢板市+株式会社エフエム・スタッフ)",
    "status": "一部確認",
    "sourceUrl": "https://slowwork.jp/",
-   "lat": 36.805781,
-   "lng": 139.935766,
+   "lat": 36.805935,
+   "lng": 139.934174,
    "id": "f86",
-   "oneTime": "可(15分110円から。会員登録の要否は要確認)"
+   "oneTime": "可(15分110円から。会員登録の要否は要確認)",
+   "pinBasis": "国土地理院 住所検索(番地): 栃木県矢板市末広町１９番"
   },
   {
    "muni": "東庄町",
@@ -2155,7 +2186,7 @@
    "checked": "2026-12-02",
    "price": "個人1,000円/日、学生500円/日〜",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "ハタラキバ",
    "pref": "千葉県",
    "city": "東庄町",
@@ -2163,10 +2194,11 @@
    "operator": "準公的:一般社団法人オンラア未来会議(補助金を活用した民間運営)",
    "status": "一部確認",
    "sourceUrl": "https://toknow.jp/",
-   "lat": 35.820465,
-   "lng": 140.707452,
+   "lat": 35.82008,
+   "lng": 140.705368,
    "id": "f87",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 千葉県東庄町石出１５９９番地"
   },
   {
    "muni": "結城市",
@@ -2180,7 +2212,7 @@
    "checked": "2026-12-02",
    "price": "コワーキング ドロップイン300円/時・1日1,000円・月額9,000円(税別)。カフェラウンジは1日無料(ワンオーダー制)",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "Coworking & café yuinowa",
    "pref": "茨城県",
    "city": "結城市",
@@ -2188,12 +2220,13 @@
    "operator": "結城商工会議所(結城市の委託)",
    "status": "一部確認",
    "sourceUrl": "http://yuinowa.jp/",
-   "lat": 36.299076,
-   "lng": 139.887517,
+   "lat": 36.302643,
+   "lng": 139.874771,
    "id": "f89",
    "oneTime": "可(ドロップイン・1日利用)",
    "access": "open",
-   "reg": "記載なし(初回利用時に身分証明書の提示が必要)"
+   "reg": "記載なし(初回利用時に身分証明書の提示が必要)",
+   "pinBasis": "国土地理院 住所検索(番地): 茨城県結城市結城１８３番地"
   },
   {
    "muni": "横瀬町",
@@ -2207,7 +2240,7 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "Living Anywhere Commons 横瀬",
    "pref": "埼玉県",
    "city": "横瀬町",
@@ -2215,10 +2248,11 @@
    "operator": "準公的:株式会社LIFULL(横瀬町と連携した民間運営)",
    "status": "一部確認",
    "sourceUrl": "https://livinganywherecommons.com/base/yokoze/",
-   "lat": 35.968668,
-   "lng": 139.107584,
+   "lat": 35.987122,
+   "lng": 139.102081,
    "id": "f90",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 埼玉県横瀬町横瀬１９２６番地"
   },
   {
    "id": "f91",
@@ -2265,10 +2299,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 37.4567,
-   "lng": 138.8454,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 37.448154,
+   "lng": 138.85257,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県長岡市城内町二丁目３番"
   },
   {
    "id": "f93",
@@ -2290,11 +2325,12 @@
    "checked": "2026-12-02",
    "price": "オープンスペース 1時間1,000円・3時間2,000円・1日3,000円(税別)。2人部屋月30,000円・4人部屋月50,000円",
    "extras": "要確認",
-   "lat": 37.4567,
-   "lng": 138.8454,
-   "approxPin": true,
+   "lat": 37.450012,
+   "lng": 138.854538,
+   "approxPin": false,
    "oneTime": "オープンスペースに時間・日単位の料金あり(一時利用と明記はなし)",
-   "reg": "必要(完全会員登録制。2人部屋・4人部屋は会員制)"
+   "reg": "必要(完全会員登録制。2人部屋・4人部屋は会員制)",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県長岡市城内町三丁目８番"
   },
   {
    "id": "f94",
@@ -2316,12 +2352,13 @@
    "checked": "2026-12-02",
    "price": "入館料500円(高校生以下無料)。個室ブース100円/時、会議室500円/時",
    "extras": "要確認",
-   "lat": 37.3071,
-   "lng": 138.7954,
-   "approxPin": true,
+   "lat": 37.310352,
+   "lng": 138.799026,
+   "approxPin": false,
    "oneTime": "可(利用ごとに入館料。会員登録は必要)",
    "access": "open",
-   "reg": "必要(会員登録+アプリ。利用のたびにチェックイン)"
+   "reg": "必要(会員登録+アプリ。利用のたびにチェックイン)",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県小千谷市本町一丁目１１番１号"
   },
   {
    "id": "f95",
@@ -2368,11 +2405,12 @@
    "checked": "2026-12-02",
    "price": "デイユース2,000円/日(9〜17時)。月額8,000円(1Fフリースペース)・法人会員10,000円",
    "extras": "要確認",
-   "lat": 37.6628,
-   "lng": 138.8838,
-   "approxPin": true,
+   "lat": 37.664177,
+   "lng": 138.926239,
+   "approxPin": false,
    "oneTime": "可(デイユースあり)",
-   "target": "仕事場を構えたい企業・個人事業主"
+   "target": "仕事場を構えたい企業・個人事業主",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県燕市宮町６番２６号"
   },
   {
    "id": "f97",
@@ -2394,11 +2432,12 @@
    "checked": "2026-12-02",
    "price": "ドロップイン390円/時、月会員3,900円/月",
    "extras": "要確認",
-   "lat": 37.6628,
-   "lng": 138.8838,
-   "approxPin": true,
+   "lat": 37.665352,
+   "lng": 138.928741,
+   "approxPin": false,
    "oneTime": "可(ドロップインあり)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県燕市本町一丁目３番３６号"
   },
   {
    "id": "f98",
@@ -2420,10 +2459,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 37.6628,
-   "lng": 138.8838,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 37.635975,
+   "lng": 138.900467,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県燕市小池２９６９番地"
   },
   {
    "id": "f99",
@@ -2445,10 +2485,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 37.0364,
-   "lng": 137.8997,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 37.043972,
+   "lng": 137.860703,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県糸魚川市大町一丁目４番３号"
   },
   {
    "id": "f100",
@@ -2470,10 +2511,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 37.0364,
-   "lng": 137.8997,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 37.02261,
+   "lng": 137.86525,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県糸魚川市大野２１４番地"
   },
   {
    "id": "f101",
@@ -2520,10 +2562,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 38.0302,
-   "lng": 138.3362,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 38.000839,
+   "lng": 138.320602,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県佐渡市河原田本町２０２番地"
   },
   {
    "id": "f103",
@@ -2545,10 +2588,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 38.0302,
-   "lng": 138.3362,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 38.081425,
+   "lng": 138.437286,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県佐渡市両津湊３５３番地"
   },
   {
    "id": "f104",
@@ -2570,10 +2614,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.9361,
-   "lng": 138.8114,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.931316,
+   "lng": 138.798965,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県湯沢町湯沢２５６５番地"
   },
   {
    "id": "f105",
@@ -2595,11 +2640,12 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.9361,
-   "lng": 138.8114,
-   "approxPin": true,
+   "lat": 36.93412,
+   "lng": 138.814636,
+   "approxPin": false,
    "oneTime": "不可(ドロップインは終了)",
-   "reg": "必要(会員制。現在は会員または予約制の個室のみ)"
+   "reg": "必要(会員制。現在は会員または予約制の個室のみ)",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県湯沢町湯沢１８３１番地"
   },
   {
    "id": "f106",
@@ -2621,10 +2667,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.9361,
-   "lng": 138.8114,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.943207,
+   "lng": 138.807785,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県湯沢町湯沢１５９０番地"
   },
   {
    "id": "f107",
@@ -2646,12 +2693,13 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.6831,
-   "lng": 137.2175,
-   "approxPin": true,
+   "lat": 36.689529,
+   "lng": 137.218216,
+   "approxPin": false,
    "oneTime": "要確認",
    "target": "起業をお考えの方・起業に興味のある方",
-   "reg": "必要(会員登録。ミーティングルームのスポット利用と一部イベントは登録不要)"
+   "reg": "必要(会員登録。ミーティングルームのスポット利用と一部イベントは登録不要)",
+   "pinBasis": "国土地理院 住所検索(番地): 富山県富山市中央通り一丁目４番１６号"
   },
   {
    "id": "f108",
@@ -2673,10 +2721,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.6831,
-   "lng": 137.2175,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.692268,
+   "lng": 137.208237,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 富山県富山市丸の内一丁目８番１７号"
   },
   {
    "id": "f109",
@@ -2698,11 +2747,12 @@
    "checked": "2026-12-02",
    "price": "1日3,300円・月額8,250円(税込)。会議室は無料",
    "extras": "要確認",
-   "lat": 36.5412,
-   "lng": 136.913,
-   "approxPin": true,
+   "lat": 36.515835,
+   "lng": 136.900909,
+   "approxPin": false,
    "oneTime": "可(日単位の料金あり)",
-   "reg": "予約・登録に利用規約への同意が必要(月額は別途登録フォーム)"
+   "reg": "予約・登録に利用規約への同意が必要(月額は別途登録フォーム)",
+   "pinBasis": "国土地理院 住所検索(番地): 富山県南砺市城端４０５番地"
   },
   {
    "id": "f110",
@@ -2749,10 +2799,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.7047,
-   "lng": 137.3616,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.703773,
+   "lng": 137.357574,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 富山県上市町法音寺３番地"
   },
   {
    "id": "f112",
@@ -2825,10 +2876,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.8967,
-   "lng": 136.7839,
-   "approxPin": true,
-   "oneTime": "可(個人の時間利用あり。料金は公式で確認)"
+   "lat": 36.901543,
+   "lng": 136.767288,
+   "approxPin": false,
+   "oneTime": "可(個人の時間利用あり。料金は公式で確認)",
+   "pinBasis": "国土地理院 住所検索(番地): 石川県羽咋市千里浜町タ４番地"
   },
   {
    "id": "f115",
@@ -2850,10 +2902,11 @@
    "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.578,
-   "lng": 136.6645,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.571312,
+   "lng": 136.655014,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 石川県金沢市武蔵町１４番３１号"
   },
   {
    "id": "f117",
@@ -2875,10 +2928,11 @@
    "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.3075,
-   "lng": 136.3549,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.308006,
+   "lng": 136.309692,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 石川県加賀市大聖寺八間道６５番地"
   },
   {
    "id": "f120",
@@ -2900,10 +2954,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.0609,
-   "lng": 136.2138,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.06469,
+   "lng": 136.21611,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 福井県福井市順化一丁目１５番２９号"
   },
   {
    "id": "f121",
@@ -2975,10 +3030,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.6256,
-   "lng": 139.0781,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.617271,
+   "lng": 139.099411,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 山梨県上野原市松留９３９番地"
   },
   {
    "id": "f124",
@@ -3000,10 +3056,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.6256,
-   "lng": 139.0781,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.618687,
+   "lng": 139.113846,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 山梨県上野原市新田１０５３番地"
   },
   {
    "id": "f125",
@@ -3077,10 +3134,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.5156,
-   "lng": 137.8241,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.53751,
+   "lng": 137.864594,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 長野県飯田市座光寺３３４９番地"
   },
   {
    "id": "f131",
@@ -3102,10 +3160,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.3285,
-   "lng": 138.4291,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.32552,
+   "lng": 138.428604,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 長野県小諸市荒町二丁目４番"
   },
   {
    "id": "f132",
@@ -3204,10 +3263,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.6797,
-   "lng": 137.9346,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.652657,
+   "lng": 137.881363,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 長野県飯島町七久保３０１７番地"
   },
   {
    "id": "f136",
@@ -3331,10 +3391,11 @@
    "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.2225,
-   "lng": 137.9695,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.235622,
+   "lng": 137.969833,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 長野県松本市大手三丁目３番９号"
   },
   {
    "id": "f141",
@@ -3383,11 +3444,12 @@
    "checked": "2026-12-02",
    "price": "ドロップイン4時間2,000円(養老町民600円)。個人会員月12,000円(町民9,000円)",
    "extras": "要確認",
-   "lat": 35.3028,
-   "lng": 136.5648,
-   "approxPin": true,
+   "lat": 35.269421,
+   "lng": 136.55661,
+   "approxPin": false,
    "oneTime": "可(ドロップイン4時間単位)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 岐阜県養老町若宮３５３番地"
   },
   {
    "id": "f145",
@@ -3409,10 +3471,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.366616,
-   "lng": 136.640284,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.368057,
+   "lng": 136.638962,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岐阜県大垣市加賀野四丁目１番地"
   },
   {
    "id": "f148",
@@ -3434,10 +3497,11 @@
    "checked": "2026-12-07",
    "price": "コワーキング6時間まで1時間500円(超過は1時間100円加算)/月額使い放題2,000円。レンタルオフィス1時間500円(6時間以上は1日3,000円)",
    "extras": "要確認",
-   "lat": 35.3973,
-   "lng": 137.398,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.453243,
+   "lng": 137.408722,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岐阜県恵那市大井町２０６番地"
   },
   {
    "id": "f155",
@@ -3459,10 +3523,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.8337,
-   "lng": 138.1645,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.831158,
+   "lng": 138.173477,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 静岡県島田市日之出町４番"
   },
   {
    "id": "f156",
@@ -3484,10 +3549,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.8607,
-   "lng": 138.3129,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.87331,
+   "lng": 138.324936,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 静岡県焼津市中港三丁目１番１６号"
   },
   {
    "id": "f157",
@@ -3509,11 +3575,12 @@
    "checked": "2026-12-02",
    "price": "ドロップイン1日1,100円。月額会員13,200円(税込)",
    "extras": "要確認",
-   "lat": 34.8665,
-   "lng": 138.2538,
-   "approxPin": true,
+   "lat": 34.849854,
+   "lng": 138.252441,
+   "approxPin": false,
    "oneTime": "可(当日利用も可。Webで事前申込を推奨、16:30まで)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 静岡県藤枝市駅前一丁目８番３号"
   },
   {
    "id": "f160",
@@ -3535,12 +3602,13 @@
    "checked": "2026-12-02",
    "price": "3時間500円(ワンドリンク付き)",
    "extras": "要確認",
-   "lat": 34.6237,
-   "lng": 136.1072,
-   "approxPin": true,
+   "lat": 34.623142,
+   "lng": 136.085678,
+   "approxPin": false,
    "oneTime": "可(営業時間中いつでも何回でも)",
    "access": "open",
-   "reg": "不要(予約不要。月額利用は申込が必要)"
+   "reg": "不要(予約不要。月額利用は申込が必要)",
+   "pinBasis": "国土地理院 住所検索(番地): 三重県名張市南町８２２番地"
   },
   {
    "id": "f161",
@@ -3562,10 +3630,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.6237,
-   "lng": 136.1072,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.621021,
+   "lng": 136.08754,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 三重県名張市元町４３３番地"
   },
   {
    "id": "f162",
@@ -3639,10 +3708,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.3302,
-   "lng": 136.8207,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.32925,
+   "lng": 136.826187,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 三重県志摩市阿児町鵜方４０５７番地"
   },
   {
    "id": "f165",
@@ -3664,11 +3734,12 @@
    "checked": "2026-12-02",
    "price": "月額: 個人事業主・法人19,500円、学生5,000円。コワーキングルーム1時間1,000円",
    "extras": "要確認",
-   "lat": 35.2569,
-   "lng": 136.2459,
-   "approxPin": true,
+   "lat": 35.270489,
+   "lng": 136.255127,
+   "approxPin": false,
    "oneTime": "不可(飛び入り利用は受け付けない)",
-   "target": "法人・個人事業主・企業団体・学生(月額契約)。飛び入り利用は不可"
+   "target": "法人・個人事業主・企業団体・学生(月額契約)。飛び入り利用は不可",
+   "pinBasis": "国土地理院 住所検索(番地): 滋賀県彦根市中央町２番２６号"
   },
   {
    "id": "f166",
@@ -3690,12 +3761,13 @@
    "checked": "2026-12-02",
    "price": "ドロップイン1,000円/日。ライト会員6,000円/月",
    "extras": "要確認",
-   "lat": 35.4372,
-   "lng": 136.2596,
-   "approxPin": true,
+   "lat": 35.380066,
+   "lng": 136.267166,
+   "approxPin": false,
    "oneTime": "可(ドロップイン1日。貸切のない日のみ)",
    "access": "open",
-   "reg": "ドロップインは申込フォーム。月額会員は審査あり"
+   "reg": "ドロップインは申込フォーム。月額会員は審査あり",
+   "pinBasis": "国土地理院 住所検索(番地): 滋賀県長浜市元浜町７番５号"
   },
   {
    "id": "f167",
@@ -3717,12 +3789,13 @@
    "checked": "2026-12-02",
    "price": "一般利用(日帰り)2,200円/日。月額会員16,500円",
    "extras": "要確認",
-   "lat": 35.4372,
-   "lng": 136.2596,
-   "approxPin": true,
+   "lat": 35.466133,
+   "lng": 136.322159,
+   "approxPin": false,
    "oneTime": "可(一般利用・日帰りあり。要予約)",
    "access": "open",
-   "reg": "必要(予約。一般利用・月額会員の別に予約)"
+   "reg": "必要(予約。一般利用・月額会員の別に予約)",
+   "pinBasis": "国土地理院 住所検索(番地): 滋賀県長浜市野瀬町６１５番地"
   },
   {
    "id": "f168",
@@ -3769,10 +3842,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.9443,
-   "lng": 136.1736,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.944206,
+   "lng": 136.244217,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 滋賀県甲賀市土山町大野４９８８番地"
   },
   {
    "id": "f170",
@@ -3794,10 +3868,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.9443,
-   "lng": 136.1736,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.879341,
+   "lng": 136.058395,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 滋賀県甲賀市信楽町長野１１４０番地"
   },
   {
    "id": "f171",
@@ -3844,11 +3919,12 @@
    "checked": "2026-12-02",
    "price": "コワーキング時間利用: 2時間1,100円・4時間2,200円・終日3,300円。月極27,500円〜",
    "extras": "要確認",
-   "lat": 35.0734,
-   "lng": 136.1183,
-   "approxPin": true,
+   "lat": 35.078671,
+   "lng": 136.087189,
+   "approxPin": false,
    "oneTime": "可(時間単位の料金あり。予約の要否は公式で確認)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 滋賀県竜王町鏡３７１番地"
   },
   {
    "id": "f173",
@@ -3870,11 +3946,12 @@
    "checked": "2026-12-02",
    "price": "ドロップイン1,000円(当日24時まで)。月額18,000円",
    "extras": "要確認",
-   "lat": 34.3959,
-   "lng": 135.8913,
-   "approxPin": true,
+   "lat": 34.394897,
+   "lng": 135.852524,
+   "approxPin": false,
    "oneTime": "可(ドロップインあり)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 奈良県吉野町上市２５４番地"
   },
   {
    "id": "f174",
@@ -3948,11 +4025,12 @@
    "checked": "2026-12-02",
    "price": "1人3,300円/日(宿泊者1,100円)。月額33,000円。会議室1時間5,500円",
    "extras": "要確認",
-   "lat": 34.2302,
-   "lng": 135.1753,
-   "approxPin": true,
+   "lat": 34.184807,
+   "lng": 135.15625,
+   "approxPin": false,
    "oneTime": "可(1日。フロントで受付)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 和歌山県和歌山市新和歌浦２番"
   },
   {
    "id": "f177",
@@ -3974,10 +4052,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.2302,
-   "lng": 135.1753,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.23365,
+   "lng": 135.166962,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 和歌山県和歌山市湊紺屋町一丁目２０番地"
   },
   {
    "id": "f178",
@@ -3999,11 +4078,12 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.2302,
-   "lng": 135.1753,
-   "approxPin": true,
+   "lat": 34.236019,
+   "lng": 135.185226,
+   "approxPin": false,
    "oneTime": "可(1時間〜の短時間利用)",
-   "reg": "複数名の利用は各自会員登録のうえ予約(1名は記載なし)"
+   "reg": "複数名の利用は各自会員登録のうえ予約(1名は記載なし)",
+   "pinBasis": "国土地理院 住所検索(番地): 和歌山県和歌山市中之島２２８７番地"
   },
   {
    "id": "f179",
@@ -4025,10 +4105,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.3266,
-   "lng": 135.6107,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.333103,
+   "lng": 135.553619,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 和歌山県橋本市高野口町九重８７番地"
   },
   {
    "id": "f180",
@@ -4050,10 +4131,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.0794,
-   "lng": 135.1477,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.078358,
+   "lng": 135.113968,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 和歌山県有田市宮崎町２７２番地"
   },
   {
    "id": "f181",
@@ -4075,11 +4157,12 @@
    "checked": "2026-12-02",
    "price": "個人1日1,000円・団体1日5,000円。ワーケーションスペース2,000円/回(3時間)",
    "extras": "要確認",
-   "lat": 34.2292,
-   "lng": 135.6217,
-   "approxPin": true,
+   "lat": 34.215923,
+   "lng": 135.592682,
+   "approxPin": false,
    "oneTime": "可(1日利用)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 和歌山県高野町高野山４５番地"
   },
   {
    "id": "f182",
@@ -4126,10 +4209,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.5071,
-   "lng": 135.7858,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.518536,
+   "lng": 135.822403,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 和歌山県串本町西向３５９番地"
   },
   {
    "id": "f184",
@@ -4151,10 +4235,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.4306,
-   "lng": 133.8134,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.474487,
+   "lng": 133.853256,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 鳥取県倉吉市清谷３２５番地"
   },
   {
    "id": "f185",
@@ -4176,12 +4261,13 @@
    "checked": "2026-12-02",
    "price": "コワーキング1日300円(ワンドリンク付き)。サテライトオフィス月38,500円",
    "extras": "要確認",
-   "lat": 35.4879,
-   "lng": 134.2134,
-   "approxPin": true,
+   "lat": 35.519539,
+   "lng": 134.173187,
+   "approxPin": false,
    "oneTime": "可(予約なしで当日利用)",
    "access": "open",
-   "reg": "不要(予約なしで直接来館。事前予約は不可)"
+   "reg": "不要(予約なしで直接来館。事前予約は不可)",
+   "pinBasis": "国土地理院 住所検索(番地): 鳥取県鳥取市湖山町北二丁目２０１番地"
   },
   {
    "id": "f186",
@@ -4203,12 +4289,13 @@
    "checked": "2026-12-02",
    "price": "ドロップイン1日1,100円・1時間220円。月会員13,200円〜",
    "extras": "要確認",
-   "lat": 35.5401,
-   "lng": 133.2331,
-   "approxPin": true,
+   "lat": 35.539928,
+   "lng": 133.233444,
+   "approxPin": false,
    "oneTime": "可(フリーアドレス席・ミーティングルーム)",
    "access": "open",
-   "reg": "ドロップインは予約・決済(登録の記載なし)。月会員は面談・審査あり"
+   "reg": "ドロップインは予約・決済(登録の記載なし)。月会員は面談・審査あり",
+   "pinBasis": "国土地理院 住所検索(番地): 鳥取県境港市上道町３２８２番地"
   },
   {
    "id": "f187",
@@ -4255,10 +4342,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.9822,
-   "lng": 132.282,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.003586,
+   "lng": 132.214417,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 島根県江津市嘉久志町イ４０５番地"
   },
   {
    "id": "f189",
@@ -4330,10 +4418,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.5424,
-   "lng": 133.7659,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.463783,
+   "lng": 133.805237,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県倉敷市児島駅前一丁目４６番地"
   },
   {
    "id": "f194",
@@ -4355,12 +4444,13 @@
    "checked": "2026-12-09",
    "price": "月額8,800円(2026年8月に料金改定あり。公式で確認)",
    "extras": "要確認",
-   "lat": 35.0634,
-   "lng": 134.0097,
-   "approxPin": true,
+   "lat": 35.057888,
+   "lng": 134.000015,
+   "approxPin": false,
    "oneTime": "会員登録が必要(現地で登録すればその日から利用可)",
    "access": "open",
-   "reg": "必要(会員登録。現地で登録すればその場で利用可)"
+   "reg": "必要(会員登録。現地で登録すればその場で利用可)",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県津山市新魚町１７番地"
   },
   {
    "id": "f195",
@@ -4382,10 +4472,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.6769,
-   "lng": 133.7446,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.684139,
+   "lng": 133.781387,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県総社市窪木８９０番地"
   },
   {
    "id": "f196",
@@ -4407,12 +4498,13 @@
    "checked": "2026-12-07",
    "price": "1日500円/月額5,000円",
    "extras": "要確認",
-   "lat": 34.2465,
-   "lng": 132.5754,
-   "approxPin": true,
+   "lat": 34.295918,
+   "lng": 132.693024,
+   "approxPin": false,
    "oneTime": "要確認",
    "reg": "事前申込が必要",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "国土地理院 住所検索(番地): 広島県呉市安浦町中畑１２３８番地"
   },
   {
    "id": "f197",
@@ -4486,10 +4578,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.7877,
-   "lng": 132.8614,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.806965,
+   "lng": 132.850266,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 広島県三次市十日市中三丁目１７番２０号"
   },
   {
    "id": "f200",
@@ -4511,10 +4604,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.8913,
-   "lng": 133.0378,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.859295,
+   "lng": 133.014023,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 広島県庄原市中本町一丁目１番８号"
   },
   {
    "id": "f201",
@@ -4690,10 +4784,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.9654,
-   "lng": 132.1124,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.96307,
+   "lng": 132.110611,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 山口県柳井市南浜一丁目３番１８号"
   },
   {
    "id": "f212",
@@ -4715,12 +4810,13 @@
    "checked": "2026-12-07",
    "price": "コワーキング2時間300円〜(岩国市外在住は2時間500円〜)/シェアオフィス月7,000円〜",
    "extras": "要確認",
-   "lat": 34.1558,
-   "lng": 132.1886,
-   "approxPin": true,
+   "lat": 34.169647,
+   "lng": 132.223358,
+   "approxPin": false,
    "oneTime": "可(スポット利用)",
    "access": "open",
-   "reg": "利用登録フォームあり(必要かは記載なし)"
+   "reg": "利用登録フォームあり(必要かは記載なし)",
+   "pinBasis": "国土地理院 住所検索(番地): 山口県岩国市麻里布町二丁目５番１７号"
   },
   {
    "id": "f214",
@@ -4742,10 +4838,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.0677,
-   "lng": 134.1427,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.066597,
+   "lng": 134.149841,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 徳島県美馬市脇町大字猪尻西分１１６番地"
   },
   {
    "id": "f215",
@@ -4817,10 +4914,11 @@
    "checked": "2026-12-02",
    "price": "ドロップイン1時間300円〜・月額 学生2,200円/一般11,000円/法人16,500円",
    "extras": "要確認",
-   "lat": 34.0545,
-   "lng": 134.2384,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.070049,
+   "lng": 134.356247,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 徳島県吉野川市鴨島町鴨島２５２番地"
   },
   {
    "id": "f218",
@@ -4842,10 +4940,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.3336,
-   "lng": 134.0493,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.346436,
+   "lng": 134.048859,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 香川県高松市兵庫町２番地"
   },
   {
    "id": "f219",
@@ -4892,10 +4991,11 @@
    "checked": "2026-12-02",
    "price": "一般 1時間300円(3時間超1,200円)・月額6,000円/学生 1時間100円・月額2,000円",
    "extras": "要確認",
-   "lat": 33.9571,
-   "lng": 133.2999,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.958187,
+   "lng": 133.26442,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 愛媛県新居浜市新田町一丁目８番５６号"
   },
   {
    "id": "f233",
@@ -4917,10 +5017,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.7297,
-   "lng": 133.5162,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.747494,
+   "lng": 133.553436,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 高知県土佐町田井１６０１番地"
   },
   {
    "id": "f234",
@@ -4942,12 +5043,13 @@
    "checked": "2026-12-02",
    "price": "1階ワークスペース1時間200円(18歳以下無料)。個室ブース1時間300円",
    "extras": "要確認",
-   "lat": 33.2224,
-   "lng": 133.1152,
-   "approxPin": true,
+   "lat": 33.210758,
+   "lng": 133.134613,
+   "approxPin": false,
    "oneTime": "可(1時間から)",
    "access": "open",
-   "reg": "1階ワークスペースは登録の記載なし。個室ブース・キッチンは要予約(施設予約サイト)"
+   "reg": "1階ワークスペースは登録の記載なし。個室ブース・キッチンは要予約(施設予約サイト)",
+   "pinBasis": "国土地理院 住所検索(番地): 高知県四万十町本町５番１号"
   },
   {
    "id": "f235",
@@ -4969,10 +5071,11 @@
    "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.2604,
-   "lng": 130.2911,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.262665,
+   "lng": 130.296967,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 佐賀県佐賀市駅前中央一丁目８番３２号"
   },
   {
    "id": "f236",
@@ -4994,10 +5097,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.7866,
-   "lng": 130.3625,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 32.781826,
+   "lng": 130.370575,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 長崎県島原市中堀町２３番地"
   },
   {
    "id": "f237",
@@ -5044,10 +5148,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.7812,
-   "lng": 129.715,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.746105,
+   "lng": 129.690201,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 長崎県壱岐市郷ノ浦町郷ノ浦１２２番地"
   },
   {
    "id": "f239",
@@ -5120,10 +5225,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.7967,
-   "lng": 130.7113,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 32.790062,
+   "lng": 130.691574,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 熊本県熊本市西区春日一丁目１４番１号"
   },
   {
    "id": "f242",
@@ -5145,12 +5251,13 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.5066,
-   "lng": 130.6084,
-   "approxPin": true,
+   "lat": 32.504189,
+   "lng": 130.602676,
+   "approxPin": false,
    "oneTime": "可(予約なしで都度利用)",
    "access": "open",
-   "reg": "必要(無料の会員登録。事前予約は不要・利用時にチェックイン)"
+   "reg": "必要(無料の会員登録。事前予約は不要・利用時にチェックイン)",
+   "pinBasis": "国土地理院 住所検索(番地): 熊本県八代市本町一丁目１０番４３号"
   },
   {
    "id": "f243",
@@ -5172,10 +5279,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.7942,
-   "lng": 130.8241,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 32.787758,
+   "lng": 130.817474,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 熊本県益城町宮園４００番地"
   },
   {
    "id": "f244",
@@ -5222,10 +5330,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.2309,
-   "lng": 131.6307,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.239765,
+   "lng": 131.607376,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 大分県大分市荷揚町２番３号"
   },
   {
    "id": "f248",
@@ -5247,11 +5356,12 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.2309,
-   "lng": 131.6307,
-   "approxPin": true,
+   "lat": 33.231361,
+   "lng": 131.605728,
+   "approxPin": false,
    "oneTime": "可(1日利用。ドリンク購入でコワーキング無料との記載あり)",
-   "reg": "月額会員は会員登録が必要(1日利用は記載なし)"
+   "reg": "月額会員は会員登録が必要(1日利用は記載なし)",
+   "pinBasis": "国土地理院 住所検索(番地): 大分県大分市金池南一丁目５番１号"
   },
   {
    "id": "f249",
@@ -5273,10 +5383,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.2309,
-   "lng": 131.6307,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.23798,
+   "lng": 131.603668,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 大分県大分市中央町三丁目６番１３号"
   },
   {
    "id": "f250",
@@ -5298,12 +5409,13 @@
    "checked": "2026-12-02",
    "price": "30分200円・1時間400円・2時間800円・3時間1,200円・4時間以上1,600円(5時〜24時)",
    "extras": "要確認",
-   "lat": 33.2933,
-   "lng": 131.4919,
-   "approxPin": true,
+   "lat": 33.281315,
+   "lng": 131.501846,
+   "approxPin": false,
    "oneTime": "可(予約不要のドロップイン)",
    "access": "open",
-   "reg": "ドロップインは「いいオフィス」のアカウント登録とクレジットカード登録が必要(予約は不要)"
+   "reg": "ドロップインは「いいオフィス」のアカウント登録とクレジットカード登録が必要(予約は不要)",
+   "pinBasis": "国土地理院 住所検索(番地): 大分県別府市駅前本町９番７号"
   },
   {
    "id": "f251",
@@ -5350,10 +5462,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.9584,
-   "lng": 131.3297,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 32.96711,
+   "lng": 131.395737,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 大分県竹田市竹田１９９５番地"
   },
   {
    "id": "f253",
@@ -5400,10 +5513,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.5587,
-   "lng": 131.4935,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.558369,
+   "lng": 131.442108,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 大分県豊後高田市浜町６５２番地"
   },
   {
    "id": "f255",
@@ -5475,11 +5589,12 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.579,
-   "lng": 131.6699,
-   "approxPin": true,
+   "lat": 32.589554,
+   "lng": 131.671432,
+   "approxPin": false,
    "oneTime": "可(1日利用も可能)",
-   "reg": "必要(簡単な会員登録のみ)"
+   "reg": "必要(簡単な会員登録のみ)",
+   "pinBasis": "国土地理院 住所検索(番地): 宮崎県延岡市幸町三丁目１０１番地"
   },
   {
    "id": "f258",
@@ -5501,10 +5616,11 @@
    "checked": "2026-12-02",
    "price": "¥200/日〜¥5,090/月(フリースペースは無料。ブース等は有料)",
    "extras": "要確認",
-   "lat": 31.9867,
-   "lng": 130.9946,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 31.992414,
+   "lng": 130.975861,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 宮崎県小林市本町１４番地"
   },
   {
    "id": "f259",
@@ -5526,10 +5642,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.4229,
-   "lng": 131.6305,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 32.364559,
+   "lng": 131.626709,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 宮崎県日向市平岩２２１７番地"
   },
   {
    "id": "f260",
@@ -5551,12 +5668,13 @@
    "checked": "2026-12-02",
    "price": "1時間100円・1日500円・1月7,500円(1階コワーキング)",
    "extras": "要確認",
-   "lat": 31.7179,
-   "lng": 130.2728,
-   "approxPin": true,
+   "lat": 31.719864,
+   "lng": 130.265945,
+   "approxPin": false,
    "oneTime": "可(1時間・1日単位)",
    "access": "open",
-   "reg": "1時間・日額の登録要否は記載なし(月額は要会員登録)"
+   "reg": "1時間・日額の登録要否は記載なし(月額は要会員登録)",
+   "pinBasis": "国土地理院 住所検索(番地): 鹿児島県いちき串木野市元町１９８番地"
   },
   {
    "id": "f261",
@@ -5603,10 +5721,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 30.4092,
-   "lng": 130.9031,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 30.400232,
+   "lng": 130.900909,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 鹿児島県南種子町中之下１９３７番地"
   },
   {
    "id": "f263",
@@ -5678,10 +5797,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 26.2152,
-   "lng": 127.6914,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 26.21221,
+   "lng": 127.67511,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 沖縄県那覇市東町４番１号"
   },
   {
    "id": "f266",
@@ -5703,10 +5823,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 26.2152,
-   "lng": 127.6914,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 26.211456,
+   "lng": 127.675957,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 沖縄県那覇市泉崎一丁目２０番１号"
   },
   {
    "id": "f267",
@@ -5753,10 +5874,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 24.3825,
-   "lng": 124.1726,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 24.335573,
+   "lng": 124.16375,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 沖縄県石垣市登野城５１０番地"
   },
   {
    "muni": "名古屋市中村区",
@@ -5770,7 +5892,7 @@
    "checked": "2023年(利用規約。愛知県)",
    "price": "無料(2021年の発表)",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "あいちテレワーク・モデルオフィス",
    "pref": "愛知県",
    "city": "名古屋市中村区",
@@ -5778,11 +5900,12 @@
    "operator": "愛知県(民間事業者に委託して運営)",
    "status": "二次情報のみ",
    "sourceUrl": "https://www.aichi-telework.pref.aichi.jp/wp/wp-content/themes/aichi-telework/image/modeloffice/R5_aichi_terms_of_service.pdf",
-   "lat": 35.1652,
-   "lng": 136.8613,
+   "lat": 35.170818,
+   "lng": 136.886276,
    "id": "f269",
    "oneTime": "要確認(要利用者登録・要予約)",
-   "target": "県内の中小企業等(主な対象)"
+   "target": "県内の中小企業等(主な対象)",
+   "pinBasis": "国土地理院 住所検索(番地): 愛知県名古屋市中村区名駅四丁目４番３８号"
   },
   {
    "muni": "相模原市緑区",
@@ -5796,7 +5919,7 @@
    "checked": "2026-12-02",
    "price": "無料",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "KANAGAWA Space Village",
    "pref": "神奈川県",
    "city": "相模原市緑区",
@@ -5804,11 +5927,12 @@
    "operator": "神奈川県の拠点(運営:株式会社さがみはら産業創造センター)",
    "status": "公式で確認",
    "sourceUrl": "https://www.pref.kanagawa.jp/docs/sr4/prs/r9505109.html",
-   "lat": 35.595,
-   "lng": 139.3057,
+   "lat": 35.594326,
+   "lng": 139.346558,
    "id": "f270",
    "oneTime": "要確認",
-   "target": "宇宙関連企業(参入を目指す企業等を含む)・大学・研究機関・金融機関・支援機関・自治体など(県の電子申請で登録)"
+   "target": "宇宙関連企業(参入を目指す企業等を含む)・大学・研究機関・金融機関・支援機関・自治体など(県の電子申請で登録)",
+   "pinBasis": "国土地理院 住所検索(番地): 神奈川県相模原市緑区橋本三丁目２８番"
   },
   {
    "name": "岡山市立中央図書館",
@@ -5831,11 +5955,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f271",
-   "lat": 34.6628,
-   "lng": 133.9402,
-   "approxPin": true,
+   "lat": 34.645386,
+   "lng": 133.928284,
+   "approxPin": false,
    "power": "あり(席は限られる)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県岡山市北区二日市町５６番地"
   },
   {
    "name": "岡山市立幸町図書館",
@@ -5858,11 +5983,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f272",
-   "lat": 34.6628,
-   "lng": 133.9402,
-   "approxPin": true,
+   "lat": 34.661232,
+   "lng": 133.922058,
+   "approxPin": false,
    "power": "あり(席は限られる)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県岡山市北区幸町１０番１６号"
   },
   {
    "name": "岡山市立浦安総合公園図書館",
@@ -5885,11 +6011,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f273",
-   "lat": 34.6628,
-   "lng": 133.9402,
-   "approxPin": true,
+   "lat": 34.599934,
+   "lng": 133.916107,
+   "approxPin": false,
    "power": "あり(席は限られる)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県岡山市南区浦安南町４９３番地"
   },
   {
    "name": "岡山市立灘崎図書館",
@@ -5912,11 +6039,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f274",
-   "lat": 34.6628,
-   "lng": 133.9402,
-   "approxPin": true,
+   "lat": 34.543961,
+   "lng": 133.865356,
+   "approxPin": false,
    "power": "あり(席は限られる)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県岡山市南区片岡１８６番地"
   },
   {
    "name": "岡山市立西大寺緑花公園緑の図書室",
@@ -5939,11 +6067,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f275",
-   "lat": 34.6628,
-   "lng": 133.9402,
-   "approxPin": true,
+   "lat": 34.650288,
+   "lng": 134.028564,
+   "approxPin": false,
    "power": "あり(席は限られる)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県岡山市東区西大寺南一丁目２番"
   },
   {
    "name": "品川区立品川図書館",
@@ -5966,11 +6095,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f276",
-   "lat": 35.6119,
-   "lng": 139.7231,
-   "approxPin": true,
+   "lat": 35.616867,
+   "lng": 139.742096,
+   "approxPin": false,
    "power": "要確認",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都品川区北品川二丁目３２番３号"
   },
   {
    "name": "品川区立二葉図書館",
@@ -5993,11 +6123,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f277",
-   "lat": 35.6119,
-   "lng": 139.7231,
-   "approxPin": true,
+   "lat": 35.608242,
+   "lng": 139.726303,
+   "approxPin": false,
    "power": "要確認",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都品川区二葉一丁目４番２５号"
   },
   {
    "name": "品川区立荏原図書館",
@@ -6020,11 +6151,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f278",
-   "lat": 35.6119,
-   "lng": 139.7231,
-   "approxPin": true,
+   "lat": 35.61203,
+   "lng": 139.710678,
+   "approxPin": false,
    "power": "要確認",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都品川区中延一丁目９番１５号"
   },
   {
    "name": "品川区立五反田図書館",
@@ -6047,11 +6179,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f279",
-   "lat": 35.6119,
-   "lng": 139.7231,
-   "approxPin": true,
+   "lat": 35.622833,
+   "lng": 139.716568,
+   "approxPin": false,
    "power": "要確認",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都品川区西五反田六丁目５番１号"
   },
   {
    "name": "品川区立大崎図書館",
@@ -6074,11 +6207,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f280",
-   "lat": 35.6119,
-   "lng": 139.7231,
-   "approxPin": true,
+   "lat": 35.623032,
+   "lng": 139.731384,
+   "approxPin": false,
    "power": "要確認",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都品川区北品川五丁目２番１号"
   },
   {
    "name": "品川区立大崎図書館分館",
@@ -6101,11 +6235,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f281",
-   "lat": 35.6119,
-   "lng": 139.7231,
-   "approxPin": true,
+   "lat": 35.618809,
+   "lng": 139.724792,
+   "approxPin": false,
    "power": "要確認",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都品川区大崎三丁目１２番２２号"
   },
   {
    "name": "品川区立八潮図書館",
@@ -6128,11 +6263,12 @@
    "extras": "要確認",
    "cat": "library",
    "id": "f282",
-   "lat": 35.6119,
-   "lng": 139.7231,
-   "approxPin": true,
+   "lat": 35.600082,
+   "lng": 139.750809,
+   "approxPin": false,
    "power": "要確認",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都品川区八潮五丁目１０番２７号"
   },
   {
    "name": "札幌市中央図書館",
@@ -6153,13 +6289,14 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "muni": "札幌市中央区",
    "id": "f283",
-   "lat": 43.0554,
-   "lng": 141.3373,
+   "lat": 43.030407,
+   "lng": 141.341415,
    "power": "あり",
-   "wifi": "あり"
+   "wifi": "あり",
+   "pinBasis": "国土地理院 住所検索(番地): 北海道札幌市中央区南二十二条西十三丁目１番１号"
   },
   {
    "name": "福岡県立図書館",
@@ -6180,13 +6317,14 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "muni": "福岡市東区",
    "id": "f284",
-   "lat": 33.6512,
-   "lng": 130.4359,
+   "lat": 33.616371,
+   "lng": 130.421204,
    "power": "あり(電源使用可能席)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 福岡県福岡市東区箱崎一丁目４１番１２号"
   },
   {
    "name": "川崎市立川崎図書館",
@@ -6207,13 +6345,14 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "muni": "川崎市川崎区",
    "id": "f285",
-   "lat": 35.5244,
-   "lng": 139.7164,
+   "lat": 35.532139,
+   "lng": 139.698776,
    "power": "あり(許可の範囲で)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 神奈川県川崎市川崎区駅前本町１２番"
   },
   {
    "name": "川崎市立中原図書館",
@@ -6234,13 +6373,14 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "muni": "川崎市中原区",
    "id": "f286",
-   "lat": 35.5784,
-   "lng": 139.6503,
+   "lat": 35.575596,
+   "lng": 139.659225,
    "power": "あり(許可の範囲で)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 神奈川県川崎市中原区小杉町三丁目１３０１番地"
   },
   {
    "name": "川崎市立宮前図書館",
@@ -6261,13 +6401,14 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "muni": "川崎市宮前区",
    "id": "f287",
-   "lat": 35.5885,
-   "lng": 139.5778,
+   "lat": 35.589382,
+   "lng": 139.579346,
    "power": "あり(許可の範囲で)",
-   "wifi": "要確認"
+   "wifi": "要確認",
+   "pinBasis": "国土地理院 住所検索(番地): 神奈川県川崎市宮前区宮前平二丁目２０番"
   },
   {
    "name": "横浜市立保土ケ谷図書館",
@@ -6289,12 +6430,13 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "id": "f288",
-   "lat": 35.4554,
-   "lng": 139.587,
+   "lat": 35.457436,
+   "lng": 139.596634,
    "power": "あり",
-   "wifi": "あり(メール認証または事前登録が必要)"
+   "wifi": "あり(メール認証または事前登録が必要)",
+   "pinBasis": "国土地理院 住所検索(番地): 神奈川県横浜市保土ケ谷区星川一丁目２番"
   },
   {
    "name": "市川市立中央図書館 ビジネスルーム",
@@ -6314,14 +6456,15 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
-   "lat": 35.7192,
-   "lng": 139.9233,
+   "approxPin": false,
+   "lat": 35.715031,
+   "lng": 139.932663,
    "officialUrl": "https://www.city.ichikawa.lg.jp/library/",
    "sourceUrl": "https://www.city.ichikawa.lg.jp/common/library/guide/file/0000365943.pdf",
    "id": "f289",
    "power": "あり",
-   "wifi": "あり"
+   "wifi": "あり",
+   "pinBasis": "国土地理院 住所検索(番地): 千葉県市川市鬼高一丁目１番"
   },
   {
    "name": "市川市立行徳図書館 パソコンルーム",
@@ -6341,14 +6484,15 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
-   "lat": 35.7192,
-   "lng": 139.9233,
+   "approxPin": false,
+   "lat": 35.685493,
+   "lng": 139.916336,
    "officialUrl": "https://www.city.ichikawa.lg.jp/library/",
    "sourceUrl": "https://www.city.ichikawa.lg.jp/common/library/guide/file/0000365943.pdf",
    "id": "f290",
    "power": "要確認",
-   "wifi": "あり"
+   "wifi": "あり",
+   "pinBasis": "国土地理院 住所検索(番地): 千葉県市川市末広一丁目１番３１号"
   },
   {
    "muni": "青森市",
@@ -6356,9 +6500,9 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
-   "lat": 40.8106,
-   "lng": 140.739,
+   "approxPin": false,
+   "lat": 40.7957,
+   "lng": 140.736145,
    "id": "f291",
    "name": "青森県立図書館 一般閲覧室",
    "pref": "青森県",
@@ -6375,7 +6519,8 @@
    "power": "あり(電源供給席)",
    "wifi": "あり",
    "officialUrl": "https://www.plib.pref.aomori.lg.jp/",
-   "sourceUrl": "https://www.plib.pref.aomori.lg.jp/uploads/c74df9c5111e368a3d8f78107146d90b.pdf"
+   "sourceUrl": "https://www.plib.pref.aomori.lg.jp/uploads/c74df9c5111e368a3d8f78107146d90b.pdf",
+   "pinBasis": "国土地理院 住所検索(番地): 青森県青森市大字荒川藤戸１１９番地"
   },
   {
    "muni": "高松市",
@@ -6383,9 +6528,9 @@
    "price": "無料",
    "extras": "要確認",
    "cat": "library",
-   "approxPin": true,
-   "lat": 34.3336,
-   "lng": 134.0493,
+   "approxPin": false,
+   "lat": 34.292919,
+   "lng": 134.064163,
    "id": "f292",
    "name": "香川県立図書館 電源席",
    "pref": "香川県",
@@ -6402,7 +6547,8 @@
    "power": "あり(電源席・申込制)",
    "wifi": "あり(1階閲覧室・無料。メールなどで認証)",
    "officialUrl": "https://www.library.pref.kagawa.lg.jp/",
-   "sourceUrl": "https://www.library.pref.kagawa.lg.jp/kagawa_admin/wp-content/uploads/2018/11/dengen_youkou.pdf"
+   "sourceUrl": "https://www.library.pref.kagawa.lg.jp/kagawa_admin/wp-content/uploads/2018/11/dengen_youkou.pdf",
+   "pinBasis": "国土地理院 住所検索(番地): 香川県高松市林町２２１７番地"
   },
   {
    "name": "庵日形井(いおりひかたい)",
@@ -6608,12 +6754,13 @@
    "closed": "要確認(月ごとのカレンダーで案内)",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
-   "lat": 35.6483,
-   "lng": 139.7245,
+   "approxPin": false,
+   "lat": 35.652203,
+   "lng": 139.725845,
    "power": "あり(電源席・約300席)",
    "wifi": "あり(TOKYO FREE Wi-Fi)",
-   "id": "f299"
+   "id": "f299",
+   "pinBasis": "国土地理院 住所検索(番地): 東京都港区南麻布五丁目７番"
   },
   {
    "fee": "無料",
@@ -6622,7 +6769,7 @@
    "closed": "要確認",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "name": "宮崎県立図書館",
    "pref": "宮崎県",
    "city": "宮崎市",
@@ -6636,11 +6783,12 @@
    "officialUrl": "https://www2.lib.pref.miyazaki.lg.jp/",
    "sourceUrl": "https://www2.lib.pref.miyazaki.lg.jp/04_guidance/030/020/index.html",
    "hours": "インターネットコーナー 9:00〜19:00(児童図書室は17:00まで)",
-   "lat": 31.9085,
-   "lng": 131.4222,
+   "lat": 31.933117,
+   "lng": 131.417038,
    "power": "要確認",
    "wifi": "あり(無線LAN・有線LAN)",
-   "id": "f300"
+   "id": "f300",
+   "pinBasis": "国土地理院 住所検索(番地): 宮崎県宮崎市船塚三丁目２１０番地"
   },
   {
    "fee": "無料",
@@ -6649,7 +6797,7 @@
    "closed": "要確認",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "name": "新潟県立図書館",
    "pref": "新潟県",
    "city": "新潟市",
@@ -6663,11 +6811,12 @@
    "officialUrl": "https://www.pref-lib.niigata.niigata.jp/",
    "sourceUrl": "https://www.pref-lib.niigata.niigata.jp/faqs/faq_questions/index/2002/limit:5?frame_id=694",
    "hours": "要確認",
-   "lat": 37.8832,
-   "lng": 139.0905,
+   "lat": 37.890381,
+   "lng": 139.049774,
    "power": "あり(一部の閲覧席・パソコン用のみ)",
    "wifi": "あり(閲覧室内)",
-   "id": "f301"
+   "id": "f301",
+   "pinBasis": "国土地理院 住所検索(番地): 新潟県新潟市中央区女池南三丁目１番"
   },
   {
    "fee": "無料",
@@ -6676,7 +6825,7 @@
    "closed": "要確認",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "name": "岡山県立図書館",
    "pref": "岡山県",
    "city": "岡山市",
@@ -6690,11 +6839,12 @@
    "officialUrl": "https://www.libnet.pref.okayama.jp/",
    "sourceUrl": "https://www.libnet.pref.okayama.jp/top/faq/faq.htm",
    "hours": "閲覧室 火〜金 9:00〜19:00/土日祝 10:00〜18:00",
-   "lat": 34.6706,
-   "lng": 133.9371,
+   "lat": 34.66227,
+   "lng": 133.934677,
    "power": "要確認",
    "wifi": "あり(有線・無線。初回パスワード発行)",
-   "id": "f302"
+   "id": "f302",
+   "pinBasis": "国土地理院 住所検索(番地): 岡山県岡山市北区丸の内二丁目６番３０号"
   },
   {
    "fee": "無料",
@@ -6703,7 +6853,7 @@
    "closed": "要確認",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "name": "茨城県立図書館",
    "pref": "茨城県",
    "city": "水戸市",
@@ -6717,11 +6867,12 @@
    "officialUrl": "https://www.lib.pref.ibaraki.jp/",
    "sourceUrl": "https://www.lib.pref.ibaraki.jp/guide/floor/equipment.html",
    "hours": "要確認",
-   "lat": 36.374,
-   "lng": 140.4695,
+   "lat": 36.37685,
+   "lng": 140.47438,
    "power": "要確認",
    "wifi": "あり(ギガらくWi-Fi・登録不要)",
-   "id": "f303"
+   "id": "f303",
+   "pinBasis": "国土地理院 住所検索(番地): 茨城県水戸市三の丸一丁目５番３８号"
   },
   {
    "name": "福井県立図書館",
@@ -6743,12 +6894,13 @@
    "closed": "要確認",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
-   "lat": 36.0603,
-   "lng": 136.2345,
+   "approxPin": false,
+   "lat": 36.037189,
+   "lng": 136.242722,
    "power": "要確認",
    "wifi": "あり(公衆無線LAN)",
-   "id": "f304"
+   "id": "f304",
+   "pinBasis": "国土地理院 住所検索(番地): 福井県福井市下馬町５１番地"
   },
   {
    "name": "大阪府立中央図書館",
@@ -6770,12 +6922,13 @@
    "closed": "毎週月曜(祝日は開館し翌日休館)/毎月第2木曜(7・8月と祝日は開館)/年末年始(12/29〜1/4)",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
-   "lat": 34.6745,
-   "lng": 135.5875,
+   "approxPin": false,
+   "lat": 34.679993,
+   "lng": 135.601273,
    "power": "あり(電源のある席)",
    "wifi": "あり(フリースポット・要認証)",
-   "id": "f305"
+   "id": "f305",
+   "pinBasis": "国土地理院 住所検索(番地): 大阪府東大阪市荒本北一丁目２番１号"
   },
   {
    "fee": "無料",
@@ -6784,7 +6937,7 @@
    "closed": "月末(土日の場合は前日)/年末年始/年度末の特別整理日",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "岩手県立図書館",
    "pref": "岩手県",
@@ -6798,11 +6951,12 @@
    "officialUrl": "https://www.library.pref.iwate.jp/",
    "sourceUrl": "https://www.library.pref.iwate.jp/guide/use/faq.html",
    "hours": "9:00〜20:00",
-   "lat": 39.7012,
-   "lng": 141.1368,
+   "lat": 39.701973,
+   "lng": 141.13353,
    "power": "要確認",
    "wifi": "あり(アイーナWi-Fi)",
-   "id": "f306"
+   "id": "f306",
+   "pinBasis": "国土地理院 住所検索(番地): 岩手県盛岡市盛岡駅西通一丁目７番１号"
   },
   {
    "fee": "無料",
@@ -6838,7 +6992,7 @@
    "closed": "要確認",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "福島県立図書館",
    "pref": "福島県",
@@ -6852,11 +7006,12 @@
    "officialUrl": "https://www.library.fcs.ed.jp/",
    "sourceUrl": "https://www.library.fcs.ed.jp/guide/faq/",
    "hours": "平日 9:30〜19:00/土日祝 9:30〜17:30",
-   "lat": 37.752,
-   "lng": 140.479,
+   "lat": 37.765648,
+   "lng": 140.459717,
    "power": "あり(座席付近・充電のみは控える)",
    "wifi": "なし(館内にWi-Fi設備なし)",
-   "id": "f308"
+   "id": "f308",
+   "pinBasis": "国土地理院 住所検索(番地): 福島県福島市森合西養山１番地"
   },
   {
    "fee": "無料",
@@ -6865,7 +7020,7 @@
    "closed": "月曜(祝日の場合は翌日)/毎月最終木曜(館内整理)/特別整理期間/年末年始",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "群馬県立図書館",
    "pref": "群馬県",
@@ -6879,11 +7034,12 @@
    "officialUrl": "https://www.library.pref.gunma.jp/",
    "sourceUrl": "https://www.library.pref.gunma.jp/faqs/faq_questions/view/1215/26c8fd8fee457908171fadf8a171dc97?frame_id=651",
    "hours": "火〜金 9:00〜19:00/土 9:00〜18:00/日祝 9:00〜17:00",
-   "lat": 36.399,
-   "lng": 139.056,
+   "lat": 36.397976,
+   "lng": 139.073822,
    "power": "なし",
    "wifi": "あり(ラウンジ)",
-   "id": "f309"
+   "id": "f309",
+   "pinBasis": "国土地理院 住所検索(番地): 群馬県前橋市日吉町一丁目９番"
   },
   {
    "fee": "無料",
@@ -6919,7 +7075,7 @@
    "closed": "月曜(祝日は開館)/毎月第2木曜(祝休日の場合は翌金曜)/年末年始/資料総点検期間",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "神奈川県立図書館",
    "pref": "神奈川県",
@@ -6933,11 +7089,12 @@
    "officialUrl": "https://www.klnet.pref.kanagawa.jp/",
    "sourceUrl": "https://www.klnet.pref.kanagawa.jp/user-guide/faq/",
    "hours": "火〜金 9:00〜19:00/土日祝 9:00〜17:00",
-   "lat": 35.4538,
-   "lng": 139.6275,
+   "lat": 35.452072,
+   "lng": 139.626038,
    "power": "あり(席は限られる)",
    "wifi": "あり(静寂読書室を除く閲覧室)",
-   "id": "f311"
+   "id": "f311",
+   "pinBasis": "国土地理院 住所検索(番地): 神奈川県横浜市西区紅葉ケ丘９番地"
   },
   {
    "fee": "無料",
@@ -6946,7 +7103,7 @@
    "closed": "要確認",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "山梨県立図書館",
    "pref": "山梨県",
@@ -6960,11 +7117,12 @@
    "officialUrl": "https://www.lib.pref.yamanashi.jp/",
    "sourceUrl": "https://www.lib.pref.yamanashi.jp/info/questions.html",
    "hours": "要確認",
-   "lat": 35.667,
-   "lng": 138.57,
+   "lat": 35.668362,
+   "lng": 138.57019,
    "power": "あり(パソコン席12席・要申込)",
    "wifi": "あり",
-   "id": "f312"
+   "id": "f312",
+   "pinBasis": "国土地理院 住所検索(番地): 山梨県甲府市北口二丁目８番１号"
   },
   {
    "fee": "無料",
@@ -6973,7 +7131,7 @@
    "closed": "月曜(祝日は開館)/毎月第3金曜(8月・祝日を除く)/年末年始(12/29〜1/4)/資料特別整理期間",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "高知県立図書館(オーテピア高知図書館)",
    "pref": "高知県",
@@ -6987,11 +7145,12 @@
    "officialUrl": "https://otepia.kochi.jp/library/",
    "sourceUrl": "https://otepia.kochi.jp/library/tmp/guidebook.pdf",
    "hours": "火〜金 9:00〜20:00/土 9:00〜18:00(7・8月は20:00まで)/日祝 9:00〜18:00",
-   "lat": 33.5601,
-   "lng": 133.5344,
+   "lat": 33.560944,
+   "lng": 133.536835,
    "power": "あり(一部の席を除く)",
    "wifi": "あり(パスワードは毎日変更)",
-   "id": "f313"
+   "id": "f313",
+   "pinBasis": "国土地理院 住所検索(番地): 高知県高知市追手筋二丁目１番"
   },
   {
    "fee": "無料",
@@ -7000,7 +7159,7 @@
    "closed": "月曜(祝日の場合は翌日)/毎月第4木曜(祝日の場合は翌日)/年末年始/特別整理期間(年2回)",
    "checked": "2026-12-09",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "栃木県立図書館",
    "pref": "栃木県",
@@ -7014,11 +7173,12 @@
    "officialUrl": "https://www.lib.pref.tochigi.lg.jp/",
    "sourceUrl": "https://www.lib.pref.tochigi.lg.jp/news/2026/R8youran/R8youran.pdf",
    "hours": "平日 9:00〜19:00/土日祝 9:00〜17:00",
-   "lat": 36.5612,
-   "lng": 139.879,
+   "lat": 36.564957,
+   "lng": 139.884903,
    "power": "あり(3階コンセントデスク)",
    "wifi": "あり(1〜4階・フリー)",
-   "id": "f314"
+   "id": "f314",
+   "pinBasis": "国土地理院 住所検索(番地): 栃木県宇都宮市塙田一丁目３番２３号"
   },
   {
    "fee": "無料",
@@ -7053,7 +7213,7 @@
    "extras": "要確認",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "静岡県立中央図書館",
    "pref": "静岡県",
@@ -7068,11 +7228,12 @@
    "officialUrl": "https://www.tosyokan.pref.shizuoka.jp/",
    "sourceUrl": "https://www.tosyokan.pref.shizuoka.jp/contents/institution/free_wi-fi.html",
    "hours": "土・日・月・火・祝 9:00〜17:00 / 水・木・金 9:00〜19:00",
-   "lat": 34.9756,
-   "lng": 138.3828,
+   "lat": 34.99297,
+   "lng": 138.444839,
    "power": "要確認",
    "wifi": "あり(FREESPOT・館内ほぼ全域・窓口申請不要)",
-   "id": "f316"
+   "id": "f316",
+   "pinBasis": "国土地理院 住所検索(番地): 静岡県静岡市駿河区谷田５３番１号"
   },
   {
    "fee": "無料",
@@ -7080,7 +7241,7 @@
    "extras": "要確認",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "富山県立図書館",
    "pref": "富山県",
@@ -7095,11 +7256,12 @@
    "officialUrl": "https://www.lib.pref.toyama.jp/",
    "sourceUrl": "https://www.lib.pref.toyama.jp/riyou/service.html",
    "hours": "火〜金 9:00〜19:00 / 土・日・祝 9:00〜17:00",
-   "lat": 36.6953,
-   "lng": 137.2113,
+   "lat": 36.711094,
+   "lng": 137.181122,
    "power": "要確認",
    "wifi": "あり(2階コレクションルーム・申込不要)",
-   "id": "f317"
+   "id": "f317",
+   "pinBasis": "国土地理院 住所検索(番地): 富山県富山市茶屋町２０６番地"
   },
   {
    "fee": "無料",
@@ -7108,7 +7270,7 @@
    "closed": "月・火曜(祝休日の場合は開館しその週の水曜休館)、祝休日の翌日、12/28〜1/4、特別整理期間",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "滋賀県立図書館",
    "pref": "滋賀県",
@@ -7122,11 +7284,12 @@
    "officialUrl": "https://www.shiga-pref-library.jp/",
    "sourceUrl": "https://www.shiga-pref-library.jp/faq/",
    "hours": "水〜金 10:00〜18:00 / 土・日・祝 10:00〜17:00",
-   "lat": 35.0045,
-   "lng": 135.8686,
+   "lat": 34.970863,
+   "lng": 135.942368,
    "power": "あり(一部座席・2階参考資料室)",
    "wifi": "要確認",
-   "id": "f318"
+   "id": "f318",
+   "pinBasis": "国土地理院 住所検索(番地): 滋賀県大津市瀬田南大萱町１７４０番地"
   },
   {
    "fee": "無料",
@@ -7162,7 +7325,7 @@
    "closed": "月曜(祝日・振替休日は開館し翌日休館)、館内整理日(毎月第2木曜・1月は4日)、12/29〜1/3、資料点検期間",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "和歌山県立図書館(本館)",
    "pref": "和歌山県",
@@ -7176,11 +7339,12 @@
    "officialUrl": "https://www.lib.wakayama-c.ed.jp/honkan/index.html",
    "sourceUrl": "https://www.lib.wakayama-c.ed.jp/honkan/guide/-q1-a1-3-q2-a2-2819.html",
    "hours": "閲覧室 平日 9:00〜19:00 / 土日祝 9:00〜18:00",
-   "lat": 34.2261,
-   "lng": 135.1675,
+   "lat": 34.207035,
+   "lng": 135.169342,
    "power": "要確認",
    "wifi": "要確認",
-   "id": "f320"
+   "id": "f320",
+   "pinBasis": "国土地理院 住所検索(番地): 和歌山県和歌山市西高松一丁目７番３８号"
   },
   {
    "fee": "無料",
@@ -7189,7 +7353,7 @@
    "closed": "毎月第2木曜、毎月末日(12月のみ28日)、年末年始、特別整理期間(開放しない日あり。開放予定は公式サイトで告知)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "鳥取県立図書館(2階 小研修室フリースペース)",
    "pref": "鳥取県",
@@ -7203,11 +7367,12 @@
    "officialUrl": "https://www.library.pref.tottori.jp/",
    "sourceUrl": "https://www.library.pref.tottori.jp/info/post-51.html",
    "hours": "図書館の開館時間に準じる(11〜4月 9:00〜18:30、5〜10月 9:00〜19:00、土日月祝 9:00〜17:00)",
-   "lat": 35.5011,
-   "lng": 134.2351,
+   "lat": 35.501461,
+   "lng": 134.235672,
    "power": "あり(小研修室に用意)",
    "wifi": "要確認",
-   "id": "f321"
+   "id": "f321",
+   "pinBasis": "国土地理院 住所検索(番地): 鳥取県鳥取市尚徳町１０１番地"
   },
   {
    "fee": "無料",
@@ -7243,7 +7408,7 @@
    "closed": "要確認(公式の開館カレンダーを参照)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "広島県立図書館(パソコン利用席)",
    "pref": "広島県",
@@ -7257,11 +7422,12 @@
    "officialUrl": "https://www2.hplibra.pref.hiroshima.jp/",
    "sourceUrl": "https://www2.hplibra.pref.hiroshima.jp/pid96/pid924",
    "hours": "火〜金 9:30〜19:00 / 土・日 9:30〜17:00",
-   "lat": 34.3853,
-   "lng": 132.4553,
+   "lat": 34.377274,
+   "lng": 132.453369,
    "power": "あり(パソコン利用席)",
    "wifi": "要確認",
-   "id": "f323"
+   "id": "f323",
+   "pinBasis": "国土地理院 住所検索(番地): 広島県広島市中区千田町三丁目７番４７号"
   },
   {
    "fee": "無料",
@@ -7270,7 +7436,7 @@
    "closed": "毎週月曜(祝日・県民の日は開館し翌日休館)、毎月第4金曜(祝日は前日休館)、12/29〜1/3、特別整理期間(年2回)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "pref": "埼玉県",
    "operator": "公的:埼玉県(県立図書館)",
@@ -7284,11 +7450,12 @@
    "address": "埼玉県熊谷市箱田5-6-1",
    "note": "公衆無線LANは各PC席で利用可。電源は埼玉資料室の閲覧席4席のみ公式に記載。ピンは市の代表点",
    "sourceUrl": "https://www.lib.pref.saitama.jp/guidance/facility/kumagaya.html",
-   "lat": 36.1473,
-   "lng": 139.3886,
+   "lat": 36.150452,
+   "lng": 139.391495,
    "power": "あり(3階埼玉資料室の閲覧席4席)",
    "wifi": "あり(公衆無線LAN・PC持ち込み席)",
-   "id": "f324"
+   "id": "f324",
+   "pinBasis": "国土地理院 住所検索(番地): 埼玉県熊谷市箱田五丁目６番"
   },
   {
    "fee": "無料",
@@ -7324,7 +7491,7 @@
    "closed": "月曜(祝日の場合は直後の平日)、第3木曜(祝日の場合は翌日)、12/29〜1/4、特別整理期間(年10日以内)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "徳島県立図書館",
    "pref": "徳島県",
@@ -7338,11 +7505,12 @@
    "officialUrl": "https://library.bunmori.tokushima.jp/",
    "sourceUrl": "https://library.bunmori.tokushima.jp/f03_situmon.html",
    "hours": "火〜金 9:30〜19:00 / 土・日・祝 9:30〜17:00",
-   "lat": 34.0703,
-   "lng": 134.5548,
+   "lat": 34.040089,
+   "lng": 134.522202,
    "power": "要確認",
    "wifi": "あり(Tokushima Free Wi-Fi)",
-   "id": "f326"
+   "id": "f326",
+   "pinBasis": "国土地理院 住所検索(番地): 徳島県徳島市八万町向寺山１番地"
   },
   {
    "fee": "無料",
@@ -7405,7 +7573,7 @@
    "closed": "毎週月曜(祝日の場合は翌日)、毎月末日(土日祝の場合は直近の平日)、12/28〜1/5、特別整理期間(年1回10日以内)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "長崎県立長崎図書館(ミライon図書館)",
    "pref": "長崎県",
@@ -7419,11 +7587,12 @@
    "officialUrl": "https://miraionlibrary.jp/",
    "sourceUrl": "https://miraionlibrary.jp/library/facility/",
    "hours": "火〜金 10:00〜20:00 / 土・日・祝 10:00〜18:00",
-   "lat": 32.9005,
-   "lng": 129.9568,
+   "lat": 32.908916,
+   "lng": 129.961609,
    "power": "要確認",
    "wifi": "あり(FREE SPOT・無料)",
-   "id": "f329"
+   "id": "f329",
+   "pinBasis": "国土地理院 住所検索(番地): 長崎県大村市東本町４８１番地"
   },
   {
    "fee": "無料",
@@ -7432,7 +7601,7 @@
    "closed": "火曜、毎月最終金曜、年末年始、特別整理期間(年14日以内)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "熊本県立図書館(2・3階 ラウンジスペース)",
    "pref": "熊本県",
@@ -7446,11 +7615,12 @@
    "officialUrl": "https://www2.library.pref.kumamoto.jp/",
    "sourceUrl": "https://www2.library.pref.kumamoto.jp/cat1/cat2/cat4",
    "hours": "平日 9:30〜19:00、土・日・祝 9:30〜17:15",
-   "lat": 32.8031,
-   "lng": 130.7079,
+   "lat": 32.787037,
+   "lng": 130.734695,
    "power": "なし(コンセント使用禁止)",
    "wifi": "要確認",
-   "id": "f330"
+   "id": "f330",
+   "pinBasis": "国土地理院 住所検索(番地): 熊本県熊本市中央区出水二丁目５番１号"
   },
   {
    "fee": "無料",
@@ -7486,7 +7656,7 @@
    "closed": "月曜(祝日の場合は開館し直近の平日休み)、毎月25日(整理研修日・土日祝は開館)、年末年始など",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "鹿児島県立図書館(3階 学習室)",
    "pref": "鹿児島県",
@@ -7500,11 +7670,12 @@
    "officialUrl": "https://www.library.pref.kagoshima.jp/honkan",
    "sourceUrl": "https://www.library.pref.kagoshima.jp/honkan/p38418",
    "hours": "火〜土 9:00〜21:00(児童文化室は19:00まで)、日・祝 9:00〜17:00",
-   "lat": 31.5966,
-   "lng": 130.5571,
+   "lat": 31.596415,
+   "lng": 130.554581,
    "power": "要確認",
    "wifi": "あり(カウンターに案内・回線に限りあり)",
-   "id": "f332"
+   "id": "f332",
+   "pinBasis": "国土地理院 住所検索(番地): 鹿児島県鹿児島市城山町７番１号"
   },
   {
    "fee": "無料",
@@ -7513,7 +7684,7 @@
    "closed": "月曜、年末年始など(公式カレンダーで確認)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "山口県立山口図書館(2階 閲覧席・パソコン優先席)",
    "pref": "山口県",
@@ -7527,11 +7698,12 @@
    "officialUrl": "https://library.pref.yamaguchi.lg.jp/",
    "sourceUrl": "https://library.pref.yamaguchi.lg.jp/user_guide/qa/",
    "hours": "火〜金 9:00〜19:00、土・日・祝 9:00〜17:00(公式の問合せ受付時間に基づく・開館時間は公式で確認)",
-   "lat": 34.1861,
-   "lng": 131.4706,
+   "lat": 34.181194,
+   "lng": 131.476257,
    "power": "要確認",
    "wifi": "あり(やまぐち FreeWI-FI Plus・2階インターネットコーナー周辺)",
-   "id": "f333"
+   "id": "f333",
+   "pinBasis": "国土地理院 住所検索(番地): 山口県山口市後河原１５０番地"
   },
   {
    "fee": "無料",
@@ -7540,7 +7712,7 @@
    "closed": "要確認(公式の開館カレンダーで確認)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "県立長野図書館(3階 信州・学び創造ラボ)",
    "pref": "長野県",
@@ -7554,11 +7726,12 @@
    "officialUrl": "https://www.knowledge.pref.nagano.lg.jp/index.html",
    "sourceUrl": "https://www.knowledge.pref.nagano.lg.jp/guidance/atsumaritai/manabilabo.html",
    "hours": "ラボ: 平日 9:00〜19:00、土・日・祝 9:00〜17:00",
-   "lat": 36.6486,
-   "lng": 138.1812,
+   "lat": 36.637241,
+   "lng": 138.186829,
    "power": "要確認",
    "wifi": "要確認",
-   "id": "f334"
+   "id": "f334",
+   "pinBasis": "国土地理院 住所検索(番地): 長野県長野市若里一丁目１番４号"
   },
   {
    "fee": "無料",
@@ -7567,7 +7740,7 @@
    "closed": "月曜(祝日の場合は開館)、年末年始(12/29〜1/3)、特別整理期間(年6日程度)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "石川県立図書館(閲覧エリア 約500席)",
    "pref": "石川県",
@@ -7581,11 +7754,12 @@
    "officialUrl": "https://www.library.pref.ishikawa.lg.jp/",
    "sourceUrl": "https://www.library.pref.ishikawa.lg.jp/category/other/1053.html",
    "hours": "要確認(公式サイトで確認)",
-   "lat": 36.5613,
-   "lng": 136.6562,
+   "lat": 36.548672,
+   "lng": 136.680328,
    "power": "要確認",
    "wifi": "あり(館内全域)",
-   "id": "f335"
+   "id": "f335",
+   "pinBasis": "国土地理院 住所検索(番地): 石川県金沢市小立野二丁目４３番"
   },
   {
    "fee": "無料",
@@ -7594,7 +7768,7 @@
    "closed": "要確認(公式の開館カレンダーで確認)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "一部確認",
    "name": "北海道立図書館(閲覧室・無線LAN)",
    "pref": "北海道",
@@ -7608,11 +7782,12 @@
    "officialUrl": "https://www.library.pref.hokkaido.jp/",
    "sourceUrl": "https://www.library.pref.hokkaido.jp/web/guide/aj7p5p0000001gzq.html",
    "hours": "要確認(公式の開館カレンダーで確認)",
-   "lat": 43.1034,
-   "lng": 141.5365,
+   "lat": 43.071255,
+   "lng": 141.500565,
    "power": "要確認",
    "wifi": "あり(館内・ID/パスワードは館内掲示)",
-   "id": "f336"
+   "id": "f336",
+   "pinBasis": "国土地理院 住所検索(番地): 北海道江別市文京台東町４１番"
   },
   {
    "fee": "無料",
@@ -7621,7 +7796,7 @@
    "closed": "要確認(公式の開館カレンダーで確認)",
    "checked": "2026-12-10",
    "cat": "library",
-   "approxPin": true,
+   "approxPin": false,
    "status": "公式で確認",
    "name": "宮城県図書館(3階 閲覧席・社会人閲覧席)",
    "pref": "宮城県",
@@ -7635,11 +7810,12 @@
    "officialUrl": "https://www.library.pref.miyagi.jp/",
    "sourceUrl": "https://www.library.pref.miyagi.jp/faq/03.html",
    "hours": "要確認(公式の開館カレンダーで確認)",
-   "lat": 38.2682,
-   "lng": 140.8694,
+   "lat": 38.345825,
+   "lng": 140.838638,
    "power": "要確認",
    "wifi": "あり(MIYAGI Free Wi-Fi・館内)",
-   "id": "f337"
+   "id": "f337",
+   "pinBasis": "国土地理院 住所検索(番地): 宮城県仙台市泉区紫山一丁目１番"
   },
   {
    "fee": "無料",
