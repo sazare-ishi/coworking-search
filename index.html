@@ -41,7 +41,7 @@ label.free{font-size:13px;color:var(--sub);display:flex;gap:4px;align-items:cent
 .count{font-size:17px;font-weight:600;color:var(--ink);margin:0}
 .countrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:10px 0 4px}
 .legend{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:11px;color:var(--sub)}
-.pin-c{filter:drop-shadow(0 1px 2px rgba(0,0,0,.55))}.leaflet-tile-pane{filter:grayscale(1) contrast(.9) brightness(1.04)}.pin-dia{display:block;width:14px;height:14px;margin:2px;border-radius:2px;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.6);transform:rotate(45deg)}.pin-sq{display:block;width:16px;height:16px;border-radius:3px;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.6)}
+.pin-c{filter:drop-shadow(0 1px 2px rgba(0,0,0,.55))}.leaflet-tile-pane{filter:saturate(.45) contrast(1.05) brightness(1.02)}.pin-dia{display:block;width:14px;height:14px;margin:2px;border-radius:2px;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.6);transform:rotate(45deg)}.pin-sq{display:block;width:16px;height:16px;border-radius:3px;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.6)}
 .legend i.sq{border-radius:2px}.legend i.dia{border-radius:1px;transform:rotate(45deg) scale(.85)}.legend .lgt i{margin-right:2px}.legend .lgt i:nth-of-type(3){margin-right:4px}
 .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:3px;vertical-align:-1px;border:1px solid #fff;box-shadow:0 0 0 1px #d8dce3}
 .card{border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:14px 14px 12px;margin:12px 0;background:#fff}
@@ -279,7 +279,7 @@ footer p{margin:6px 0}
   document.getElementById('updated').textContent='データ更新日: '+data.updated;
   const PREF_COLOR={'東京都':'#7f9bd6','神奈川県':'#6fbfb2','愛知県':'#eba071','岐阜県':'#8cc06c','静岡県':'#e6bd4f','長野県':'#ab8ad6'};
   const map=L.map('map',{zoomControl:true,attributionControl:true});
-  L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>'}).addTo(map);
+  L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>'}).addTo(map);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
   function legend(){document.getElementById('legend').innerHTML='<span class="lgt"><i class="" style="background:#1c8c4e"></i><i class="sq" style="background:#1c8c4e"></i><i class="dia" style="background:#1c8c4e"></i>公式で確認済み</span><span class="lgt"><i class="" style="background:#e8710a"></i><i class="sq" style="background:#e8710a"></i><i class="dia" style="background:#e8710a"></i>要確認あり</span>';}  legend();
   const markers={};
