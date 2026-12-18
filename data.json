@@ -9875,7 +9875,21 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": []
+   "teiban": [],
+   "history": {
+    "text": "昭和30年7月20日に東城村・神代村・笹川町・橘村の4町村が合体(新設合併)して東庄町が誕生しました。千葉県北東部、利根川に面した町です。",
+    "sources": [
+     {
+      "name": "千葉県「市町村の概要(令和4年版)」",
+      "url": "https://opendata.pref.chiba.lg.jp/resource_download/1184"
+     },
+     {
+      "name": "千葉県「市町村の概要(令和3年版)」",
+      "url": "https://opendata.pref.chiba.lg.jp/resource_download/1255"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "埼玉県",
