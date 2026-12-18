@@ -8302,7 +8302,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/sub81.html",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "ルバーブのジャム・スイーツ",
+     "desc": "酸味のある茎野菜ルバーブを高原で育て、ジャムや菓子にしたもの",
+     "source": "長野県諏訪地域振興局「富士見町ガイドマップ」",
+     "url": "https://www.pref.nagano.lg.jp/suwachi/suwachi-kikaku/oudan/documents/hujimimachikankoupanhu2026.pdf",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "八ヶ岳の南麓、標高約880mに縄文時代中期の大きな集落跡「井戸尻遺跡」があります。1966年に国史跡となり、2025年には近くの曽利遺跡も加わって「井戸尻遺跡群」になりました。",
     "sources": [
@@ -8365,7 +8373,22 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "綾部むすび",
+     "desc": "綾部の米を炊いて握るおにぎり。具や形は店ごとに自由",
+     "source": "京都府「ふるさとトピックス」",
+     "url": "https://www.pref.kyoto.jp/co-kyoto/gourmet/21022502.html",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "万願寺甘とう",
+     "desc": "肉厚でやわらかく、甘みと独特の風味がある大型のとうがらし",
+     "source": "京都府「ふるさとトピックス」",
+     "url": "https://www.pref.kyoto.jp/co-kyoto/gourmet/index.html",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "1950年8月に綾部町と近隣の6か村が合併して市制を施行し、1955〜56年の合併で現在の市域になりました。同年10月には世界連邦都市宣言をしています。",
     "sources": [
@@ -8602,7 +8625,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "田川ホルモン鍋",
+     "desc": "炭鉱の町で、紙のセメント袋に載せて焼いたのが始まりと伝わるホルモン料理",
+     "source": "クロスロードふくおか「田川ホルモン鍋」",
+     "url": "https://www.crossroadfukuoka.jp/spot/10958",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "1943年に、伊田町と後藤寺町が合併して市制を施行しました。筑豊炭田の中心として栄えたまちです。",
     "sources": [
