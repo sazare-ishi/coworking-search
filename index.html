@@ -325,7 +325,7 @@ footer p{margin:6px 0}
     sg.hidden=true;qEl.value=m[1];
     map.setView([m[3],m[4]],m[1].endsWith('区')||m[1].endsWith('町')||m[1].endsWith('村')?13:12);
     if(mark) map.removeLayer(mark);
-    mark=L.marker([m[3],m[4]],{opacity:.85}).addTo(map).bindTooltip(m[0]+' '+m[1],{permanent:true,direction:'top',offset:[-15,-12]});
+    mark=L.marker([m[3],m[4]],{icon:L.divIcon({className:'',html:'<span style="display:block;width:12px;height:12px;border-radius:50%;background:#475569;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.6)"></span>',iconSize:[16,16],iconAnchor:[8,8]})}).addTo(map).bindTooltip(m[0]+' '+m[1],{permanent:true,direction:'top',offset:[0,-8]});
     const n=visibleFacilities().filter(f=>f.lat!=null&&map.getBounds().contains([f.lat,f.lng])).length;
     msg(n?'':m[0]+' '+m[1]+' の近くには、まだ登録した施設がありません。地図を広げると近くの施設が見つかるかもしれません。');
   }
