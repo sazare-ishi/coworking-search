@@ -886,7 +886,7 @@
   {
    "pref": "福岡県",
    "extras": "要確認",
-   "approxPin": true,
+   "approxPin": false,
    "name": "東峰村デジタル拠点 テレワークテラス宝珠",
    "city": "東峰村",
    "muni": "東峰村",
@@ -903,10 +903,11 @@
    "sourceUrl": "https://fukuju-style.jp/3145",
    "checked": "2023年ごろ(福岡県移住サイト)",
    "price": "要確認",
-   "lat": 33.423417,
-   "lng": 130.87836,
+   "lat": 33.401054,
+   "lng": 130.87325,
    "id": "f36",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒838-1701 福岡県朝倉郡東峰村宝珠山１６６−１"
   },
   {
    "pref": "福岡県",
@@ -1134,12 +1135,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 45.187521,
-   "lng": 141.148816,
-   "approxPin": true,
+   "lat": 45.189349,
+   "lng": 141.143181,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f46",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒097-0401 北海道利尻郡利尻町沓形日出町５５"
   },
   {
    "name": "新町シェアサテライトオフィス",
@@ -1211,13 +1213,14 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-01",
    "price": "無料",
-   "lat": 43.917019,
-   "lng": 143.329002,
-   "approxPin": true,
+   "lat": 43.932425,
+   "lng": 143.333135,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f49",
    "oneTime": "自由に利用可(無人受付。時間・方法は公式で確認)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "Googleマップの住所検索(番地): 〒099-0213 北海道紋別郡遠軽町丸瀬布上武利５３"
   },
   {
    "name": "NUPKA ONNAY(ヌプカ オンナイ)",
@@ -1317,14 +1320,15 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-01",
    "price": "1階チャレンジスペースは無料。2階フリー席 1日1,000円・4時間500円・月10,000円(税込)",
-   "lat": 38.390131,
-   "lng": 140.889098,
-   "approxPin": true,
+   "lat": 38.398989,
+   "lng": 140.88885,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f53",
    "oneTime": "1階は無料で利用可。2階フリー席は1日・4時間単位の料金あり",
    "access": "open",
-   "reg": "1階チャレンジスペースは受付で入館記録に記入。2階シェアオフィスは申込・入居審査"
+   "reg": "1階チャレンジスペースは受付で入館記録に記入。2階シェアオフィスは申込・入居審査",
+   "pinBasis": "Googleマップの住所検索(番地): 〒981-3311 宮城県富谷市富谷新町９５"
   },
   {
    "name": "Creative Hub 加美",
@@ -1344,12 +1348,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 38.644799,
-   "lng": 140.685069,
-   "approxPin": true,
+   "lat": 38.61096,
+   "lng": 140.752679,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f54",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒981-4401 宮城県加美郡加美町宮崎町５３"
   },
   {
    "name": "小野田サテライトオフィス Mow-Mow",
@@ -1369,12 +1374,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 38.577979,
-   "lng": 140.766513,
-   "approxPin": true,
+   "lat": 38.576765,
+   "lng": 140.768472,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f55",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒981-4351 宮城県加美郡加美町南小路一番１３−１"
   },
   {
    "name": "Share Office「道」",
@@ -1608,14 +1614,15 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "フリースペース(一般): 1時間330円・1日2,200円・月13,200円。学生は半額",
-   "lat": 39.400213,
-   "lng": 140.06257,
-   "approxPin": true,
+   "lat": 39.394158,
+   "lng": 140.070137,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f65",
    "oneTime": "可(時間制・日額。8:30〜17:00。出張での利用も可)",
    "access": "open",
-   "reg": "利用予約は本荘由利産学共同研究センターのフォームか電話(0184-22-3488)"
+   "reg": "利用予約は本荘由利産学共同研究センターのフォームか電話(0184-22-3488)",
+   "pinBasis": "Googleマップの住所検索(番地): 〒015-0051 秋田県由利本荘市川口大覚１８２"
   },
   {
    "name": "Link MURAYAMA",
@@ -1767,13 +1774,14 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "2026-12-01",
    "price": "要確認",
-   "lat": 37.213402,
-   "lng": 140.498964,
-   "approxPin": true,
+   "lat": 37.213825,
+   "lng": 140.452185,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f71",
    "oneTime": "要確認",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "Googleマップの住所検索(番地): 〒963-6302 福島県石川郡玉川村南須釜奥平２９０"
   },
   {
    "name": "磐梯七ツ森センター(LivingAnywhere Commons会津磐梯)",
@@ -1898,12 +1906,13 @@
    "sourceUrl": "https://www.chisou.go.jp/sousei/about/mirai/pdf/teleworkkouhukin_shisetu.pdf",
    "checked": "情報の時点 2022年11月(内閣府の施設一覧)",
    "price": "要確認",
-   "lat": 37.275122,
-   "lng": 141.00043,
-   "approxPin": true,
+   "lat": 37.277752,
+   "lng": 140.996413,
+   "approxPin": false,
    "extras": "要確認",
    "id": "f76",
-   "oneTime": "要確認"
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒979-0604 福島県双葉郡楢葉町北田中満２６０"
   },
   {
    "name": "港区立産業振興センター コワーキングスペース/ビジネスサポートファクトリー",
@@ -2274,10 +2283,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 37.8685,
-   "lng": 139.0745,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 37.922335,
+   "lng": 139.047324,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒951-8067 新潟県新潟市中央区本町通７番町１０９８−１"
   },
   {
    "id": "f92",
@@ -2380,10 +2390,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 37.1289,
-   "lng": 138.7491,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 37.133078,
+   "lng": 138.604485,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒942-1526 新潟県十日町市松代５５７０−１"
   },
   {
    "id": "f96",
@@ -2774,10 +2785,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.7292,
-   "lng": 137.0929,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.69822,
+   "lng": 137.066103,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒939-0402 富山県射水市流通センター水戸田２丁目３−１"
   },
   {
    "id": "f111",
@@ -2825,10 +2837,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.6522,
-   "lng": 137.3241,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.6909,
+   "lng": 137.321717,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒930-0204 富山県中新川郡立山町寺田４２０ 420番地"
   },
   {
    "id": "f113",
@@ -2850,11 +2863,12 @@
    "checked": "2026-12-02",
    "price": "1回利用200円(学生・障がい者100円)。パン購入で1回無料。会議室1時間2,000円",
    "extras": "要確認",
-   "lat": 36.3075,
-   "lng": 136.3549,
-   "approxPin": true,
+   "lat": 36.300852,
+   "lng": 136.314745,
+   "approxPin": false,
    "oneTime": "可(1回利用あり)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "Googleマップの住所検索(番地): 〒922-0842 石川県加賀市熊坂町１３６"
   },
   {
    "id": "f114",
@@ -2980,10 +2994,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.8156,
-   "lng": 138.4013,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.862912,
+   "lng": 138.315115,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒408-0044 山梨県北杜市小淵沢町１０５１−１"
   },
   {
    "id": "f122",
@@ -3005,10 +3020,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.8156,
-   "lng": 138.4013,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.827061,
+   "lng": 138.367008,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒408-0021 山梨県北杜市長坂町長坂上条２５７５−１９"
   },
   {
    "id": "f123",
@@ -3109,10 +3125,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.6363,
-   "lng": 138.1837,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.653064,
+   "lng": 138.186417,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒380-0845 長野県長野市南長野西後町６１０−１２"
   },
   {
    "id": "f130",
@@ -3186,12 +3203,13 @@
    "checked": "2026-12-02",
    "price": "市内在住・市内事業所の法人1日500円/それ以外1日1,000円(1人)",
    "extras": "要確認",
-   "lat": 36.3614,
-   "lng": 138.3464,
-   "approxPin": true,
+   "lat": 36.428209,
+   "lng": 138.421011,
+   "approxPin": false,
    "oneTime": "可(1日単位。要予約。テレワーク以外の使用は禁止)",
    "access": "open",
-   "reg": "必要(完全予約制。湯の丸高原ホテルへ電話 0268-62-0376)"
+   "reg": "必要(完全予約制。湯の丸高原ホテルへ電話 0268-62-0376)",
+   "pinBasis": "Googleマップの住所検索(番地): 〒389-0501 長野県東御市新張１２７０"
   },
   {
    "id": "f133",
@@ -3213,10 +3231,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.9813,
-   "lng": 137.9822,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.980983,
+   "lng": 137.994158,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒399-0421 長野県上伊那郡辰野町辰野１７０４ TOBOX"
   },
   {
    "id": "f134",
@@ -3238,10 +3257,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.907,
-   "lng": 138.0099,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.935323,
+   "lng": 137.993979,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒399-4602 長野県上伊那郡箕輪町東箕輪３２９５−２"
   },
   {
    "id": "f135",
@@ -3289,12 +3309,13 @@
    "checked": "2026-12-02",
    "price": "1デスク 半日(4時間以内)500円・1日1,000円。2Fミーティング1時間2,200円",
    "extras": "要確認",
-   "lat": 35.4454,
-   "lng": 137.6938,
-   "approxPin": true,
+   "lat": 35.454772,
+   "lng": 137.717932,
+   "approxPin": false,
    "oneTime": "可(半日・1日・時間単位の料金あり)",
    "access": "open",
-   "reg": "登録の記載なし。予約は専用フォーム(必須かは記載なし)"
+   "reg": "登録の記載なし。予約は専用フォーム(必須かは記載なし)",
+   "pinBasis": "Googleマップの住所検索(番地): 〒395-0304 長野県下伊那郡阿智村智里２０−２"
   },
   {
    "id": "f137",
@@ -3316,10 +3337,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.3886,
-   "lng": 137.7728,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.385242,
+   "lng": 137.789307,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒399-2102 長野県下伊那郡下條村陽皐２０７７−１"
   },
   {
    "id": "f138",
@@ -3341,10 +3363,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.2716,
-   "lng": 137.71,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.26951,
+   "lng": 137.710418,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 売木村交流拠点 岡田屋"
   },
   {
    "id": "f139",
@@ -3366,10 +3389,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 36.1031,
-   "lng": 137.8491,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 36.114429,
+   "lng": 137.835631,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒390-1104 長野県東筑摩郡朝日村古見２９３"
   },
   {
    "id": "f140",
@@ -3656,12 +3680,13 @@
    "checked": "2026-12-02",
    "price": "見学・初回利用は無料。2回目以降は公式で確認",
    "extras": "要確認",
-   "lat": 34.6237,
-   "lng": 136.1072,
-   "approxPin": true,
+   "lat": 34.65404,
+   "lng": 136.113982,
+   "approxPin": false,
    "oneTime": "可(1階オープンスペース=ドロップイン)",
    "access": "open",
-   "reg": "不要(事前予約不要)"
+   "reg": "不要(事前予約不要)",
+   "pinBasis": "Googleマップの住所検索(番地): 〒518-0603 三重県名張市西原町２６１３−６ コワーキングスペース"
   },
   {
    "id": "f163",
@@ -3683,10 +3708,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.3302,
-   "lng": 136.8207,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.336214,
+   "lng": 136.875053,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒517-0506 三重県志摩市阿児町国府２９２０"
   },
   {
    "id": "f164",
@@ -3817,10 +3843,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.4372,
-   "lng": 136.2596,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.565863,
+   "lng": 136.22774,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒529-0512 滋賀県長浜市余呉町上丹生２４３９"
   },
   {
    "id": "f169",
@@ -3894,10 +3921,11 @@
    "checked": "2026-12-07",
    "price": "1時間1,155円(2時間から・維持管理費100円。スペースマーケット掲載)",
    "extras": "要確認",
-   "lat": 34.9443,
-   "lng": 136.1736,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.958304,
+   "lng": 136.340396,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒528-0202 滋賀県甲賀市土山町鮎河１２０１"
   },
   {
    "id": "f172",
@@ -3973,10 +4001,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.4052,
-   "lng": 136.0101,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.405563,
+   "lng": 135.968407,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒633-2421 奈良県吉野郡東吉野村小川８２４"
   },
   {
    "id": "f175",
@@ -3998,12 +4027,13 @@
    "checked": "2026-12-07",
    "price": "コワーキング90分以上は1日500円(村民無料)、90分以内の打ち合わせは無料",
    "extras": "要確認",
-   "lat": 34.0219,
-   "lng": 135.9439,
-   "approxPin": true,
+   "lat": 34.002374,
+   "lng": 135.95494,
+   "approxPin": false,
    "oneTime": "可(1日単位)",
    "access": "open",
-   "reg": "必要なし(個室は予約をおすすめ。会員登録の記載なし)"
+   "reg": "必要なし(個室は予約をおすすめ。会員登録の記載なし)",
+   "pinBasis": "Googleマップの住所検索(番地): 〒639-3802 奈良県吉野郡下北山村浦向２４"
   },
   {
    "id": "f176",
@@ -4184,10 +4214,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.01,
-   "lng": 135.184,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.02657,
+   "lng": 135.172896,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒643-0071 和歌山県有田郡広川町広１３２３"
   },
   {
    "id": "f183",
@@ -4317,10 +4348,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.3693,
-   "lng": 132.757,
-   "approxPin": true,
-   "oneTime": "可(時間単位で借りられるコワーキングあり)"
+   "lat": 35.430082,
+   "lng": 132.633823,
+   "approxPin": false,
+   "oneTime": "可(時間単位で借りられるコワーキングあり)",
+   "pinBasis": "Googleマップの住所検索(番地): 〒699-0763 島根県出雲市大社町日御碕５２１−１"
   },
   {
    "id": "f188",
@@ -4368,10 +4400,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.0474,
-   "lng": 132.5944,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.073048,
+   "lng": 132.589799,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒699-4621 島根県邑智郡美郷町粕渕３５５−１"
   },
   {
    "id": "f190",
@@ -4393,10 +4426,11 @@
    "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 35.4661,
-   "lng": 133.0621,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 35.500286,
+   "lng": 133.060849,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒690-0816 島根県松江市北陵町１ テクノアークしまね インキュベーションルーム"
   },
   {
    "id": "f193",
@@ -4553,10 +4587,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.7877,
-   "lng": 132.8614,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.774563,
+   "lng": 132.989469,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒729-4302 広島県三次市三良坂町仁賀５６３"
   },
   {
    "id": "f199",
@@ -4630,11 +4665,12 @@
    "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.6602,
-   "lng": 132.6792,
-   "approxPin": true,
+   "lat": 34.723139,
+   "lng": 132.631143,
+   "approxPin": false,
    "oneTime": "要確認",
-   "target": "安芸高田市に拠点・サテライトオフィスの設立を検討する事業者(お試しオフィス)。誰でも使える施設ではありません"
+   "target": "安芸高田市に拠点・サテライトオフィスの設立を検討する事業者(お試しオフィス)。誰でも使える施設ではありません",
+   "pinBasis": "Googleマップの住所検索(番地): 〒731-0612 広島県安芸高田市美土里町本郷４５２２"
   },
   {
    "id": "f202",
@@ -4656,11 +4692,12 @@
    "checked": "2026-12-07",
    "price": "お試しオフィスの利用料は無料(原則3か月、最大6か月)",
    "extras": "要確認",
-   "lat": 34.7134,
-   "lng": 132.446,
-   "approxPin": true,
+   "lat": 34.731262,
+   "lng": 132.523423,
+   "approxPin": false,
    "oneTime": "要確認",
-   "target": "北広島町でお試し勤務をする企業(お試しオフィス)。誰でも使える施設ではありません"
+   "target": "北広島町でお試し勤務をする企業(お試しオフィス)。誰でも使える施設ではありません",
+   "pinBasis": "Googleマップの住所検索(番地): 〒731-1501 広島県山県郡北広島町川戸３３７３"
   },
   {
    "id": "f203",
@@ -4682,12 +4719,13 @@
    "checked": "2026-12-07",
    "price": "無料",
    "extras": "要確認",
-   "lat": 34.3984,
-   "lng": 133.0616,
-   "approxPin": true,
+   "lat": 34.507254,
+   "lng": 132.925308,
+   "approxPin": false,
    "oneTime": "1日から最長1か月まで",
    "target": "三原市でサテライトオフィス開設や起業を検討する法人・個人など。市内に事業所と住民票がある事業者は対象外",
-   "reg": "必要(利用日の2週間前までに申請書を提出)"
+   "reg": "必要(利用日の2週間前までに申請書を提出)",
+   "pinBasis": "Googleマップの住所検索(番地): 〒729-1321 広島県三原市大和町和木２１６３−７"
   },
   {
    "id": "f204",
@@ -4709,10 +4747,11 @@
    "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.2401,
-   "lng": 132.4742,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.209725,
+   "lng": 132.40442,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒737-2312 広島県江田島市沖美町畑９９７−２"
   },
   {
    "id": "f205",
@@ -4734,10 +4773,11 @@
    "checked": "2026-12-07",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.2315,
-   "lng": 132.8838,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.235454,
+   "lng": 132.914358,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒725-0401 広島県豊田郡大崎上島町木江４９６８−６"
   },
   {
    "id": "f206",
@@ -4759,10 +4799,11 @@
    "checked": "2026-12-07",
    "price": "貸室は1時間あたり大会議室1,320円・会議室770円・生活改善実習室990円(一般の貸室料金の目安)",
    "extras": "要確認",
-   "lat": 34.7337,
-   "lng": 133.2568,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.7772,
+   "lng": 133.28021,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒720-1812 広島県神石郡神石高原町油木１８５７"
   },
   {
    "id": "f207",
@@ -4864,10 +4905,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.967,
-   "lng": 134.3571,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.969232,
+   "lng": 134.338171,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒771-3421 徳島県名西郡神山町下分地野４９−１"
   },
   {
    "id": "f216",
@@ -4889,10 +4931,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.0261,
-   "lng": 133.9173,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.036997,
+   "lng": 133.891775,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒771-2502 徳島県三好郡東みよし町足代１６５０"
   },
   {
    "id": "f217",
@@ -4966,10 +5009,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 34.4803,
-   "lng": 134.3015,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 34.469972,
+   "lng": 134.232996,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒761-4304 香川県小豆郡小豆島町室生２２１１−３"
   },
   {
    "id": "f232",
@@ -5123,10 +5167,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.7812,
-   "lng": 129.715,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.802119,
+   "lng": 129.758952,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒811-5301 長崎県壱岐市芦辺町芦辺浦２８８"
   },
   {
    "id": "f238",
@@ -5174,10 +5219,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 33.7812,
-   "lng": 129.715,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.748304,
+   "lng": 129.690169,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒811-5133 長崎県壱岐市郷ノ浦町本村触５２８"
   },
   {
    "id": "f240",
@@ -5199,11 +5245,12 @@
    "checked": "2026-12-02",
    "price": "Free space 1時間550円・3時間1,100円・1日1,650円。月額会員33,000円",
    "extras": "要確認",
-   "lat": 32.8211,
-   "lng": 129.8792,
-   "approxPin": true,
+   "lat": 32.866499,
+   "lng": 129.880698,
+   "approxPin": false,
    "oneTime": "可(1時間・3時間・1日の料金あり)",
-   "access": "open"
+   "access": "open",
+   "pinBasis": "Googleマップの住所検索(番地): 〒851-2121 長崎県西彼杵郡長与町岡郷２７６２−１"
   },
   {
    "id": "f241",
@@ -5305,10 +5352,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.3029,
-   "lng": 130.5281,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 32.363962,
+   "lng": 130.508045,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒869-5392 熊本県葦北郡芦北町田浦町６５３"
   },
   {
    "id": "f247",
@@ -5437,10 +5485,11 @@
    "checked": "2026-12-02",
    "price": "無料",
    "extras": "要確認",
-   "lat": 32.9584,
-   "lng": 131.3297,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.048184,
+   "lng": 131.244082,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒878-0201 大分県竹田市久住町久住町大字久住６１６１−１"
   },
   {
    "id": "f252",
@@ -5488,10 +5537,11 @@
    "checked": "2026-12-02",
    "price": "無料",
    "extras": "要確認",
-   "lat": 32.9584,
-   "lng": 131.3297,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 33.078145,
+   "lng": 131.38418,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒878-0402 大分県竹田市直入町大字長湯８２０１"
   },
   {
    "id": "f254",
@@ -5564,10 +5614,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 32.2566,
-   "lng": 131.1623,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 32.220633,
+   "lng": 131.168423,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒881-1411 宮崎県児湯郡西米良村村所１９７−２"
   },
   {
    "id": "f257",
@@ -5696,10 +5747,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 31.3676,
-   "lng": 130.4093,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 31.36264,
+   "lng": 130.432752,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒897-0302 鹿児島県南九州市知覧町郡１７８５９"
   },
   {
    "id": "f262",
@@ -5772,10 +5824,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 27.7072,
-   "lng": 128.9428,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 27.677943,
+   "lng": 128.934169,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒891-8201 鹿児島県大島郡伊仙町伊仙２６３８"
   },
   {
    "id": "f265",
@@ -5849,10 +5902,11 @@
    "checked": "2026-12-02",
    "price": "要確認",
    "extras": "要確認",
-   "lat": 26.4646,
-   "lng": 127.8833,
-   "approxPin": true,
-   "oneTime": "要確認"
+   "lat": 26.448215,
+   "lng": 127.915599,
+   "approxPin": false,
+   "oneTime": "要確認",
+   "pinBasis": "Googleマップの住所検索(番地): 〒904-1201 沖縄県国頭郡金武町金武４０８６−１"
   },
   {
    "id": "f268",
@@ -6652,9 +6706,10 @@
    "target": "リモートワーカー、個人事業主、企業等",
    "officialUrl": "",
    "sourceUrl": "https://iju.pref.iwate.jp/coworking_list/bbf/",
-   "lat": 39.999004,
-   "lng": 141.935257,
-   "approxPin": true
+   "lat": 40.005299,
+   "lng": 141.934904,
+   "approxPin": false,
+   "pinBasis": "Googleマップの住所検索(番地): 〒028-8351 岩手県下閉伊郡普代村第２地割下村８４−４ 84番地4"
   },
   {
    "extras": "要確認",
