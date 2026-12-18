@@ -13980,7 +13980,17 @@
      "desc": "温暖な気候で、全国でも早く出荷される米",
      "checked": "2026-12-07"
     }
-   ]
+   ],
+   "history": {
+    "text": "昭和31年10月15日に南種子村が町制を施行しました。平成の大合併では中種子町との合併協議が進みましたが、平成17年2月の住民投票を経て協議会は解散し、単独の町を続けています。",
+    "sources": [
+     {
+      "name": "鹿児島県「熊毛地域の年表」",
+      "url": "https://www.pref.kagoshima.jp/ap01/chiiki/kumage/chiiki/documents/h2212history.pdf"
+     }
+    ],
+    "checked": "2026-12-09"
+   }
   },
   {
    "pref": "鹿児島県",
