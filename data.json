@@ -9696,7 +9696,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "品川海苔(浅草海苔)",
+     "desc": "品川の漁業者が養殖法を生み出したとされる海苔。のちに浅草海苔の名で広く売られた",
+     "source": "品川区 品川歴史館解説シート",
+     "url": "https://www.city.shinagawa.tokyo.jp/jigyo/06/historyhp/midokoro/otona/kaisetsu/documents/No.12nori.pdf",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "江戸時代は東海道の最初の宿場として「東海道第一の宿」とにぎわい、明治以降は京浜工業地帯の発祥の地として発展しました。1872年に品川~横浜間で鉄道が開通して品川駅ができ、1947年に旧品川区と荏原区が合併して今の品川区になっています。",
     "sources": [
@@ -9906,7 +9914,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "SPF豚",
+     "desc": "特定の病原体を持たないよう健康に育てた豚。ハムやソーセージなどの加工品にも",
+     "source": "千葉県「千葉の贈り物」",
+     "url": "https://www.pref.chiba.lg.jp/kouhou/net-tv/okurimono/okurimono-260809.html",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "昭和30年7月20日に東城村・神代村・笹川町・橘村の4町村が合体(新設合併)して東庄町が誕生しました。千葉県北東部、利根川に面した町です。",
     "sources": [
@@ -9928,7 +9944,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "かてめし",
+     "desc": "米に野菜などの具を合わせたご飯。秩父地方を中心に伝わる郷土料理",
+     "source": "農林水産省「うちの郷土料理」埼玉県",
+     "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/saitama.html",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "1928年11月に皆野村が町制を施行して皆野町になりました。1943年に周辺の町村と合併して美野町になったものの1946年に解体し、1955年3月に1町3村が合併、1957年に三沢村を編入して現在に至ります。",
     "sources": [
@@ -9978,7 +10002,22 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "よこぜどぶろく",
+     "desc": "町内でつくる濁り酒。観光農園や田植え・稲刈り体験と組み合わせて売り出している",
+     "source": "内閣府 構造改革特区(横瀬町)",
+     "url": "https://www.chisou.go.jp/tiiki/kouzou2/pdf/dai45/45-02.pdf",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "かてめし",
+     "desc": "米に野菜などの具を合わせたご飯。秩父地方を中心に伝わる郷土料理",
+     "source": "農林水産省「うちの郷土料理」埼玉県",
+     "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/saitama.html",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "1955年2月11日に芦ヶ久保村と横瀬村が合併し、1984年10月1日に町制を施行しました。秩父地方の東の玄関口で、2025年に合併70周年・町制施行40周年を迎えました。",
     "sources": [
@@ -11024,7 +11063,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "うるぎ米",
+     "desc": "標高の高い盆地で育つ村のブランド米。ライスコロッケにしてイベントで販売",
+     "source": "長野県 元気づくり支援金事業総括書",
+     "url": "https://www.pref.nagano.lg.jp/shinko/kensei/shichoson/shinko/shienkin/jisshijokyo/documents/51_2.pdf",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "江戸時代は木地師が椀や盆を作った山の村です。1889年の町村制で和合村と合わせて豊村となり、昭和23年7月1日に分村独立して現在の売木村になりました。",
     "sources": [
@@ -11046,7 +11093,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "野菜いっぱいカレー",
+     "desc": "「日本一野菜を食べる村」を目指して村で考案した、野菜たっぷりのカレー",
+     "source": "長野県 元気づくり支援金事業総括書",
+     "url": "https://www.pref.nagano.lg.jp/matsuchi/matsuchi-kikaku/shienkin/shienkin/documents/r3-051.pdf",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "江戸時代は「洗馬の郷」に属し、1874年に古見・針尾・小野沢・西洗馬の4か村が合併して山本村になりました。1889年5月1日の市町村制施行で再び合併し、朝日村となりました。",
     "sources": [
@@ -11717,7 +11772,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "でんがら",
+     "desc": "餡入りの餅を朴の葉でくるんだ伝統菓子",
+     "source": "農林水産省「うちの郷土料理」奈良県",
+     "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/nara.html",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "1958年3月1日に小川村・四郷村・高見村の3村が合併して東吉野村が発足しました。幕末に天誅組が最期を迎えた地で、吉野林業の中心地としても知られます。",
     "sources": [
@@ -11739,7 +11802,15 @@
    "ports": [],
    "portSource": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_zyoho_bako/gyoko_itiran/",
    "localDishes": [],
-   "teiban": [],
+   "teiban": [
+    {
+     "name": "まなめはり",
+     "desc": "塩漬けにした春まなで包んだ、めはりずし",
+     "source": "農林水産省「うちの郷土料理」奈良県",
+     "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/nara.html",
+     "checked": "2026-12-18"
+    }
+   ],
    "history": {
     "text": "北山郷は古くは上組と下組に分かれ、1889年の市町村制施行で下組が下北山村になりました。以来一度も合併・分離をしておらず、修験道の大峯奥駈道が通る山村です。",
     "sources": [
