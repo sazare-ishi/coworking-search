@@ -238,7 +238,7 @@ footer p{margin:6px 0}
 (async function(){
   const [data,geo]=await Promise.all([fetch('data.json',{cache:'no-cache'}).then(r=>r.json()),fetch('munis.json').then(r=>r.json())]);
   /* 公開するのは、ピンの位置を住所で確かめた施設だけ(approxPin が付いたものは、位置を測り直すまで出さない) */
-  data.facilities=data.facilities.filter(f=>!f.approxPin);
+  data.facilities=data.facilities.filter(f=>!f.approxPin&&f.publish!=='hold');
   const PREFS=geo.prefs; // 全国47都道府県(JISコード順)
   const dishById=Object.fromEntries(data.dishes.map(d=>[d.id,d]));
   const muniOf=f=>data.municipalities.find(m=>m.pref===f.pref&&m.name===f.muni)||{pref:f.pref,name:f.muni,ports:[],portSource:'',localDishes:[],teiban:[],history:''};
@@ -427,7 +427,7 @@ footer p{margin:6px 0}
       <div class="badges">${f.suspended?'<span class="badge warn">利用申請の受付停止中</span>':''}<span class="badge ${isFree(f)?'free':''}">${esc(f.fee)}</span>${f.access==='open'?'<span class="badge acc-open">誰でも使える</span>':f.target?'<span class="badge acc-lim">対象: '+esc(f.target)+'</span>':''}${f.cat==='library'?`<span class="badge free">PC作業可</span><span class="badge ${/^あり/.test(f.power||'')?'':'warn'}">電源: ${esc(f.power||'要確認')}</span><span class="badge ${/^あり/.test(f.wifi||'')?'':'warn'}">Wi-Fi: ${esc(f.wifi||'要確認')}</span>`:''}${f.cat==='library'?'':needsCheck(f)?'<span class="badge warn">要確認</span>':`<span class="badge">${esc(f.status)}</span>`}<span class="badge">${/^\d{4}-\d{2}-\d{2}$/.test(f.checked)?"確認日":"情報の時点"} ${esc(f.checked)}</span></div>
       <dl>${[[f.cat==='library'?'PC席':'作業場所',f.space],...(f.cat==='library'?[['料金',f.price],['利用目的',purposeOf(f)],['利用条件',f.conditions]]:[['会員登録',regOf(f)],['料金',f.price],['対象者',targetOf(f)],['ドロップイン',(!f.oneTime||f.oneTime==='要確認')?'問い合わせて確認':f.oneTime.replace(/^要確認/,'問い合わせて確認 ')],...(condTypes(f)?[['条件タイプ',condTypes(f)]]:[]),['補足',f.conditions]]),['開館',f.hours],['休館',f.closed],['住所',f.address],...(f.cat==='library'?[]:[['併設',f.extras]]),['運営',f.operator],['メモ',f.note]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v||'要確認')}</dd>`).join('')}</dl>
       <div class="links">
-        <a class="official ${needsCheck(f)?'check':''}" href="${officialSearch(f)}" target="_blank" rel="noopener">公式サイトを探す</a>
+        ${f.officialChecked&&f.officialUrl?`<a class="official" href="${esc(f.officialUrl)}" target="_blank" rel="noopener">公式サイトを開く</a>`:`<a class="official ${needsCheck(f)?'check':''}" href="${officialSearch(f)}" target="_blank" rel="noopener">公式サイトを探す</a>`}
         ${f.sourceUrl&&f.sourceUrl!==f.officialUrl?`<a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener">${/chisou\.go\.jp/.test(f.sourceUrl)?'国の一覧(内閣府)':/\.pdf(\?|$)/i.test(f.sourceUrl)?'出典(PDF)':'情報の出典'}</a>`:''}
         <a href="${gmaps(placeQuery(f))}" target="_blank" rel="noopener">地図</a>
         <a href="${reportUrl(f)}" target="_blank" rel="noopener">訂正・情報提供</a>
