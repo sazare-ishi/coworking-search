@@ -13601,15 +13601,19 @@
    "localDishes": [],
    "teiban": [],
    "history": {
-    "text": "2006年3月27日に本渡市・牛深市・有明町・御所浦町・倉岳町・栖本町・新和町・五和町・天草町・河浦町の2市8町が合併して誕生しました。",
+    "text": "天草・島原の乱の後は天領となり、代官の鈴木重成が荒廃した天草の復興に力を尽くしました。2006年3月27日に本渡市・牛深市と8町が新設合併して天草市が誕生し、「天草の﨑津集落」は世界文化遺産です。",
     "sources": [
      {
-      "name": "天草市「天草市章」(例規集)",
-      "url": "http://www2.city.amakusa.kumamoto.jp/reiki/reiki_honbun/r351RG00000002.html"
+      "name": "天草市「歴史資料」",
+      "url": "https://cms.city.amakusa.kumamoto.jp/hpkiji/pub/list.aspx?c_id=3&class_set_id=1&class_id=763"
      },
      {
-      "name": "天草市「天草市立保育所条例」(合併前の自治体名)",
-      "url": "http://www2.city.amakusa.kumamoto.jp/reiki/reiki_honbun/r351RG00000366.html"
+      "name": "熊本県「熊本県市町村合併史」",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/82485_102247_misc.pdf"
+     },
+     {
+      "name": "総務省「熊本県の市町村合併」",
+      "url": "https://www.soumu.go.jp/gapei/hensen_kumamoto.html"
      }
     ],
     "checked": "2026-12-09"
