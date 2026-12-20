@@ -309,12 +309,12 @@ footer p{margin:6px 0}
     const fs=visibleFacilities().filter(f=>!p||f.pref===p);
     const all=data.facilities.filter(f=>inCat(f)&&(!p||f.pref===p));
     if(!p){map.setView([37.5,137.5],5);msg('');return;}
-    const c=CAPITAL[p]; if(c) map.setView(c,p==='北海道'||p==='東京都'?10:11); else if(fs.length) fitTo(fs); else map.fitBounds(prefBounds(p),{padding:[16,16]});
+    const c=CAPITAL[p]; if(fs.length) fitTo(fs); else if(c) map.setView(c,p==='北海道'||p==='東京都'?10:11); else map.fitBounds(prefBounds(p),{padding:[16,16]});
     if(fs.length){msg('');}
     else{msg(all.length?p+'には表示できる施設がありません(「誰でも使える」の切替をオフにすると表示されます)。':p+'の施設はまだ登録していません。順次追加します。');}
   }
   map.on('dragstart',()=>msg(''));
-  const countIn=p=>data.facilities.filter(f=>inCat(f)&&f.pref===p).length;
+  const countIn=p=>data.facilities.filter(f=>inCat(f)&&passFree(f)&&f.pref===p).length;
   const prefBox=document.getElementById('prefs');
   const MAJOR=['北海道','東京都','神奈川県','静岡県','愛知県','岐阜県','長野県','京都府','大阪府','兵庫県','福岡県'];
   const quick=[['全国',''],...MAJOR.filter(p=>PREFS.includes(p)).map(p=>[p,p])];
@@ -368,9 +368,9 @@ footer p{margin:6px 0}
   };
   document.getElementById('cattabs').addEventListener('click',e=>{const b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===state.cat)return;state.cat=b.dataset.cat;document.querySelectorAll('#cattabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));syncFree();buildRegions();syncMarkers();msg(state.cat==='lodge'?'公営の宿(国民宿舎など)のうち、テレワーク室やワークスペースがあるものだけを載せています。日帰りで使えるか、宿泊者だけかは施設ごとに違うので、各カードで確認してください。':(state.cat==='library'||state.cat==='all')?'図書館は、持ち込みPCが使えると公式資料で確認できたものだけを載せています。':'');render(true);});
   const syncFree=()=>{const l=document.getElementById('freeLabel'),off=state.cat==='library'||state.cat==='lodge';l.classList.toggle('off',off);document.getElementById('freeOnly').disabled=off;};syncFree();
-  document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;syncMarkers();render(true);};
-  document.getElementById('dropOnly').onchange=e=>{state.drop=e.target.checked;syncMarkers();render(true);};
-  document.getElementById('noFee').onchange=e=>{state.nofee=e.target.checked;syncMarkers();render(true);};
+  document.getElementById('freeOnly').onchange=e=>{state.free=e.target.checked;buildRegions();syncMarkers();render(true);};
+  document.getElementById('dropOnly').onchange=e=>{state.drop=e.target.checked;buildRegions();syncMarkers();render(true);};
+  document.getElementById('noFee').onchange=e=>{state.nofee=e.target.checked;buildRegions();syncMarkers();render(true);};
   function dishItem(d,f){
     return `<div class="item"><div class="nm">${esc(d.name)} <span class="meta">${esc(d.kind)}${d.area?'・'+esc(d.area):''}</span></div>
       <p>${esc(d.summary)}</p>
