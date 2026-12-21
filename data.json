@@ -6155,7 +6155,8 @@
    "oneTime": "要確認",
    "pinBasis": "国土地理院 住所検索(番地): 沖縄県那覇市東町４番１号",
    "officialChecked": "2026-12-18",
-   "publish": "yes"
+   "publish": "hold",
+   "holdReason": "運営は沖縄セルラー電話系の民間(公式の著作表示より)。公式に沖縄県・那覇市・内閣府との関係の記載なし。補助金で整備された可能性は公式で確認できないため、民間として非表示"
   },
   {
    "id": "f266",
@@ -6184,7 +6185,7 @@
    "pinBasis": "国土地理院 住所検索(番地): 沖縄県那覇市泉崎一丁目２０番１号",
    "officialChecked": "2026-12-18",
    "publish": "hold",
-   "holdReason": "公式で存在・住所・利用が読み切れていない(確認待ち)"
+   "holdReason": "運営は株式会社トゥーザコア沖縄(公式)。行政との関係の記載なし。民間として非表示"
   },
   {
    "id": "f267",
@@ -6212,7 +6213,7 @@
    "oneTime": "要確認",
    "pinBasis": "Googleマップの住所検索(番地): 〒904-1201 沖縄県国頭郡金武町金武４０８６−１",
    "publish": "hold",
-   "holdReason": "公式で存在・住所・利用が読み切れていない(確認待ち)"
+   "holdReason": "観光サイトの町ページにコワーキング・研修施設の記載なし。運営者・利用条件が公式で読めないため非表示"
   },
   {
    "id": "f268",
@@ -6240,7 +6241,8 @@
    "oneTime": "要確認",
    "pinBasis": "国土地理院 住所検索(番地): 沖縄県石垣市登野城５１０番地",
    "officialChecked": "2026-12-18",
-   "publish": "yes"
+   "publish": "hold",
+   "holdReason": "運営は株式会社カヤックゼロ(公式・報道)。行政との関係の記載なし。民間として非表示"
   },
   {
    "muni": "名古屋市中村区",
@@ -11978,6 +11980,61 @@
    "note": "設備情報は愛知県図書館が取りまとめた一覧による(更新日2024.3.1)",
    "sourceUrl": "https://www.aichi-pref-library.jp/liblist_data/libphoto_inazawa_heiwa.html",
    "officialUrl": "https://www.aichi-pref-library.jp/liblist_data/libphoto_inazawa_heiwa.html",
+   "checked": "2026-12-22",
+   "officialChecked": "2026-12-22",
+   "access": "open",
+   "publish": "yes"
+  },
+  {
+   "id": "f457",
+   "name": "宮古島ICT交流センター",
+   "pref": "沖縄県",
+   "city": "宮古島市",
+   "muni": "宮古島市",
+   "address": "沖縄県宮古島市下地字上地472番39 下地庁舎3階",
+   "lat": 24.748953,
+   "lng": 125.275551,
+   "approxPin": false,
+   "pinBasis": "国土地理院 AddressSearch「宮古島市下地上地472番地」(番地まで一致)",
+   "sourceUrl": "https://www.city.miyakojima.lg.jp/soshiki/shityo/kikaku/jyouhou/ict-i-center_riyouryoukin.html",
+   "officialUrl": "https://iic-miyakojima.jimdofree.com/",
+   "operator": "公的:宮古島市の情報産業振興施設(運営・管理は株式会社マッシグラ沖縄タイムス)",
+   "target": "個人・法人(個人は利用申込書で申し込み)",
+   "price": "個人利用 3時間まで550円/1日1,100円。個人会員は半年15,000円・1年30,000円(公式)",
+   "hours": "平日・土曜 9時〜21時(21時以降は1時間3,300円の追加)",
+   "closed": "日曜・年末年始",
+   "note": "市の施設(旧下地庁舎3階)。利用前に公式で最新の料金・空きを確認してください。",
+   "checked": "2026-12-22",
+   "officialChecked": "2026-12-22",
+   "publish": "yes",
+   "holdReason": ""
+  },
+  {
+   "id": "f458",
+   "cat": "library",
+   "name": "沖縄市立図書館",
+   "pref": "沖縄県",
+   "city": "沖縄市",
+   "muni": "沖縄市",
+   "address": "沖縄県沖縄市中央2丁目28番1号",
+   "lat": 26.340403,
+   "lng": 127.798775,
+   "approxPin": false,
+   "pinBasis": "国土地理院AddressSearch「沖縄市中央二丁目28番1号」(番地まで一致)",
+   "space": "閲覧席(郷土・沖縄資料コーナーとレファレンスコーナー以外で持込ノートPC可)",
+   "conditions": "公式FAQに「ノートパソコンなどの持込は郷土・沖縄資料コーナー、レファレンスコーナー以外で可、電源の利用はできない」とある。市の「図書館からのお願い」では持込PCは指定された場所で使うよう案内。席・ルールは館で最新を要確認",
+   "fee": "無料",
+   "price": "無料",
+   "hours": "火〜金 9:30〜20:00、土日 9:30〜18:00(公式の利用案内。変更は要確認)",
+   "closed": "要確認",
+   "extras": "インターネット閲覧用PC5台(1日1回60分)",
+   "wifi": "要確認",
+   "power": "なし",
+   "operator": "公的:沖縄市(公立図書館)",
+   "status": "公式FAQで確認",
+   "note": "公式FAQ(沖縄市)の記載による。電源は使えません",
+   "sourceUrl": "https://www.city.okinawa.okinawa.jp/k064-001/kosodate/shakaikyouiku/library/lib/faq/index.html",
+   "officialUrl": "https://www.city.okinawa.okinawa.jp/k064-001/kosodate/shakaikyouiku/library/lib/faq/index.html",
    "checked": "2026-12-22",
    "officialChecked": "2026-12-22",
    "access": "open",
