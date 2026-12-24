@@ -12491,7 +12491,7 @@
    "wifi": "あり(2025年2月3日から一般向けフリーWi-Fi)",
    "power": "あり(壁・床にコンセント)",
    "operator": "公的:坂出市(財務課)",
-   "status": "公式確認済",
+   "status": "公式確認済(対象が市民のため非表示)",
    "note": "市役所庁舎内の開放スペース。11〜14時は職員優先。電話 0877-46-3111(代表)",
    "sourceUrl": "https://www.city.sakaide.lg.jp/soshiki/zaimu/perche.html",
    "officialUrl": "https://www.city.sakaide.lg.jp/soshiki/zaimu/perche.html",
@@ -12499,7 +12499,8 @@
    "officialChecked": "2026-12-24",
    "oneTime": "可(無料)",
    "access": "open",
-   "publish": "yes"
+   "publish": "hold",
+   "holdReason": "公式に「広く市民の方が利用できる」とあり、市外の人が使えると読めない。市民向けの記載のため非表示(12/24 判断)"
   },
   {
    "id": "f473",
