@@ -1865,9 +1865,9 @@
       "id": "f72",
       "oneTime": "要確認",
       "pinBasis": "国土地理院 住所検索(番地): 福島県磐梯町大字磐梯七ツ森７０６６番地",
-      "officialChecked": "2026-12-18",
+      "officialChecked": "2026-12-28",
       "publish": "hold",
-      "holdReason": "公式で存在・住所・利用が読み切れていない(確認待ち)"
+      "holdReason": "運営は株式会社LIFULL(民間)と東北経産局の資料にあり、町の施設かは未確認。公式サイトに運営者・住所・料金・対象者の記載なし"
     },
     {
       "name": "COCO-LABO SUKAGAWA",
@@ -7494,10 +7494,10 @@
       "lat": 37.765648,
       "lng": 140.459717,
       "power": "あり(座席付近・充電のみは控える)",
-      "wifi": "なし(館内にWi-Fi設備なし)",
+      "wifi": "なし(館内にWi-Fi設備はない)",
       "id": "f308",
       "pinBasis": "国土地理院 住所検索(番地): 福島県福島市森合西養山１番地",
-      "officialChecked": "2026-12-18",
+      "officialChecked": "2026-12-28",
       "publish": "yes"
     },
     {
